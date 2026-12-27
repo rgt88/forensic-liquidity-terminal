@@ -79,7 +79,7 @@ python -m http.server -d docs            # then open http://localhost:8000
 | basic | Only Yahoo's twelve-month summary, or too few inputs for the full test set | Three short tests (profit, cash, debt). Can be Neutral or Underweight, never Overweight |
 | none | No accounts, or accounts older than 230 days | Price and liquidity only, no rating |
 
-**Cross-check and trust.** Revenue, net income, operating cash flow and debt built from the statements are compared with Yahoo's own twelve-month summary. A gap above 25% lowers trust to low and blocks Overweight. The two sets come from the same provider, so agreement shows the arithmetic is right. It does not prove the filing is. Trust is high (complete, current, matching), medium (something is missing or could not be compared) or low.
+**Cross-check and trust.** Net income and equity (plus revenue, debt and operating cash flow for non-financial companies) built from the statements are compared with Yahoo's own twelve-month summary. A gap above 25% lowers trust to low and blocks Overweight. The two sets come from the same provider, so agreement shows the arithmetic is right. It does not prove the filing is. Trust is high (complete, current, matching), medium (something is missing or could not be compared) or low.
 
 **Kill-switches.** Each is tripped, clear or *not assessed*. Not assessed never counts as clear.
 

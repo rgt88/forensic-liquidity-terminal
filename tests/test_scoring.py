@@ -63,6 +63,16 @@ def test_summary_only_company_is_rated_with_care(good, thresholds, markets):
     assert r["forensic"]["score"] > 70 and r["valuation"]["scenarios"] and r["default"]["rating"] == "NEUTRAL"
 
 
+def test_statements_with_revenue_only_do_not_hide_the_summary(good, thresholds, markets):
+    from research.schema import Statement
+    good.is_synthetic = False
+    good.statements = [Statement(period_end="2026-09-30", months=3, basis="discrete", values={"revenue": 1e12}),
+                       Statement(period_end="2025-12-31", months=12, basis="annual", values={"revenue": 4e12})]
+    good.summary = {"period_end": "2026-09-30", "revenue": 4e12, "net_income_parent": 5e11, "cfo": 6e11, "total_debt": 1e12, "book_value_per_share": 300.0}
+    r = run(good, thresholds, markets)
+    assert r["tier"] == "basic" and r["forensic"]["score"] is not None
+
+
 def test_contradicting_totals_lower_trust_and_block_a_recommendation(good, thresholds, markets):
     from research.schema import Statement
     good.is_synthetic = False

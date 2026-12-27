@@ -303,6 +303,7 @@ def build_snapshot(entry: dict, market: dict, company: Optional[CompanyFile], ba
         # Guessing here would misprice USD reporters by four orders of magnitude.
         notes.append("Mata uang laporan tidak diketahui, jadi nilai wajar tidak dihitung.")
     shares, listed_shares = company.shares_outstanding if company else None, None
+    summary = dict(company.summary) if company and company.summary else None
     if listed:
         listed_shares = listed["shares"]
         # Yahoo restates old prices after a split. If its close for the list's date differs, a split came later.
@@ -314,6 +315,8 @@ def build_snapshot(entry: dict, market: dict, company: Optional[CompanyFile], ba
         # Yahoo often counts one share class only. BBNI came out 100 times too small.
         if shares is not None:
             notes.append(f"Jumlah saham di Yahoo ({shares / 1e9:.2f} miliar) beda dari BEI. Yang dipakai angka BEI, {listed_shares / 1e9:.2f} miliar.")
+            if summary:
+                summary.pop("book_value_per_share", None)  # it rests on the same wrong count
         shares = listed_shares
     hit = (concentration or {}).get("holders_pct", {}).get(entry["ticker"])
     return Snapshot(
@@ -321,7 +324,7 @@ def build_snapshot(entry: dict, market: dict, company: Optional[CompanyFile], ba
         source=company.source if company else "harga saja", fetched_at=company.fetched_at if company else "",
         price_currency=price_ccy, statement_currency=ccy or "UNKNOWN", fx_statement_to_price=fx.get(ccy) if ccy else None,
         fx_price_per_usd=fx.get("USD"), shares_outstanding=shares,
-        summary=company.summary if company else None,
+        summary=summary,
         statements=company.statements if company else [], prices=bars, notes=notes,
         concentration_pct=hit, concentration_source=concentration["source"] if hit is not None else "")
 

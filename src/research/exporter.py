@@ -42,7 +42,7 @@ def grade(tier: str, completeness: float, checked: int, mismatch: list[str], per
     if tier == "none":
         return {"level": "rendah", "why": "Data keuangan terbaru tidak tersedia."}
     if mismatch:
-        return {"level": "rendah", "why": f"Angka {', '.join(mismatch)} berbeda lebih dari 25% antara laporan kuartalan dan ringkasan Yahoo. Periksa laporan aslinya."}
+        return {"level": "rendah", "why": f"Angka {', '.join(mismatch)} berbeda lebih dari 25% antara laporan kuartalan dan ringkasan Yahoo. " + ("Bisa karena untung atau rugi yang cuma sekali. " if "laba" in mismatch else "") + "Periksa laporan aslinya."}
     if tier == "basic":
         return {"level": "sedang", "why": "Hanya sebagian data tersedia, jadi yang diuji cuma hal dasar."}
     if completeness < 0.75:
@@ -57,6 +57,9 @@ def grade(tier: str, completeness: float, checked: int, mismatch: list[str], per
 def analyse(snap: Snapshot, market: dict, thresholds: dict, val_cfg: dict, today: date) -> dict:
     """One company in, one JSON-ready record out."""
     if snap.summary:
+        # Some companies have statements that hold nothing but revenue. They would hide the summary.
+        core = {"net_income", "net_income_parent", "cfo", "total_assets", "equity_parent", *RATIO_FIELDS}
+        snap.statements = [s for s in snap.statements if core & {k for k, v in s.values.items() if v is not None}]
         snap.statements = [*snap.statements, summary_statement(snap.summary, snap.shares_outstanding)]
     f = run_forensics(snap, thresholds)
     m = run_microstructure(snap.prices, market, thresholds["market"])

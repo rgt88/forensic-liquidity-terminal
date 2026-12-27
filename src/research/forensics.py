@@ -492,10 +492,11 @@ def cross_check(snap: Snapshot, periods: list[Period]) -> tuple[int, list[str]]:
     s, y = periods[-1].s, snap.summary
     if s.basis != Basis.TTM or abs((s.period_end - date.fromisoformat(y["period_end"])).days) > 6 or any("ringkasan" in v for v in s.lineage.values()):
         return 0, []
-    pairs = {"pendapatan": (s.get("revenue"), y.get("revenue")), "laba": (s.get("net_income_parent"), y.get("net_income_parent")),
-             "utang": (s.get("total_debt"), y.get("total_debt"))}
-    if snap.model == "corporate":
-        pairs["kas operasi"] = (s.get("cfo"), y.get("cfo"))
+    book = y.get("book_value_per_share")
+    pairs = {"laba": (s.get("net_income_parent"), y.get("net_income_parent")),
+             "modal": (s.get("equity_parent"), book * snap.shares_outstanding if book and snap.shares_outstanding else None)}
+    if snap.model == "corporate":  # Yahoo nets interest out of a lender's revenue, and counts more of its funding as debt
+        pairs |= {k: (s.get(f), y.get(f)) for k, f in (("pendapatan", "revenue"), ("utang", "total_debt"), ("kas operasi", "cfo"))}
     size = abs(s.get("revenue") or 0)
     known = {k: (a, b) for k, (a, b) in pairs.items() if a is not None and b is not None}
     return len(known), [k for k, (a, b) in known.items() if abs(a - b) > 0.25 * max(abs(a), abs(b)) and abs(a - b) > 0.01 * size]
