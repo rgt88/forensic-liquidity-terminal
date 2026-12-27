@@ -15,6 +15,7 @@
     "ebitda_multiplier": {"bear": 0.90, "base": 1.00, "bull": 1.05},
     "use_peer_multiples": true,
     "min_peers": 8,
+    "peer_min_adtv_usd": 50000,
     "peer_range": [0.5, 60],
     "multiples": {
       "default": {"bear": 5.0, "base": 7.0, "bull": 9.0},

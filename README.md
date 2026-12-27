@@ -27,7 +27,7 @@ Pull requests run the tests, override validation and a dry run. They cannot fetc
 ## How data arrives
 
 - **Prices**: all companies, every weekday at 17:43 WIB, in batches. Saved in the branch `prices`, which always holds one commit.
-- **Financial statements**: a few hundred per run, because Yahoo is slow per company. Runs chain by themselves until everyone is covered. After that the oldest are refreshed each day. Saved in `data/statements`, so a restated year shows up as a Git diff.
+- **Financial statements**: up to 40 minutes per run, about 900 companies. Missing ones first, then the oldest. Yahoo has none for roughly 290 small companies. Saved in `data/statements`, so a restated year shows up as a Git diff.
 - **An edit pushed to `main`** republishes in minutes from saved data, without calling Yahoo.
 
 The first version was filled from two sibling projects: prices from `rgt88/idx-lite`, annual figures for 126 large companies from `rgt88/nilai-wajar`. Both came from Yahoo. The full statements replace those imports first.
@@ -103,8 +103,8 @@ Cash-flow tests are not used for banks, insurers, lenders and brokers, whose loa
 
 **Valuation.** A rough range, not a forecast.
 
-- Corporates: EV/EBITDA less net debt and minorities. Bear, base and bull are the sector's own 25th percentile, median and 75th percentile. A sector with fewer than eight usable companies borrows the whole market's.
-- Banks and other financials: justified P/B, with a 13.2% cost of equity and 6.5% long-term growth.
+- Corporates: EV/EBITDA less net debt and minorities. Bear, base and bull are the 25th percentile, median and 75th percentile of the sector's companies that trade at least $50,000 a day. A sector with fewer than eight usable companies borrows the whole market's.
+- Banks and other financials: justified P/B on the average ROE of up to three periods, with a 13.2% cost of equity and 6.5% long-term growth.
 - No range is shown when the formula has no meaning, for example when debt exceeds the value of the business.
 
 ## Add a filing or a governance flag

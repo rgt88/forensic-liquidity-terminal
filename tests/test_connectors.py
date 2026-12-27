@@ -15,7 +15,7 @@ def frame(cols, **rows):
     return pd.DataFrame(rows, index=pd.to_datetime(cols)).T
 
 
-def fake_yf(currency="USD", fail=False, empty=False):
+def fake_yf(currency="USD", fail=False, empty=False, blocked=False):
     idx = pd.bdate_range("2026-01-01", periods=60, tz="Asia/Jakarta")
     px = pd.DataFrame({"Open": 100.0, "High": 102.0, "Low": 99.0, "Close": 101.0, "Adj Close": 50.0, "Volume": 1000}, index=idx)
     px.iloc[5, px.columns.get_loc("Close")] = float("nan")
@@ -47,6 +47,8 @@ def fake_yf(currency="USD", fail=False, empty=False):
 
         @property
         def info(self):
+            if blocked:
+                raise ConnectionError("429")
             return {} if fail else {"financialCurrency": currency, "sharesOutstanding": 1000, "quoteType": "EQUITY"}
 
     return types.SimpleNamespace(Ticker=Ticker, download=download)
@@ -62,7 +64,7 @@ def test_yahoo_mapping_uses_real_field_names():
     from yfinance.const import fundamentals_keys as k
     for ours, theirs in ((c.YAHOO_INCOME, "financials"), (c.YAHOO_BALANCE, "balance-sheet"), (c.YAHOO_CASHFLOW, "cash-flow")):
         for field, names in ours.items():
-            assert names[0] in k[theirs], f"{field}: {names[0]}"
+            assert set(names) <= set(k[theirs]), f"{field}: {names}"
 
 
 def yahoo(markets, **k):
@@ -87,6 +89,8 @@ def test_batch_prices_skip_what_yahoo_lacks(markets):
 
 def test_blocked_is_not_the_same_as_no_statements(markets):
     with pytest.raises(c.DataUnavailable):
+        yahoo(markets, blocked=True).company(ENTRY)
+    with pytest.raises(c.NotOnYahoo):
         yahoo(markets, fail=True).company(ENTRY)
     f = yahoo(markets, empty=True).company(ENTRY)
     assert f.statements == [] and "no financial statements" in f.notes[0]
@@ -101,9 +105,21 @@ def test_unknown_reporting_currency_blocks_valuation_only(markets):
 
 def test_exchange_share_count_beats_a_single_share_class(markets):
     f = yahoo(markets).company(ENTRY)
-    get = lambda n: c.build_snapshot(ENTRY, markets["IDX"], f, [], {}, None, n)  # noqa: E731
+    get = lambda n: c.build_snapshot(ENTRY, markets["IDX"], f, [], {}, None, {"date": "2026-01-01", "shares": n, "close": 1})  # noqa: E731
     assert get(100_000).shares_outstanding == 100_000 and "disagrees" in get(100_000).notes[-1]
     assert get(1050).shares_outstanding == 1000, "small gaps are treasury shares"
+
+
+def test_official_share_count_follows_a_later_split(markets):
+    y = yahoo(markets)
+    bars = y.prices([ENTRY])["TEST"]
+    s = c.build_snapshot(ENTRY, markets["IDX"], y.company(ENTRY), bars, {}, None, {"date": "2026-01-02", "shares": 200, "close": 505})
+    assert s.shares_outstanding == 1000 and "split" in s.notes[-1]
+
+
+def test_direct_method_cash_flow_is_found():
+    s = c.statements_from_frames(None, None, frame(["2025-12-31"], CashFlowsfromusedinOperatingActivitiesDirect=[4.0]), Basis.ANNUAL)
+    assert s[0].get("cfo") == 4
 
 
 def test_stored_files_round_trip(markets, tmp_path):

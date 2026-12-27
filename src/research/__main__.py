@@ -7,14 +7,15 @@ import logging
 import os
 import sys
 import time
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 from .connectors import (
-    DataUnavailable, YahooConnector, apply_override, build_snapshot, load_company, load_override, load_price_csv, load_prices,
+    DataUnavailable, NotOnYahoo, YahooConnector, apply_override, build_snapshot, load_company, load_override, load_price_csv, load_prices,
     load_snapshot, read_json, save_company, save_prices,
 )
 from .exporter import analyse, export
+from .schema import CompanyFile
 from .scoring import with_peer_multiples
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -66,6 +67,8 @@ def fill_statements(live: YahooConnector, universe: list[dict], folder: Path, tu
         return (0 if c is None else 1 if c.seed else 2, c.fetched_at if c and not c.seed else "", -turnover.get(e["ticker"], 0))
 
     ok = streak = 0
+    unknown: list[dict] = []
+    before = sum(c is None or c.seed for c in have.values())
     stop = time.monotonic() + budget_min * 60
     for e in sorted(universe, key=rank):
         if time.monotonic() > stop:
@@ -79,6 +82,11 @@ def fill_statements(live: YahooConnector, universe: list[dict], folder: Path, tu
             save_company(c, folder)
             have[e["ticker"]] = c
             ok, streak = ok + 1, 0
+        except NotOnYahoo:
+            unknown.append(e)
+            if not ok and len(unknown) >= 60:
+                log.error("60 companies unknown and none found. Yahoo is not answering properly. Stopping here.")
+                break
         except DataUnavailable as err:
             log.warning("%s", err)
             streak += 1
@@ -87,8 +95,16 @@ def fill_statements(live: YahooConnector, universe: list[dict], folder: Path, tu
                 break
             if streak % 4 == 0:
                 time.sleep(60 * live.pause)
-    log.info("statements: %d fetched", ok)
-    return {"statements_ok": ok}
+    if ok:  # Yahoo works, so "unknown" can be believed. Remember it, or these would be asked first every day.
+        for e in unknown:
+            old = have[e["ticker"]]
+            c = (old or CompanyFile(ticker=e["ticker"], source="none", fetched_at="")).model_copy(update={
+                "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "seed": False,
+                "notes": ["Yahoo does not cover this company. Statements can only come from data/overrides."]})
+            save_company(c, folder)
+            have[e["ticker"]] = c
+    log.info("statements: %d fetched, %d not on Yahoo", ok, len(unknown))
+    return {"statements_ok": ok, "statements_new": before - sum(c is None or c.seed for c in have.values())}
 
 
 def refresh(root: Path = ROOT, offline: bool = False, budget_min: float = 40, only: list[str] | None = None, out: Path | None = None,
@@ -99,7 +115,7 @@ def refresh(root: Path = ROOT, offline: bool = False, budget_min: float = 40, on
         universe = [e for e in universe if e["ticker"] in only]
     prices_dir, company_dir = root / "data/prices", root / "data/statements"
     live = None if offline else live or YahooConnector(markets)
-    status = {"prices_ok": 0, "statements_ok": 0, "statements_left": 0}
+    status = {"prices_ok": 0, "statements_ok": 0, "statements_new": 0, "statements_left": 0}
 
     if live:
         fresh = live.prices(universe)
@@ -129,7 +145,8 @@ def refresh(root: Path = ROOT, offline: bool = False, budget_min: float = 40, on
     listed = root / "data/concentration.json"
     concentration = read_json(listed) if listed.exists() else None
     shares_file = root / "data/listed_shares.json"
-    listed_shares = read_json(shares_file)["shares"] if shares_file.exists() else {}
+    official = read_json(shares_file) if shares_file.exists() else {"date": None, "stocks": {}}
+    listed_shares = {t: {"date": official["date"], "shares": s, "close": c} for t, (s, c) in official["stocks"].items()}
     session = max((b[-1].d for b in bars.values() if b), default=None)
     if session is None:
         log.error("No prices at all. Nothing is published.")

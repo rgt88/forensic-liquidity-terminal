@@ -121,6 +121,9 @@ def with_peer_multiples(cfg: dict, records: list[dict]) -> dict:
     seen: dict[str, list[float]] = {"default": []}
     for r in records:
         x = r["valuation"]["implied"].get("ev_ebitda")
+        turnover, rate = r["market_data"]["metrics"].get("adtv_20d") or 0, r["fx_price_per_usd"]
+        if rate and turnover / rate < c["peer_min_adtv_usd"]:
+            continue  # the price of a stock nobody trades says nothing about what the market pays
         if x is not None and lo < x < hi:
             seen.setdefault(r["sector"], []).append(x)
             seen["default"].append(x)
@@ -166,7 +169,10 @@ def valuation(snap: Snapshot, f: ForensicResult, price: Optional[float], cfg: di
         if ccy not in c["cost_of_equity"]:
             return no(f"No cost of equity set for {ccy}.")
         coe, g = c["cost_of_equity"][ccy], c["growth"][ccy]
-        roe = ni / (f.periods[-1].avg("equity_parent") or equity)
+        # One lucky or unlucky year should not set a permanent value, so use up to three periods.
+        years = [(p.s.get("net_income_parent") if p.s.get("net_income_parent") is not None else p.s.get("net_income"), p.avg("equity_parent")) for p in f.periods[-3:]]
+        years = [n / e for n, e in years if n is not None and e and e > 0]
+        roe = sum(years) / len(years)
         out = {}
         for k, sc in c["scenarios"].items():
             multiple = max(0.0, (roe * sc["roe_multiplier"] - g) / (coe + sc["coe_add"] - g))
@@ -175,7 +181,7 @@ def valuation(snap: Snapshot, f: ForensicResult, price: Optional[float], cfg: di
         if roe <= g:
             return {**no(f"ROE of {roe:.1%} is below the assumed long-term growth of {g:.1%}, so the P/B formula has no meaning."), "implied": implied}
         implied["roe_priced_in"] = g + pb * (coe - g)
-        assumptions = {"ROE used": roe, "Cost of equity": coe, "Long-term growth": g}
+        assumptions = {"Average ROE": roe, "Cost of equity": coe, "Long-term growth": g}
         method = "Justified P/B = (ROE - g) / (CoE - g)"
     else:
         c = cfg["corporate"]

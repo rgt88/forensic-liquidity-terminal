@@ -32,7 +32,7 @@ jobs:
       contents: write
     outputs:
       prices_ok: ${{ steps.fetch.outputs.prices_ok }}
-      statements_ok: ${{ steps.fetch.outputs.statements_ok }}
+      statements_new: ${{ steps.fetch.outputs.statements_new }}
       statements_left: ${{ steps.fetch.outputs.statements_left }}
     env:
       PYTHONPATH: src
@@ -110,9 +110,9 @@ jobs:
         uses: actions/deploy-pages@v5
 
   # Statements for the whole market do not fit in one run. Start the next one until every company has them.
-  # It stops by itself: nothing left, or a run that fetched nothing.
+  # It stops by itself: nothing left, or a run that brought no new company.
   continue:
-    if: github.event_name != 'pull_request' && !inputs.offline && needs.build.outputs.statements_left != '0' && (github.event_name == 'push' || needs.build.outputs.statements_ok != '0')
+    if: github.event_name != 'pull_request' && !inputs.offline && needs.build.outputs.statements_left != '0' && (github.event_name == 'push' || needs.build.outputs.statements_new != '0')
     needs: build
     runs-on: ubuntu-latest
     permissions:

@@ -53,7 +53,8 @@ YAHOO_BALANCE = {
     # Yahoo has no deposits, NPL or CAR rows: banks need data/overrides for those.
 }
 YAHOO_CASHFLOW = {
-    "cfo": ["OperatingCashFlow", "CashFlowFromContinuingOperatingActivities"],
+    # Most IDX companies file the direct method, which Yahoo keeps under its own name.
+    "cfo": ["OperatingCashFlow", "CashFlowFromContinuingOperatingActivities", "CashFlowsfromusedinOperatingActivitiesDirect"],
     "cfi": ["InvestingCashFlow", "CashFlowFromContinuingInvestingActivities"],
     "capex": ["CapitalExpenditure", "PurchaseOfPPE"],
 }
@@ -61,6 +62,10 @@ YAHOO_CASHFLOW = {
 
 class DataUnavailable(RuntimeError):
     pass
+
+
+class NotOnYahoo(DataUnavailable):
+    """Yahoo answered, and does not know the company. Unlike a block, trying again will not help."""
 
 
 def read_json(path: Path):
@@ -220,8 +225,10 @@ class YahooConnector:
             statements += statements_from_frames(
                 *(frame(m, freq) for m in ("get_income_stmt", "get_balance_sheet", "get_cash_flow")), basis=basis)
         time.sleep(self.pause)
-        if not statements and (notes or not info.get("quoteType")):
+        if not statements and notes:
             raise DataUnavailable(f"{entry['ticker']}: Yahoo returned nothing")
+        if not statements and not info.get("quoteType"):
+            raise NotOnYahoo(f"{entry['ticker']}: not on Yahoo")
         if not statements:
             notes.append("Yahoo has no financial statements for this company.")
         return CompanyFile(
@@ -259,7 +266,7 @@ def load_prices(ticker: str, folder: Path) -> list[PriceBar]:
 
 
 def build_snapshot(entry: dict, market: dict, company: Optional[CompanyFile], bars: list[PriceBar], fx: dict[str, float],
-                   concentration: Optional[dict] = None, listed_shares: Optional[float] = None) -> Snapshot:
+                   concentration: Optional[dict] = None, listed: Optional[dict] = None) -> Snapshot:
     """Join the stored pieces. `fx` holds units of the price currency per unit of each foreign currency."""
     price_ccy = market["currency"]
     ccy = entry.get("statement_currency") or (company.statement_currency if company else None)
@@ -267,7 +274,14 @@ def build_snapshot(entry: dict, market: dict, company: Optional[CompanyFile], ba
     if company and company.statements and not ccy:
         # Guessing here would misprice USD reporters by four orders of magnitude.
         notes.append("Reporting currency unknown, so no valuation. Set statement_currency in config/universe.json.")
-    shares = company.shares_outstanding if company else None
+    shares, listed_shares = company.shares_outstanding if company else None, None
+    if listed:
+        listed_shares = listed["shares"]
+        # Yahoo restates old prices after a split. If its close for the list's date differs, a split came later.
+        then = next((b.c for b in bars if b.d.isoformat() == listed["date"]), None)
+        if then and abs(listed["close"] / then - 1) > 0.15:
+            listed_shares *= listed["close"] / then
+            notes.append(f"Stock split since {listed['date']}: official share count scaled by {listed['close'] / then:.2f}.")
     if listed_shares and (shares is None or abs(shares / listed_shares - 1) > 0.15):
         # Yahoo often counts one share class only. BBNI came out 100 times too small.
         if shares is not None:

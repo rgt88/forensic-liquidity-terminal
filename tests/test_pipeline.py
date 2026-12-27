@@ -8,7 +8,7 @@ import yaml
 
 from conftest import FIXTURES, ROOT
 from research.__main__ import demo, override_files, refresh, validate
-from research.connectors import DataUnavailable, load_snapshot, save_company, save_prices
+from research.connectors import DataUnavailable, NotOnYahoo, load_snapshot, save_company, save_prices
 from research.schema import CompanyFile
 from research.scoring import with_peer_multiples
 
@@ -70,8 +70,8 @@ class Live:
     """Stands in for Yahoo: no prices, and statements for every company except one."""
     pause = 0
 
-    def __init__(self, broken=()):
-        self.asked, self.broken = [], broken
+    def __init__(self, broken=(), unknown=()):
+        self.asked, self.broken, self.unknown = [], broken, unknown
 
     def prices(self, universe):
         return {}
@@ -83,6 +83,8 @@ class Live:
         self.asked.append(e["ticker"])
         if e["ticker"] in self.broken or "*" in self.broken:
             raise DataUnavailable("429")
+        if e["ticker"] in self.unknown:
+            raise NotOnYahoo(e["ticker"])
         return CompanyFile(ticker=e["ticker"], source="new", fetched_at="2026-12-27T00:00:00+00:00", statement_currency="IDR")
 
 
@@ -95,6 +97,22 @@ def test_statement_queue_missing_first_then_seeds(repo):
     assert live.asked[:2] == ["SYN-PUMP", "SYN-BANK"] and len(live.asked) == 6
 
 
+def test_company_unknown_to_yahoo_is_asked_once_and_the_chain_ends(repo, monkeypatch, tmp_path):
+    monkeypatch.setenv("GITHUB_OUTPUT", str(tmp_path / "out"))
+    (repo / "data/statements/SYN-PUMP.json").unlink()
+    refresh(repo, live=Live(unknown=["SYN-PUMP"]))
+    assert "statements_new=1" in (tmp_path / "out").read_text() and "statements_left=0" in (tmp_path / "out").read_text()
+    again = Live(unknown=["SYN-PUMP"])
+    refresh(repo, live=again)
+    assert again.asked[0] != "SYN-PUMP"
+
+
+def test_unknown_is_not_believed_while_yahoo_gives_nothing(repo):
+    (repo / "data/statements/SYN-PUMP.json").unlink()
+    refresh(repo, live=Live(broken=["*"], unknown=["SYN-PUMP"]))
+    assert not (repo / "data/statements/SYN-PUMP.json").exists()
+
+
 def test_empty_answer_never_erases_statements_and_fx_survives(repo):
     assert refresh(repo, live=Live()) == 0
     assert json.loads((repo / "data/statements/SYN-GOOD.json").read_text())["statements"]
@@ -105,12 +123,13 @@ def test_status_is_reported_to_the_workflow(repo, monkeypatch, tmp_path):
     monkeypatch.setenv("GITHUB_OUTPUT", str(tmp_path / "out"))
     (repo / "data/statements/SYN-PUMP.json").unlink()
     refresh(repo, live=Live(broken=["SYN-PUMP"]))
-    assert (tmp_path / "out").read_text().split() == ["prices_ok=0", "statements_ok=5", "statements_left=1"]
+    assert (tmp_path / "out").read_text().split() == ["prices_ok=0", "statements_ok=5", "statements_new=0", "statements_left=1"]
 
 
 def test_peer_multiples_are_quartiles():
-    recs = [{"sector": "A", "valuation": {"implied": {"ev_ebitda": float(x)}}} for x in range(1, 10)] + [{"sector": "B", "valuation": {"implied": {"ev_ebitda": 900.0}}}]
-    cfg = {"corporate": {"use_peer_multiples": True, "min_peers": 8, "peer_range": [0.5, 60], "multiples": {"default": {}, "B": {}}}}
+    rec = lambda s, x, adtv=1e9: {"sector": s, "fx_price_per_usd": 16000, "market_data": {"metrics": {"adtv_20d": adtv}}, "valuation": {"implied": {"ev_ebitda": x}}}  # noqa: E731
+    recs = [rec("A", float(x)) for x in range(1, 10)] + [rec("B", 900.0), rec("A", 50.0, adtv=1e6)]  # an outlier and a stock nobody trades
+    cfg = {"corporate": {"use_peer_multiples": True, "min_peers": 8, "peer_min_adtv_usd": 50000, "peer_range": [0.5, 60], "multiples": {"default": {}, "B": {}}}}
     c = with_peer_multiples(cfg, recs)["corporate"]
     assert c["multiples"] == {"default": {"bear": 3, "base": 5, "bull": 7}, "A": {"bear": 3, "base": 5, "bull": 7}} and c["peer_counts"]["A"] == 9
 

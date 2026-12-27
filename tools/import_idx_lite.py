@@ -63,7 +63,8 @@ print(len(rows), "companies from", latest.name)
 
 (ROOT / "data/listed_shares.json").write_text(json.dumps({
     "source": f"IDX stock summary of {latest.stem}, via rgt88/idx-lite",
-    "shares": {r[0]: r[8] for r in sorted(read(latest)["stocks"]) if r[0] in codes and r[8]}}, indent=1) + "\n")
+    "date": latest.stem, "columns": "listed shares, official close",
+    "stocks": {r[0]: [r[8], r[1]] for r in sorted(read(latest)["stocks"]) if r[0] in codes and r[8] and r[1]}}).replace("], ", "],\n ") + "\n")
 
 hsc = read(a.idx / "hsc.json")
 (ROOT / "data/concentration.json").write_text(json.dumps({
