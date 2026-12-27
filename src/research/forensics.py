@@ -30,10 +30,16 @@ def _days(a: date, b: date) -> int:
 
 # --------------------------------------------------------------------------- periods
 
+def _quarter_before(d: date) -> date:
+    """31 Mar -> 31 Dec of the year before, 30 Jun -> 31 Mar, and so on."""
+    y, m = (d.year - 1, 12) if d.month <= 3 else (d.year, d.month - 3)
+    return date(y, m, 31 if m in (3, 12) else 30)
+
+
 def build_ttm(statements: list[Statement]) -> Optional[Statement]:
     """The latest twelve months, field by field, from either
     (a) FY(t-1) + YTD(t) - YTD(t-1), the way IDX interim reports are filed, or
-    (b) four consecutive stand-alone quarters, where a missing fourth quarter is the full year less the other three.
+    (b) four consecutive stand-alone quarters, where one missing quarter is the full year less the other three.
 
     A field that cannot be built stays empty. Profit can then still be current when cash flow is not.
     """
@@ -45,10 +51,10 @@ def build_ttm(statements: list[Statement]) -> Optional[Statement]:
         s = q.get(end)
         if s is not None and s.get(f) is not None:
             return s.get(f)
-        fy = next((a for a in annual if a.period_end == end), None)
+        fy = next((a for a in annual if 0 <= (a.period_end - end).days < 300), None)
         if fy is None or fy.get(f) is None:
             return None
-        rest = [q[d].get(f) for d in q if 0 < (end - d).days < 300]
+        rest = [q[d].get(f) for d in q if d != end and 0 <= (fy.period_end - d).days < 300]
         return fy.get(f) - sum(rest) if len(rest) == 3 and None not in rest else None
 
     options: list[tuple[Statement, str, Callable[[str], list[Optional[float]]]]] = []
@@ -61,10 +67,10 @@ def build_ttm(statements: list[Statement]) -> Optional[Statement]:
     if q and max(q) > last_fy:
         end = max(q)
         ends = [end]
-        known = sorted({*q, *(a.period_end for a in annual)}, reverse=True)
-        while len(ends) < 4 and (nxt := next((d for d in known if 80 <= (ends[-1] - d).days <= 100), None)):
-            ends.append(nxt)
-        if len(ends) == 4:
+        while len(ends) < 4:
+            ends.append(_quarter_before(ends[-1]))
+        ends = [next((d for d in q if abs((d - e).days) <= 6), e) for e in ends]
+        if end.day >= 25 and end.month % 3 == 0:
             options.append((q[end], "sum of 4 quarters", lambda f: [quarter(d, f) for d in ends]))
 
     # Newest first; on a tie prefer the filing-style YTD roll.
@@ -204,9 +210,16 @@ def accrual_ratio(periods: list[Period], t: dict, w: float) -> Check:
                  coverage=1 if p.prior else 0.9, detail=detail)
 
 
-def working_capital(statements: list[Statement], t: dict, w: float) -> Check:
+def working_capital(statements: list[Statement], periods: list[Period], t: dict, w: float) -> Check:
     id_, label = "working_capital", "Working-capital drift"
     cur, prev = _yoy(statements, "receivables", "inventory")
+    # Yahoo often lacks last year's third quarter. Then compare the newest twelve months with the last full year.
+    ttm = periods[-1].s
+    if ttm.basis == Basis.TTM and (cur is None or cur.period_end < ttm.period_end) and ttm.get("revenue") \
+            and any(ttm.get(f) is not None for f in ("receivables", "inventory")):
+        fy = next((p.s for p in reversed(periods) if p.s.basis == Basis.ANNUAL), None)
+        if fy and fy.get("revenue") and any(fy.get(f) is not None and ttm.get(f) is not None for f in ("receivables", "inventory")):
+            cur, prev = ttm, fy
     if cur is None:
         return _missing(id_, label, w, ["two comparable periods of revenue"])
     growth = lambda f: (lambda r: None if r is None else r - 1)(div(cur.get(f), prev.get(f)))  # noqa: E731
@@ -224,7 +237,7 @@ def working_capital(statements: list[Statement], t: dict, w: float) -> Check:
         return _missing(id_, label, w, missing)
     name, worst = max(gaps.items(), key=lambda kv: kv[1])
     status = Status.FAIL if worst > t["wc_gap_fail"] else Status.WARN if worst > t["wc_gap_warn"] else Status.PASS
-    detail = f"{cur.label}: {name} grew {worst * 100:+.0f} points against sales (scaled by size)."
+    detail = f"{cur.label} against {prev.label}: {name} grew {worst * 100:+.0f} points relative to sales (scaled by size)."
     pay = growth("payables")
     base = cogs if cogs is not None else rev
     if pay is not None and pay - base > t["wc_gap_fail"]:
@@ -441,6 +454,6 @@ def run_forensics(snap: Snapshot, thresholds: dict) -> ForensicResult:
         return ForensicResult(financial_checks(periods, t), _series(periods, snap.model), periods)
     w = t["weights_corporate"]
     cc, fired, assessed = cash_conversion(periods, t, w["cash_conversion"])
-    checks = [cc, accrual_ratio(periods, t, w["accruals"]), working_capital(snap.statements, t, w["working_capital"]),
+    checks = [cc, accrual_ratio(periods, t, w["accruals"]), working_capital(snap.statements, periods, t, w["working_capital"]),
               fcf_quality(periods, t, w["fcf_quality"]), leverage(periods, t, w["leverage"])]
     return ForensicResult(checks, _series(periods, snap.model), periods, fired, assessed)

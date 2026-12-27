@@ -82,6 +82,12 @@ def test_scenarios_are_ordered(records):
             assert v["bear"]["value"] <= v["base"]["value"] <= v["bull"]["value"]
 
 
+def test_old_accounts_get_no_rating(good, thresholds, markets):
+    good.is_synthetic = False
+    r = run(good, thresholds, markets)  # FY2025 seen from late December 2026
+    assert not r["period"]["current"] and r["default"]["rating"] == "NOT RATED"
+
+
 def test_new_listing_keeps_price_and_range_but_no_rating(good, thresholds, markets):
     good.prices = good.prices[-12:]
     r = run(good, thresholds, markets)

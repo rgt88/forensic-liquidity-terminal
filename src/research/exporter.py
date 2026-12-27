@@ -24,6 +24,9 @@ def analyse(snap: Snapshot, market: dict, thresholds: dict, val_cfg: dict, today
     f = run_forensics(snap, thresholds)
     m = run_microstructure(snap.prices, market, thresholds["market"])
     fs = forensic_score(f.checks, thresholds["forensic"])
+    period = _period(f, today, thresholds["freshness"]["current_days"])
+    if period and not period["current"] and not snap.is_synthetic:
+        fs["score"] = None  # a rating describes today, so old accounts do not get one
     cash = ks_cash(f, snap.model, thresholds["forensic"]["cash_conversion_floor"])
     gov, gov_warnings = ks_governance(snap, thresholds["governance"], market["free_float_min_pct"])
     fixed: list[KillSwitch] = [cash, gov]
@@ -55,17 +58,17 @@ def analyse(snap: Snapshot, market: dict, thresholds: dict, val_cfg: dict, today
             "notes": freshness_notes(snap, f, m, today, thresholds["freshness"]),
         },
         "chart": m.chart,
-        "period": _period(f, today),
+        "period": period,
     }
 
 
-def _period(f, today: date) -> dict | None:
-    """How current the figures are. `partial` lists tests that had to use an older period than the newest one."""
+def _period(f, today: date, current_days: int) -> dict | None:
+    """How current the figures are. `cash_label` is the newest period with cash flow."""
     if not f.periods:
         return None
     s = f.periods[-1].s
     cash = next((p.s for p in reversed(f.periods) if p.s.get("cfo") is not None), None)
-    return {"label": s.label, "end": s.period_end.isoformat(), "current": (today - s.period_end).days <= 200,
+    return {"label": s.label, "end": s.period_end.isoformat(), "current": (today - s.period_end).days <= current_days,
             "cash_label": cash.label if cash else None, "cash_current": cash is not None and cash.period_end == s.period_end}
 
 

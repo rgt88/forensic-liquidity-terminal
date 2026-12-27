@@ -79,6 +79,20 @@ def test_missing_fourth_quarter_comes_from_the_full_year():
     assert ttm.get("net_income") == 70 + 30 and ttm.get("cfo") is None
 
 
+def test_any_single_missing_quarter_is_filled():
+    q = [st(e, "discrete", 3, net_income=10) for e in (date(2025, 3, 31), date(2025, 6, 30), date(2025, 12, 31), date(2026, 3, 31), date(2026, 6, 30))]
+    ttm = build_ttm(snap(st(date(2025, 12, 31), net_income=100), *q).statements)
+    assert ttm.period_end == date(2026, 6, 30) and ttm.get("net_income") == 70 + 30
+
+
+def test_working_capital_uses_the_newest_balance_when_last_year_is_missing(t):
+    ends = [date(2025, 12, 31), date(2026, 3, 31), date(2026, 6, 30), date(2026, 9, 30)]
+    s = snap(st(date(2024, 12, 31), revenue=100, receivables=10), st(date(2025, 12, 31), revenue=100, receivables=10),
+             *[st(e, "discrete", 3, revenue=25, receivables=30) for e in ends])
+    c = working_capital(s.statements, analysis_periods(s), t, 15)
+    assert c.detail.startswith("TTM Sep 2026 against FY2025") and c.status == Status.FAIL
+
+
 def test_balance_and_profit_stay_current_without_quarterly_cash_flow(t):
     ends = [date(2025, 12, 31), date(2026, 3, 31), date(2026, 6, 30), date(2026, 9, 30)]
     s = snap(st(date(2025, 12, 31), net_income=30, cfo=30, capex=-5, short_term_debt=1, cash=9),
@@ -99,7 +113,7 @@ def test_early_ttm_does_not_double_count_last_year(t):
 def test_working_capital_compares_like_with_like(t):
     s = snap(st(date(2025, 9, 30), "ytd", 9, revenue=750, receivables=100), st(date(2025, 12, 31), revenue=1000, receivables=100),
              st(date(2026, 9, 30), "ytd", 9, revenue=825, receivables=200))
-    c = working_capital(s.statements, t, 15)
+    c = working_capital(s.statements, analysis_periods(s), t, 15)
     assert c.value == pytest.approx(0.90) and c.status == Status.FAIL and c.missing == ["inventory"]
 
 

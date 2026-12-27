@@ -150,6 +150,8 @@ def valuation(snap: Snapshot, f: ForensicResult, price: Optional[float], cfg: di
     if fx is None:
         return no(f"No exchange rate from {ccy} to {snap.price_currency}.")
     s = f.periods[-1].s
+    if s.get("equity_parent") is None:  # the newest quarter can lack its balance sheet
+        s = next((p.s for p in reversed(f.periods) if p.s.get("equity_parent") is not None), s)
     shares = snap.shares_outstanding or s.get("shares_outstanding")
     if not shares:
         return no("Share count not found.")
@@ -224,6 +226,8 @@ def valuation(snap: Snapshot, f: ForensicResult, price: Optional[float], cfg: di
         assumptions["Source"] = (f"override by {ov.reviewed_by}" if ov else "config/valuation.json" if not counts else
                                  f"quartiles of {counts[snap.sector if own else 'default']} {snap.sector + ' companies' if own else 'listed companies'}")
         method = ("EV/EBITDA" if kind == "ev_ebitda" else "EV/sales") + f" on {p.label}, less net debt and minorities"
+    if out["base"] > 4 * price:
+        return {**no(f"The formula gives {out['base'] / price:.0f} times the price. That is far more often bad data than a bargain, so it is withheld."), "implied": implied}
     if pb is not None and pb > 50:
         notes.append(f"P/B of {pb:.2f}x is extreme. Check reporting currency, units and share count before using this.")
     return {"method": method, "reason": None, "assumptions": assumptions, "implied": implied, "notes": notes,

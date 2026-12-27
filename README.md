@@ -97,7 +97,7 @@ Cash-flow tests are not used for banks, insurers, lenders and brokers, whose loa
 
 **Execution score, 0 to 100.** Ticket size 40, stability of trading 20, ATR extension 15, continuity 15, trend 10. A spike pattern caps it at 40.
 
-**Period.** Everything uses the latest twelve months (TTM), built from the four newest quarters or from FY + 9M - prior 9M. The balance sheet is the newest quarter. The last full year is a fallback, used only for figures Yahoo has no complete quarters for, and the site then says "not current" or names the older cash-flow period.
+**Period.** Everything uses the latest twelve months (TTM), built from the four newest quarters or from FY + 9M - prior 9M. The balance sheet is the newest quarter. The last full year is a fallback, used only for figures Yahoo has no complete quarters for, and the site then names the older period. A company whose newest accounts are more than 230 days old gets no rating.
 
 **Accruals.** `(net income - CFO - core investing cash flow) / average total assets`. When the excess comes only from investment, the result is "watch", not "fail".
 

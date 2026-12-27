@@ -5,7 +5,7 @@
     "cash_conversion_window": 3,
     "accrual_warn": 0.10,
     "accrual_fail": 0.20,
-    "operating_accrual_benign": 0.02,
+    "operating_accrual_benign": 0.05,
     "wc_gap_warn": 0.10,
     "wc_gap_fail": 0.25,
     "st_cover_warn": 1.0,
@@ -50,5 +50,5 @@
     "underweight_downside": -0.15,
     "block_at_kill_switches": 2
   },
-  "freshness": {"price_days": 7, "statement_days": 550}
+  "freshness": {"price_days": 7, "statement_days": 550, "current_days": 230}
 }
