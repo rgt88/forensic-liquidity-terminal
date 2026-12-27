@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from datetime import date
-from typing import Optional
+from typing import Callable, Optional
 
 from .schema import FLOW_FIELDS, Basis, Check, Snapshot, Statement, Status
 
@@ -31,40 +31,55 @@ def _days(a: date, b: date) -> int:
 # --------------------------------------------------------------------------- periods
 
 def build_ttm(statements: list[Statement]) -> Optional[Statement]:
-    """Latest twelve months, from either
+    """The latest twelve months, field by field, from either
     (a) FY(t-1) + YTD(t) - YTD(t-1), the way IDX interim reports are filed, or
-    (b) four consecutive stand-alone quarters.
+    (b) four consecutive stand-alone quarters, where a missing fourth quarter is the full year less the other three.
+
+    A field that cannot be built stays empty. Profit can then still be current when cash flow is not.
     """
     annual = [s for s in statements if s.basis == Basis.ANNUAL]
     last_fy = annual[-1].period_end if annual else date.min
-    options: list[tuple[Statement, str, list[tuple[int, Statement]]]] = []
+    q = {s.period_end: s for s in statements if s.basis == Basis.DISCRETE}
 
+    def quarter(end: date, f: str) -> Optional[float]:
+        s = q.get(end)
+        if s is not None and s.get(f) is not None:
+            return s.get(f)
+        fy = next((a for a in annual if a.period_end == end), None)
+        if fy is None or fy.get(f) is None:
+            return None
+        rest = [q[d].get(f) for d in q if 0 < (end - d).days < 300]
+        return fy.get(f) - sum(rest) if len(rest) == 3 and None not in rest else None
+
+    options: list[tuple[Statement, str, Callable[[str], list[Optional[float]]]]] = []
     for cur in (s for s in statements if s.basis == Basis.YTD and s.period_end > last_fy):
         prior = next((s for s in statements if s.basis == Basis.YTD and s.months == cur.months
                       and 360 <= (cur.period_end - s.period_end).days <= 370), None)
         if prior and annual and 360 >= (cur.period_end - last_fy).days:
-            options.append((cur, f"FY + {cur.months}M - prior {cur.months}M", [(1, annual[-1]), (1, cur), (-1, prior)]))
-
-    q = [s for s in statements if s.basis == Basis.DISCRETE]
-    if len(q) >= 4 and q[-1].period_end > last_fy:
-        last4 = q[-4:]
-        if all(80 <= _days(a.period_end, b.period_end) <= 100 for a, b in zip(last4, last4[1:])):
-            options.append((q[-1], "sum of 4 quarters", [(1, s) for s in last4]))
+            options.append((cur, f"FY + {cur.months}M - prior {cur.months}M", lambda f, c=cur, p=prior: [
+                annual[-1].get(f), c.get(f), None if p.get(f) is None else -p.get(f)]))
+    if q and max(q) > last_fy:
+        end = max(q)
+        ends = [end]
+        known = sorted({*q, *(a.period_end for a in annual)}, reverse=True)
+        while len(ends) < 4 and (nxt := next((d for d in known if 80 <= (ends[-1] - d).days <= 100), None)):
+            ends.append(nxt)
+        if len(ends) == 4:
+            options.append((q[end], "sum of 4 quarters", lambda f: [quarter(d, f) for d in ends]))
 
     # Newest first; on a tie prefer the filing-style YTD roll.
     options.sort(key=lambda o: (o[0].period_end, o[0].basis == Basis.YTD), reverse=True)
     for cur, how, parts in options:
         values, lineage = {}, {}
         for f in FLOW_FIELDS:
-            nums = [(k, s.get(f)) for k, s in parts]
-            if all(v is not None for _, v in nums):
-                values[f], lineage[f] = sum(k * v for k, v in nums), f"derived: {how}"
-        if values.get("net_income") is None or values.get("cfo") is None:
+            nums = parts(f)
+            if None not in nums:
+                values[f], lineage[f] = sum(nums), f"derived: {how}"
+        if values.get("net_income") is None and values.get("revenue") is None:
             continue
-        balance = cur
-        for f, v in balance.values.items():
+        for f, v in cur.values.items():
             if f not in FLOW_FIELDS and v is not None:
-                values[f], lineage[f] = v, balance.lineage.get(f, "")
+                values[f], lineage[f] = v, cur.lineage.get(f, "")
         return Statement(period_end=cur.period_end, months=12, basis=Basis.TTM, values=values, lineage=lineage)
     return None
 
@@ -132,8 +147,11 @@ def cash_conversion(periods: list[Period], t: dict, w: float) -> tuple[Check, li
         return cash_runway(latest, w), [], False
     ratios = {s.label: s.get("cfo") / s.get("net_income") for s in profitable}
     low = [k for k, r in ratios.items() if r < t["cash_conversion_floor"]]
-    avg = sum(max(-1, min(2, r)) for r in ratios.values()) / len(ratios)
-    fired = len(low) >= t["cash_conversion_min_periods"]
+    now, clip = ratios[latest.label], lambda r: max(-1, min(2, r))
+    # Half the score is today's condition, half is the record.
+    avg = 0.5 * clip(now) + 0.5 * sum(map(clip, ratios.values())) / len(ratios)
+    # An old problem that has been cured is history, so the latest period must be weak too.
+    fired = len(low) >= t["cash_conversion_min_periods"] and latest.label in low
     status = Status.FAIL if fired else Status.WARN if low else Status.PASS
     text = ", ".join(f"{k} {r:.2f}x" for k, r in ratios.items())
     detail = f"{text}. Floor {t['cash_conversion_floor']:.1f}x."
@@ -242,23 +260,24 @@ def fcf_quality(periods: list[Period], t: dict, w: float) -> Check:
     rows = [p.s for p in periods if p.s.get("cfo") is not None and p.s.get("capex") is not None]
     if not rows:
         return _missing(id_, label, w, ["cfo", "capex"])
-    annual = [s for s in rows if s.basis == Basis.ANNUAL][-3:] or rows[-1:]
-    cfo, capex = sum(s.get("cfo") for s in annual), -sum(s.get("capex") for s in annual)
-    span = annual[0].label if len(annual) == 1 else f"{annual[0].label} to {annual[-1].label}"
+    s = rows[-1]
+    cfo, capex = s.get("cfo"), -s.get("capex")
+    years = [r for r in rows if r.basis == Basis.ANNUAL][-3:]
+    long = div(sum(r.get("cfo") for r in years), -sum(r.get("capex") for r in years)) if len(years) == 3 else None
+    record = "" if long is None or long <= 0 else f" Over {years[0].label} to {years[-1].label} it covered {long:.2f}x."
     if cfo <= 0:
         return Check(id=id_, label=label, status=Status.FAIL, weight=w, score=0, unit="x", value=div(cfo, capex),
-                     detail=f"{span}: operations consumed cash, so all capex was funded from outside.")
+                     detail=f"{s.label}: operations consumed cash, so all capex was funded from outside.{record}")
     cover = cfo / capex if capex > 0 else 9.99
     status = Status.PASS if cover >= 1 else Status.WARN
     return Check(id=id_, label=label, status=status, weight=w, unit="x", value=cover,
                  score=interp(cover, [[0, 0], [0.5, 0.4], [1.0, 0.8], [1.5, 1.0]]),
-                 detail=f"{span}: operating cash covered {cover:.2f}x of capex."
-                        + ("" if cover >= 1 else " The rest came from debt, equity or cash on hand."))
+                 detail=f"{s.label}: operating cash covered {min(cover, 99):.2f}x of capex.{record}")
 
 
 def leverage(periods: list[Period], t: dict, w: float) -> Check:
     id_, label = "leverage", "Refinancing and lease stress"
-    s = periods[-1].s
+    s = next((p.s for p in reversed(periods) if p.s.get("short_term_debt") is not None and p.s.get("cash") is not None), periods[-1].s)
     debt, lease, cash = s.get("short_term_debt"), s.get("current_lease"), s.get("cash")
     if debt is None or cash is None:
         return _missing(id_, label, w, [f for f, v in (("short_term_debt", debt), ("cash", cash)) if v is None])

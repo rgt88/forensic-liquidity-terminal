@@ -45,7 +45,7 @@ def test_missing_input_is_missing_not_zero(t):
     assert c.status == Status.MISSING and c.score is None and c.missing == ["cfo", "cfi_core"]
 
 
-@pytest.mark.parametrize("cfo,fired,status", [((50, 90, 60), True, "fail"), ((90, 95, 60), False, "warn"), ((90, 95, 70), False, "pass")])
+@pytest.mark.parametrize("cfo,fired,status", [((50, 90, 60), True, "fail"), ((50, 60, 95), False, "warn"), ((90, 95, 60), False, "warn"), ((90, 95, 70), False, "pass")])
 def test_cash_divergence_needs_two_periods(t, cfo, fired, status):
     p = [Period(st(date(2023 + i, 12, 31), net_income=100, cfo=c)) for i, c in enumerate(cfo)]
     c, low, assessed = cash_conversion(p, t, 30)
@@ -71,6 +71,21 @@ def test_ttm_from_quarters_needs_no_gap():
     assert build_ttm(snap(fy, *q).statements).get("net_income") == 40
     q[0].period_end = date(2025, 6, 30)
     assert build_ttm(snap(fy, *q).statements) is None
+
+
+def test_missing_fourth_quarter_comes_from_the_full_year():
+    q = [st(e, "discrete", 3, net_income=10) for e in (date(2025, 3, 31), date(2025, 6, 30), date(2025, 9, 30), date(2026, 3, 31), date(2026, 6, 30), date(2026, 9, 30))]
+    ttm = build_ttm(snap(st(date(2025, 12, 31), net_income=100, cfo=90), *q).statements)
+    assert ttm.get("net_income") == 70 + 30 and ttm.get("cfo") is None
+
+
+def test_balance_and_profit_stay_current_without_quarterly_cash_flow(t):
+    ends = [date(2025, 12, 31), date(2026, 3, 31), date(2026, 6, 30), date(2026, 9, 30)]
+    s = snap(st(date(2025, 12, 31), net_income=30, cfo=30, capex=-5, short_term_debt=1, cash=9),
+             *[st(e, "discrete", 3, net_income=10, short_term_debt=50, cash=10) for e in ends])
+    p = analysis_periods(s)
+    assert p[-1].s.basis == "ttm" and leverage(p, t, 15).status == Status.FAIL
+    assert "FY2025" in cash_conversion(p, t, 30)[0].detail
 
 
 def test_early_ttm_does_not_double_count_last_year(t):

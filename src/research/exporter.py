@@ -55,7 +55,18 @@ def analyse(snap: Snapshot, market: dict, thresholds: dict, val_cfg: dict, today
             "notes": freshness_notes(snap, f, m, today, thresholds["freshness"]),
         },
         "chart": m.chart,
+        "period": _period(f, today),
     }
+
+
+def _period(f, today: date) -> dict | None:
+    """How current the figures are. `partial` lists tests that had to use an older period than the newest one."""
+    if not f.periods:
+        return None
+    s = f.periods[-1].s
+    cash = next((p.s for p in reversed(f.periods) if p.s.get("cfo") is not None), None)
+    return {"label": s.label, "end": s.period_end.isoformat(), "current": (today - s.period_end).days <= 200,
+            "cash_label": cash.label if cash else None, "cash_current": cash is not None and cash.period_end == s.period_end}
 
 
 def _slim(x):
@@ -80,7 +91,7 @@ def _row(rec: dict) -> dict:
                         "static": st and {k: st[k] for k in ("points", "weight", "cap")}},
         "kill_switches_fixed": [{"id": k["id"], "state": k["state"]} for k in rec["kill_switches_fixed"]],
         "valuation": {"scenarios": sc and {"base": {"upside": sc["base"]["upside"]}}},
-        "listed": rec["concentration_pct"] is not None,
+        "listed": rec["concentration_pct"] is not None, "period": rec["period"],
     })
 
 
@@ -166,7 +177,7 @@ def _dump(path: Path, obj) -> None:
     path.write_text(json.dumps(obj, allow_nan=False, separators=(",", ":"), default=str), encoding="utf-8")
 
 
-CSV_COLUMNS = ["ticker", "name", "sector", "is_synthetic", "stale", "rating", "composite", "forensic_score", "market_score", "completeness",
+CSV_COLUMNS = ["ticker", "name", "sector", "is_synthetic", "stale", "period", "cash_flow_period", "rating", "composite", "forensic_score", "market_score", "completeness",
                "kill_switches", "ks_cash", "ks_governance", "ks_liquidity", "last_price", "currency", "adtv_20d", "ticket",
                "participation", "days", "cost", "bear", "base", "bull"]
 
@@ -200,6 +211,7 @@ def export(records: list[dict], failures: list[dict], markets: dict, thresholds:
             d, s = r["default"], r["valuation"]["scenarios"] or {}
             w.writerow({
                 "ticker": r["ticker"], "name": r["name"], "sector": r["sector"], "is_synthetic": r["is_synthetic"], "stale": r["stale"],
+                "period": (r["period"] or {}).get("label"), "cash_flow_period": (r["period"] or {}).get("cash_label"),
                 "rating": d["rating"], "composite": d["composite"], "forensic_score": r["forensic"]["score"], "market_score": d["market_score"],
                 "completeness": r["forensic"]["completeness"], "kill_switches": d["tripped"],
                 "ks_cash": r["kill_switches_fixed"][0]["state"], "ks_governance": r["kill_switches_fixed"][1]["state"],

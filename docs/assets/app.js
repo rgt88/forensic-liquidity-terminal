@@ -30,6 +30,8 @@
   const score = (x) => (x == null ? "n/a" : Math.round(x));
   const num = (x, d = 1) => (x == null ? "n/a" : x.toFixed(d));
   const day = (s, full) => new Date(s + "T00:00:00Z").toLocaleDateString("en-GB", { timeZone: "UTC", day: "numeric", month: "short", ...(full ? { year: "numeric" } : {}) });
+  /** Which months the accounts cover, and whether that is current. */
+  const asOf = (p) => (!p ? "No accounts" : p.label.replace("TTM ", "12 months to ") + (p.current ? "" : ", not current"));
   const NAMES = { KS_CASH_DIVERGENCE: "Cash divergence", KS_GOVERNANCE_OVERRIDE: "Governance", KS_LIQUIDITY_TRAP: "Liquidity trap" };
   const STATES = { tripped: "Tripped", clear: "Clear", not_assessed: "Not assessed" };
   const RATINGS = { OVERWEIGHT: ["Overweight", "M5 0L10 9H0Z"], NEUTRAL: ["Neutral", "M0 1H10V8H0Z"], UNDERWEIGHT: ["Underweight", "M5 9L0 0H10Z"], "NOT RATED": ["Not rated", "M0 4H10V5.5H0Z"] };
@@ -104,7 +106,7 @@
       <div class="filters">
         <label>Search<input type="search" data-k="q" placeholder="Ticker or name" value="${esc(state.q)}"></label>
         <label>Sector<select data-k="sector">${options([["", "All sectors"], ...sectors.map((s) => [s, s])], state.sector)}</select></label>
-        <label>Red flags<select data-k="flag">${options([["", "Any state"], ["1", "At least one tripped"], ["2", "Overweight blocked (2 or more)"], ["KS_CASH_DIVERGENCE", "Cash divergence tripped"], ["KS_GOVERNANCE_OVERRIDE", "Governance tripped"], ["KS_LIQUIDITY_TRAP", "Liquidity trap tripped"], ["none", "None tripped"], ["listed", "On the concentration list"]], state.flag)}</select></label>
+        <label>Red flags<select data-k="flag">${options([["", "Any state"], ["1", "At least one tripped"], ["2", "Overweight blocked (2 or more)"], ["KS_CASH_DIVERGENCE", "Cash divergence tripped"], ["KS_GOVERNANCE_OVERRIDE", "Governance tripped"], ["KS_LIQUIDITY_TRAP", "Liquidity trap tripped"], ["none", "None tripped"], ["listed", "On the concentration list"], ["old", "Accounts not current"]], state.flag)}</select></label>
         <label>Ticket against ADTV<select data-k="impact">${options([["", "Any size"], ["ok", "Up to 10%"], ["warn", "10% to 25%"], ["over", "Above 25%"]], state.impact)}</select></label>
         <label>Rating<select data-k="rating">${options([["", "Any rating"], ...Object.entries(RATINGS).map(([k, v]) => [k, v[0]])], state.rating)}</select></label>
         <label>Forensic score<select data-k="min">${options([["0", "Any score"], ["40", "40 or more"], ["60", "60 or more"], ["80", "80 or more"]], state.min)}</select></label>
@@ -118,20 +120,20 @@
       const rows = all.filter(({ r, e }) => {
         const p = e.participation;
         return (!state.q || (r.ticker + " " + r.name).toLowerCase().includes(state.q.toLowerCase())) && (!state.sector || r.sector === state.sector)
-          && (!state.flag || (state.flag === "listed" ? r.listed : state.flag === "none" ? e.tripped === 0 : /^\d$/.test(state.flag) ? e.tripped >= +state.flag : e.switches.some((k) => k.id === state.flag && k.state === "tripped")))
+          && (!state.flag || (state.flag === "listed" ? r.listed : state.flag === "old" ? !r.period || !r.period.current : state.flag === "none" ? e.tripped === 0 : /^\d$/.test(state.flag) ? e.tripped >= +state.flag : e.switches.some((k) => k.id === state.flag && k.state === "tripped")))
           && (!state.impact || (state.impact === "ok" ? p != null && p <= c.participation_warn : state.impact === "warn" ? p > c.participation_warn && p <= c.participation_kill : p == null || p > c.participation_kill))
           && (!state.rating || e.rating === state.rating)
           && (+state.min === 0 || (r.forensic.score ?? -1) >= +state.min);
       }).sort(SORTS[state.sort][1]);
       const c0 = U.coverage;
-      $("#count").textContent = `${rows.length} of ${all.length} companies.` + (c0.with_statements < c0.companies ? ` Financial statements are in for ${c0.with_statements}. Each run adds more.` : "");
+      $("#count").textContent = `${rows.length} of ${all.length} companies.` + (c0.with_statements < c0.companies ? ` Yahoo has accounts for ${c0.with_statements} of them.` : "");
       const rest = rows.length - state.show;
       $("#more").innerHTML = rest > 0 ? `<button class="btn" type="button" data-more style="margin-top:12px">Show ${Math.min(40, rest)} more</button>` : "";
       $("#rows").innerHTML = rows.length ? `<table class="radar"><thead><tr><th scope="col"><button data-s="ticker">Company</button></th><th scope="col">Rating</th><th scope="col"><button data-s="tripped">Kill-switches</button></th><th scope="col" class="num"><button data-s="forensic">Forensic</button></th><th scope="col" class="num">Execution</th><th scope="col"><button data-s="impact">Ticket / ADTV</button></th><th scope="col" class="num">Days to exit</th><th scope="col" class="num"><button data-s="upside">Base case</button></th><th scope="col" class="num opt">Data found</th></tr></thead><tbody>` + rows.slice(0, state.show).map(({ r, e }) => {
         const up = r.valuation.scenarios ? r.valuation.scenarios.base.upside : null;
         const why = e.rating === "NOT RATED" ? "Needs more data" : e.capped ? "Capped by switches" : e.overweight_blocked ? "Overweight blocked" : "";
         return `<tr class="${e.overweight_blocked ? "hot" : ""}"><td class="who"><a href="#/sheet/${encodeURIComponent(r.ticker)}">${esc(r.ticker)}</a><small>${esc(r.name)}${r.stale ? `. Last trade ${day(r.market_data.metrics.last_date, true)}` : ""}</small></td>
-          <td class="rate">${rating(e)}<span class="tag">${why}</span></td><td class="trio-cell"><div class="trio">${e.switches.map((k) => breaker(k)).join("")}</div></td>
+          <td class="rate">${rating(e)}<span class="tag">${why}</span><span class="tag">${asOf(r.period)}</span></td><td class="trio-cell"><div class="trio">${e.switches.map((k) => breaker(k)).join("")}</div></td>
           <td class="num m" data-l="Forensic">${score(r.forensic.score)}</td><td class="num m" data-l="Execution">${score(e.market_score)}</td><td class="imp">${meter(e)}</td>
           <td class="num opt2 m" data-l="Days to exit">${num(e.days)}</td><td class="num m" data-l="Base case"><span class="${up > 0 ? "up" : up < 0 ? "dn" : ""}">${signed(up)}</span></td><td class="num opt">${pct(r.forensic.completeness)}</td></tr>`;
       }).join("") + "</tbody></table>" : `<p class="empty">No company matches these filters. Set one of them back to "Any".</p>`;
@@ -147,7 +149,7 @@
     const cols = (rows) => table([["Item"], ...S.map((s) => [esc(s.period), 1])], rows);
     const line = (name, f) => `<tr><th scope="row">${name}</th>${S.map((s) => `<td class="num">${f(s)}</td>`).join("")}</tr>`;
     view.innerHTML = `<div class="bar-row">${picker("sheet", "Open another company", "Ticker or name")}<div class="actions"><a class="btn" href="#/memo/${encodeURIComponent(t)}">Open IC memo</a></div></div>
-      <div class="head"><div><h1>${esc(r.ticker)}</h1><p>${esc(r.name)}. ${esc(r.sector)}.</p></div>
+      <div class="head"><div><h1>${esc(r.ticker)}</h1><p>${esc(r.name)}. ${esc(r.sector)}.</p><p class="sub">Accounts: ${asOf(r.period)}${r.period && r.model === "corporate" && !r.period.cash_current ? `. Cash flow: ${r.period.cash_label ? `${esc(r.period.cash_label)}, the newest Yahoo has` : "none on Yahoo"}` : ""}.</p></div>
         <div class="price">${m.last_price ? `<b>${money(m.last_price, ccy)}</b><br><span class="sub">Close on ${day(m.last_date, true)}</span>` : ""}</div></div>
       <div id="live"></div>
       <section><h2>Price, trend and where volume traded</h2><div class="sheet body">${md.ok ? `
@@ -179,7 +181,7 @@
         <div class="verdict"><div>${rating(e)}<p class="sub">${e.rating === "NOT RATED" ? `Under half of the scored inputs were found, or trading data is missing. See the data trail.` : e.capped ? "Scores allow overweight. Two or more tripped switches block it." : e.overweight_blocked ? "Overweight is blocked: two or more switches tripped." : `At a ticket of ${money(now, ccy)}.`}</p>
           <div class="scores">${bar("Forensic", r.forensic.score)}${bar("Execution", e.market_score)}${bar("Composite", e.composite)}</div></div>
           <div><h3>Valuation range per share</h3>${v.scenarios ? `<div class="plot" id="range"></div><p class="sub">${esc(v.method)}. Base case ${signed(v.scenarios.base.upside)} against price. Uses house assumptions: ${esc(Object.entries(v.assumptions).map(([k, x]) => `${k} ${typeof x === "number" ? (x < 1 ? pct(x, 1) : x + "x") : x}`).join(", "))}.</p>${v.notes.length ? list(v.notes) : ""}` : `<p style="margin-top:8px">No range. ${esc(v.reason)}</p>`}
-          ${Object.keys(v.implied).length ? `<p class="sub" style="margin-top:8px">Priced today at ${[["pe", "P/E"], ["pb", "P/B"], ["ev_ebitda", "EV/EBITDA"], ["ev_revenue", "EV/sales"]].filter(([k]) => v.implied[k] != null).map(([k, n]) => `${num(v.implied[k])}x ${n}`).join(", ")}${v.implied.roe_priced_in != null ? `. The price assumes a ${pct(v.implied.roe_priced_in, 1)} ROE; the recent average was ${pct(v.implied.roe, 1)}` : ""}.</p>` : ""}</div></div>`;
+          ${Object.keys(v.implied).length ? `<p class="sub" style="margin-top:8px">Priced today at ${[["pe", "P/E"], ["pb", "P/B"], ["ev_ebitda", "EV/EBITDA"], ["ev_revenue", "EV/sales"]].filter(([k]) => v.implied[k] != null).map(([k, n]) => `${num(v.implied[k])}x ${n}`).join(", ")}${v.implied.roe_priced_in != null ? `. The price assumes a ${pct(v.implied.roe_priced_in, 1)} ROE; it earns ${pct(v.implied.roe, 1)}` : ""}.</p>` : ""}</div></div>`;
       if (v.scenarios) Charts.range($("#range"), v.scenarios, m.last_price, (x) => money(x, ccy));
       const std = U.markets[r.market].standard_tickets, set = [...new Set([...std, now])].sort((a, b) => a - b);
       if (!md.ok) { $("#sim").innerHTML = `<p class="body">${esc(md.reason)}</p>`; return; }
@@ -227,7 +229,7 @@
         cond("Trend", met("regime", (x) => x || "History too short")), cond("ATR extension", met("extension_atr", (x) => num(x))), cond("ADTV_20D", met("adtv_20d", (x, r) => money(x, r.currency))),
         cond("Price", met("last_price", (x, r) => money(x, r.currency))),
         ...["bear", "base", "bull"].map((k) => cond(k[0].toUpperCase() + k.slice(1) + " value", (r) => (r.valuation.scenarios ? `${money(r.valuation.scenarios[k].value, r.currency)} <small>${signed(r.valuation.scenarios[k].upside)}</small>` : "n/a"))),
-        cond("Data found", (r) => pct(r.forensic.completeness)), cond("Latest period", (r) => esc(r.lineage.latest_period || "none")),
+        cond("Data found", (r) => pct(r.forensic.completeness)), cond("Accounts", (r) => asOf(r.period)),
       ]);
     };
     view.onclick = (e) => { const b = e.target.closest("[data-drop]"); if (b) { state.compare = state.compare.filter((t) => t !== b.dataset.drop); draw().catch(fail); } };

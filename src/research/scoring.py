@@ -169,9 +169,11 @@ def valuation(snap: Snapshot, f: ForensicResult, price: Optional[float], cfg: di
         if ccy not in c["cost_of_equity"]:
             return no(f"No cost of equity set for {ccy}.")
         coe, g = c["cost_of_equity"][ccy], c["growth"][ccy]
-        # One lucky or unlucky year should not set a permanent value, so use up to three periods.
-        years = [(p.s.get("net_income_parent") if p.s.get("net_income_parent") is not None else p.s.get("net_income"), p.avg("equity_parent")) for p in f.periods[-3:]]
+        # Banks are valued on today's return. Other financials book market gains, so one year can be luck: average three.
+        years = [(p.s.get("net_income_parent") if p.s.get("net_income_parent") is not None else p.s.get("net_income"), p.avg("equity_parent")) for p in f.periods[-1 if snap.model == "bank" else -3:]]
         years = [n / e for n, e in years if n is not None and e and e > 0]
+        if not years:
+            return no("Needs parent equity and parent net income.")
         roe = sum(years) / len(years)
         out = {}
         for k, sc in c["scenarios"].items():
@@ -181,7 +183,7 @@ def valuation(snap: Snapshot, f: ForensicResult, price: Optional[float], cfg: di
         if roe <= g:
             return {**no(f"ROE of {roe:.1%} is below the assumed long-term growth of {g:.1%}, so the P/B formula has no meaning."), "implied": implied}
         implied["roe_priced_in"] = g + pb * (coe - g)
-        assumptions = {"Average ROE": roe, "Cost of equity": coe, "Long-term growth": g}
+        assumptions = {"ROE used" if snap.model == "bank" else "Average ROE": roe, "Cost of equity": coe, "Long-term growth": g}
         method = "Justified P/B = (ROE - g) / (CoE - g)"
     else:
         c = cfg["corporate"]
@@ -195,6 +197,8 @@ def valuation(snap: Snapshot, f: ForensicResult, price: Optional[float], cfg: di
         metric = p.get(metric_name)
         if metric <= 0:
             return {**no("EBITDA is negative. Add an EV/sales range to the override file if you want one."), "implied": implied}
+        # Balance sheet: the newest one that has cash and debt.
+        s = next((q.s for q in reversed(f.periods) if q.s.get("cash") is not None and any(q.s.get(x) is not None for x in ("total_debt", "short_term_debt", "long_term_debt"))), s)
         debt = [s.get(x) for x in ("short_term_debt", "current_lease", "long_term_debt", "long_term_lease")]
         gross = s.get("total_debt") if s.get("total_debt") is not None else sum(x or 0 for x in debt)
         if s.get("cash") is None or (s.get("total_debt") is None and debt[0] is None and debt[2] is None):
@@ -267,7 +271,7 @@ def freshness_notes(snap: Snapshot, f: ForensicResult, m: MarketResult, today, c
         if age > cfg["statement_days"]:
             notes.append(f"Latest financials are {age} days old.")
         if f.periods[-1].s.basis == Basis.ANNUAL and age > 200:
-            notes.append("No twelve-month roll-forward: interim statements are missing or incomplete.")
+            notes.append("Not current: Yahoo has no complete interim figures for this year, so the last full year is used.")
     if snap.fx_price_per_usd is None:
         notes.append("No USD rate, so ticket sizes show in local currency only.")
     return notes

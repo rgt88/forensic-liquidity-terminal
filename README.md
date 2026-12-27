@@ -73,7 +73,7 @@ python -m http.server -d docs            # then open http://localhost:8000
 
 | Switch | Trips when |
 |---|---|
-| `KS_CASH_DIVERGENCE` | CFO / net income is under 0.7x in two or more of the last three periods with positive net income |
+| `KS_CASH_DIVERGENCE` | CFO / net income is under 0.7x now and in at least one more of the last three periods, counting only periods with positive net income |
 | `KS_GOVERNANCE_OVERRIDE` | An override file records a qualified opinion, free float under 7.5%, pledging over 50%, related parties owing over 50% of receivables, suspension or special monitoring, or a forced flag |
 | `KS_LIQUIDITY_TRAP` | Ticket is over 25% of ADTV_20D. Also trips on a price-and-volume spike when the ticket is over 25% of the traded value that came *before* it |
 
@@ -97,6 +97,8 @@ Cash-flow tests are not used for banks, insurers, lenders and brokers, whose loa
 
 **Execution score, 0 to 100.** Ticket size 40, stability of trading 20, ATR extension 15, continuity 15, trend 10. A spike pattern caps it at 40.
 
+**Period.** Everything uses the latest twelve months (TTM), built from the four newest quarters or from FY + 9M - prior 9M. The balance sheet is the newest quarter. The last full year is a fallback, used only for figures Yahoo has no complete quarters for, and the site then says "not current" or names the older cash-flow period.
+
 **Accruals.** `(net income - CFO - core investing cash flow) / average total assets`. When the excess comes only from investment, the result is "watch", not "fail".
 
 **Rating.** Composite is 60% forensic and 40% execution. Overweight needs 70 or more, a base case at least 15% above the price, and fewer than two tripped switches.
@@ -104,7 +106,7 @@ Cash-flow tests are not used for banks, insurers, lenders and brokers, whose loa
 **Valuation.** A rough range, not a forecast.
 
 - Corporates: EV/EBITDA less net debt and minorities. Bear, base and bull are the 25th percentile, median and 75th percentile of the sector's companies that trade at least $50,000 a day. A sector with fewer than eight usable companies borrows the whole market's.
-- Banks and other financials: justified P/B on the average ROE of up to three periods, with a 13.2% cost of equity and 6.5% long-term growth.
+- Banks and other financials: justified P/B with a 13.2% cost of equity and 6.5% long-term growth.
 - No range is shown when the formula has no meaning, for example when debt exceeds the value of the business.
 
 ## Add a filing or a governance flag
