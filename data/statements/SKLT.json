@@ -1,7 +1,19 @@
 {
  "ticker": "SKLT",
  "source": "yfinance:SKLT.JK",
- "fetched_at": "2026-12-27T12:55:07+00:00",
+ "fetched_at": "2026-12-27T16:15:05+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3059466895360.0,
+  "net_income_parent": 109131218944.0,
+  "ebitda": 205998735360.0,
+  "cfo": 177881858048.0,
+  "cash": 163706994688.0,
+  "total_debt": 402304991232.0,
+  "book_value_per_share": 129.749,
+  "current_ratio": 1.51
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6238103600.0,
  "statements": [

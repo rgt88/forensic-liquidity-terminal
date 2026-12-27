@@ -1,7 +1,19 @@
 {
  "ticker": "WINS",
  "source": "yfinance:WINS.JK",
- "fetched_at": "2026-12-27T12:36:51+00:00",
+ "fetched_at": "2026-12-27T16:00:31+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 98840072.0,
+  "net_income_parent": 28511434.0,
+  "ebitda": 56037944.0,
+  "cfo": 48480220.0,
+  "cash": 48359480.0,
+  "total_debt": 117211616.0,
+  "book_value_per_share": 0.041,
+  "current_ratio": 3.626
+ },
  "statement_currency": "USD",
  "shares_outstanding": 4463207093.0,
  "statements": [

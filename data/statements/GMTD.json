@@ -1,7 +1,19 @@
 {
  "ticker": "GMTD",
  "source": "yfinance:GMTD.JK",
- "fetched_at": "2026-12-27T12:52:30+00:00",
+ "fetched_at": "2026-12-27T16:12:46+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 345497632768.0,
+  "net_income_parent": 57956503552.0,
+  "ebitda": 58637828096.0,
+  "cfo": -61484126208.0,
+  "cash": 32699240448.0,
+  "total_debt": 127728968.0,
+  "book_value_per_share": 905.024,
+  "current_ratio": 2.886
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1015380000.0,
  "statements": [

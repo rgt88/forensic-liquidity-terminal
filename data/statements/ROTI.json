@@ -1,7 +1,19 @@
 {
  "ticker": "ROTI",
  "source": "yfinance:ROTI.JK",
- "fetched_at": "2026-12-27T12:36:35+00:00",
+ "fetched_at": "2026-12-27T16:00:15+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3754459136000.0,
+  "net_income_parent": 177085251584.0,
+  "ebitda": 477107912704.0,
+  "cfo": 428177063936.0,
+  "cash": 182490447872.0,
+  "total_debt": 883539705856.0,
+  "book_value_per_share": 292.865,
+  "current_ratio": 0.909
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5622275488.0,
  "statements": [

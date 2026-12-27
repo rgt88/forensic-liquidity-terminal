@@ -1,7 +1,19 @@
 {
  "ticker": "MIKA",
  "source": "yfinance:MIKA.JK",
- "fetched_at": "2026-12-27T13:02:20+00:00",
+ "fetched_at": "2026-12-27T15:55:38+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5655283892224.0,
+  "net_income_parent": 1432692457472.0,
+  "ebitda": 2276088872960.0,
+  "cfo": 1961736929280.0,
+  "cash": 2720856014848.0,
+  "total_debt": 9160404992.0,
+  "book_value_per_share": 554.697,
+  "current_ratio": 4.498
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 13888719600.0,
  "statements": [

@@ -1,11 +1,23 @@
 {
  "ticker": "KBAG",
  "source": "yfinance:KBAG.JK",
- "fetched_at": "2026-12-27T12:44:04+00:00",
+ "fetched_at": "2026-12-27T15:42:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 17966870528.0,
+  "net_income_parent": -12315591680.0,
+  "ebitda": -17113600000.0,
+  "cfo": 7475093504.0,
+  "cash": 29872756736.0,
+  "total_debt": 3432018432.0,
+  "book_value_per_share": 46.766,
+  "current_ratio": 3.645
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7150002603.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

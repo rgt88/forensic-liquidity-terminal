@@ -1,7 +1,17 @@
 {
  "ticker": "BSIM",
  "source": "yfinance:BSIM.JK",
- "fetched_at": "2026-12-27T12:52:41+00:00",
+ "fetched_at": "2026-12-27T16:12:53+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 2950315900928.0,
+  "net_income_parent": 270568996864.0,
+  "cfo": -7084440027136.0,
+  "cash": 9028984897536.0,
+  "total_debt": 5170681872384.0,
+  "book_value_per_share": 422.671
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 19716162403.0,
  "statements": [

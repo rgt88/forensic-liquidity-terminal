@@ -1,7 +1,19 @@
 {
  "ticker": "AMAN",
  "source": "yfinance:AMAN.JK",
- "fetched_at": "2026-12-27T12:53:24+00:00",
+ "fetched_at": "2026-12-27T16:13:38+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 254244290560.0,
+  "net_income_parent": 63130906624.0,
+  "ebitda": 119029178368.0,
+  "cfo": 16233118720.0,
+  "cash": 43516116992.0,
+  "total_debt": 307238338560.0,
+  "book_value_per_share": 226.508,
+  "current_ratio": 2.103
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3873500000.0,
  "statements": [

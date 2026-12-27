@@ -1,7 +1,19 @@
 {
  "ticker": "ELTY",
  "source": "yfinance:ELTY.JK",
- "fetched_at": "2026-12-27T12:32:50+00:00",
+ "fetched_at": "2026-12-27T15:57:02+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1384117043200.0,
+  "net_income_parent": -21723000832.0,
+  "ebitda": 137432997888.0,
+  "cfo": 39538999296.0,
+  "cash": 124160999424.0,
+  "total_debt": 1091907026944.0,
+  "book_value_per_share": 127.251,
+  "current_ratio": 0.843
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1400000000.0,
  "statements": [

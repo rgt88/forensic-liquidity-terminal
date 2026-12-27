@@ -1,7 +1,19 @@
 {
  "ticker": "MYOH",
  "source": "yfinance:MYOH.JK",
- "fetched_at": "2026-12-27T12:51:16+00:00",
+ "fetched_at": "2026-12-27T16:11:46+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 174828272.0,
+  "net_income_parent": 20947006.0,
+  "ebitda": 40777120.0,
+  "cfo": 36124664.0,
+  "cash": 101682600.0,
+  "total_debt": 14475338.0,
+  "book_value_per_share": 0.083,
+  "current_ratio": 5.899
+ },
  "statement_currency": "USD",
  "shares_outstanding": 2206312500.0,
  "statements": [

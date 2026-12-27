@@ -1,11 +1,23 @@
 {
  "ticker": "RBMS",
  "source": "yfinance:RBMS.JK",
- "fetched_at": "2026-12-27T12:39:03+00:00",
+ "fetched_at": "2026-12-27T15:39:35+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 256192446464.0,
+  "net_income_parent": 10921818112.0,
+  "ebitda": 41212702720.0,
+  "cfo": 32765566976.0,
+  "cash": 52707831808.0,
+  "total_debt": 127562645504.0,
+  "book_value_per_share": 188.561,
+  "current_ratio": 2.008
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 260000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

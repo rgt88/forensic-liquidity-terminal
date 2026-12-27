@@ -1,11 +1,23 @@
 {
  "ticker": "MANG",
  "source": "yfinance:MANG.JK",
- "fetched_at": "2026-12-27T12:31:02+00:00",
+ "fetched_at": "2026-12-27T15:36:38+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 33340657664.0,
+  "net_income_parent": -12028909568.0,
+  "ebitda": -4900176896.0,
+  "cfo": 3717562624.0,
+  "cash": 329739648.0,
+  "total_debt": 20642152448.0,
+  "book_value_per_share": 34.262,
+  "current_ratio": 2.128
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3812612279.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

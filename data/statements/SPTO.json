@@ -1,7 +1,19 @@
 {
  "ticker": "SPTO",
  "source": "yfinance:SPTO.JK",
- "fetched_at": "2026-12-27T12:39:12+00:00",
+ "fetched_at": "2026-12-27T16:02:19+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2816591265792.0,
+  "net_income_parent": 246322921472.0,
+  "ebitda": 384861306880.0,
+  "cfo": 508377497600.0,
+  "cash": 259739697152.0,
+  "total_debt": 179884392448.0,
+  "book_value_per_share": 654.701,
+  "current_ratio": 1.88
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2700000000.0,
  "statements": [

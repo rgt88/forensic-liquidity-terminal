@@ -1,7 +1,19 @@
 {
  "ticker": "KEJU",
  "source": "yfinance:KEJU.JK",
- "fetched_at": "2026-12-27T12:48:35+00:00",
+ "fetched_at": "2026-12-27T16:09:32+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1857501921280.0,
+  "net_income_parent": 193117880320.0,
+  "ebitda": 264480702464.0,
+  "cfo": 79086166016.0,
+  "cash": 127658270720.0,
+  "total_debt": 95000002560.0,
+  "book_value_per_share": 161.634,
+  "current_ratio": 1.506
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5607843999.0,
  "statements": [

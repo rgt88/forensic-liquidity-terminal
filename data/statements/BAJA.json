@@ -1,7 +1,19 @@
 {
  "ticker": "BAJA",
  "source": "yfinance:BAJA.JK",
- "fetched_at": "2026-12-27T12:34:05+00:00",
+ "fetched_at": "2026-12-27T15:58:16+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1193546874880.0,
+  "net_income_parent": 33881067520.0,
+  "ebitda": 97201373184.0,
+  "cfo": 70696353792.0,
+  "cash": 42046300160.0,
+  "total_debt": 410485194752.0,
+  "book_value_per_share": 35.302,
+  "current_ratio": 0.884
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2700000000.0,
  "statements": [

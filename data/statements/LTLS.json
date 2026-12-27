@@ -1,7 +1,19 @@
 {
  "ticker": "LTLS",
  "source": "yfinance:LTLS.JK",
- "fetched_at": "2026-12-27T12:47:48+00:00",
+ "fetched_at": "2026-12-27T16:08:51+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 10575115452416.0,
+  "net_income_parent": 225142996992.0,
+  "ebitda": 840889991168.0,
+  "cfo": 446641012736.0,
+  "cash": 354827993088.0,
+  "total_debt": 1522742984704.0,
+  "book_value_per_share": 2363.43,
+  "current_ratio": 1.153
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1464688800.0,
  "statements": [

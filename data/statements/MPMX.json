@@ -1,7 +1,19 @@
 {
  "ticker": "MPMX",
  "source": "yfinance:MPMX.JK",
- "fetched_at": "2026-12-27T12:32:22+00:00",
+ "fetched_at": "2026-12-27T15:56:30+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 16133074714624.0,
+  "net_income_parent": 559042002944.0,
+  "ebitda": 784878010368.0,
+  "cfo": 848188014592.0,
+  "cash": 2400750927872.0,
+  "total_debt": 25524000768.0,
+  "book_value_per_share": 1316.806,
+  "current_ratio": 1.612
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4385653276.0,
  "statements": [

@@ -1,11 +1,23 @@
 {
  "ticker": "MEDS",
  "source": "yfinance:MEDS.JK",
- "fetched_at": "2026-12-27T12:37:19+00:00",
+ "fetched_at": "2026-12-27T15:38:55+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 23221751808.0,
+  "net_income_parent": -656558016.0,
+  "ebitda": 3756715264.0,
+  "cfo": 822088256.0,
+  "cash": 1456913536.0,
+  "total_debt": 5358502400.0,
+  "book_value_per_share": 32.184,
+  "current_ratio": 1.086
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1562500000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

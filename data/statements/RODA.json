@@ -1,7 +1,19 @@
 {
  "ticker": "RODA",
  "source": "yfinance:RODA.JK",
- "fetched_at": "2026-12-27T12:46:38+00:00",
+ "fetched_at": "2026-12-27T16:07:59+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 52807012352.0,
+  "net_income_parent": -61777117184.0,
+  "ebitda": -6154443776.0,
+  "cfo": 83552755712.0,
+  "cash": 39141249024.0,
+  "total_debt": 971909169152.0,
+  "book_value_per_share": 136.742,
+  "current_ratio": 6.189
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 13592128209.0,
  "statements": [

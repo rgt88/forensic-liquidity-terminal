@@ -1,7 +1,19 @@
 {
  "ticker": "PTIS",
  "source": "yfinance:PTIS.JK",
- "fetched_at": "2026-12-27T12:53:03+00:00",
+ "fetched_at": "2026-12-27T16:13:19+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 15806228.0,
+  "net_income_parent": -188696.0,
+  "ebitda": 4069456.0,
+  "cfo": 6080268.0,
+  "cash": 681144.0,
+  "total_debt": 1365090.0,
+  "book_value_per_share": 0.037,
+  "current_ratio": 2.195
+ },
  "statement_currency": "USD",
  "shares_outstanding": 550165300.0,
  "statements": [

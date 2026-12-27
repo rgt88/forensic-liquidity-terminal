@@ -1,7 +1,19 @@
 {
  "ticker": "JSMR",
  "source": "yfinance:JSMR.JK",
- "fetched_at": "2026-12-27T13:00:23+00:00",
+ "fetched_at": "2026-12-27T15:51:26+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 29629511368704.0,
+  "net_income_parent": 3589146935296.0,
+  "ebitda": 12817755275264.0,
+  "cfo": 7562142941184.0,
+  "cash": 6363482161152.0,
+  "total_debt": 77765600608256.0,
+  "book_value_per_share": 5209.017,
+  "current_ratio": 0.424
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7257871199.0,
  "statements": [

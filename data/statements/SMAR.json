@@ -1,7 +1,19 @@
 {
  "ticker": "SMAR",
  "source": "yfinance:SMAR.JK",
- "fetched_at": "2026-12-27T12:35:32+00:00",
+ "fetched_at": "2026-12-27T15:59:26+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 90178559410176.0,
+  "net_income_parent": 5048198234112.0,
+  "ebitda": 8257873117184.0,
+  "cfo": 4045224017920.0,
+  "cash": 1524860059648.0,
+  "total_debt": 17300388315136.0,
+  "book_value_per_share": 9002.04,
+  "current_ratio": 1.46
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2872193366.0,
  "statements": [

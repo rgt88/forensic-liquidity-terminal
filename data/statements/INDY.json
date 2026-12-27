@@ -1,7 +1,19 @@
 {
  "ticker": "INDY",
  "source": "yfinance:INDY.JK",
- "fetched_at": "2026-12-27T13:00:02+00:00",
+ "fetched_at": "2026-12-27T15:50:56+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2430254848.0,
+  "net_income_parent": 25758952.0,
+  "ebitda": 211574080.0,
+  "cfo": 129574488.0,
+  "cash": 594157824.0,
+  "total_debt": 1284392832.0,
+  "book_value_per_share": 0.234,
+  "current_ratio": 1.849
+ },
  "statement_currency": "USD",
  "shares_outstanding": 5207376300.0,
  "statements": [

@@ -1,11 +1,23 @@
 {
  "ticker": "COAL",
  "source": "yfinance:COAL.JK",
- "fetched_at": "2026-12-27T12:56:08+00:00",
+ "fetched_at": "2026-12-27T15:46:29+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-03-31",
+  "revenue": 116418699264.0,
+  "net_income_parent": -9301731328.0,
+  "ebitda": 28362053632.0,
+  "cfo": 18887108608.0,
+  "cash": 233029552.0,
+  "total_debt": 194999992320.0,
+  "book_value_per_share": 56.757,
+  "current_ratio": 0.763
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6250000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "BBRM",
  "source": "yfinance:BBRM.JK",
- "fetched_at": "2026-12-27T12:42:42+00:00",
+ "fetched_at": "2026-12-27T16:04:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 13531734.0,
+  "net_income_parent": 7630558.0,
+  "ebitda": 7187633.0,
+  "cfo": 6410758.0,
+  "cash": 12871438.0,
+  "total_debt": 6690995.0,
+  "book_value_per_share": 0.006,
+  "current_ratio": 7.864
+ },
  "statement_currency": "USD",
  "shares_outstanding": 3578050832.0,
  "statements": [

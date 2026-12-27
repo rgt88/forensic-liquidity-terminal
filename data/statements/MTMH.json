@@ -1,7 +1,19 @@
 {
  "ticker": "MTMH",
  "source": "yfinance:MTMH.JK",
- "fetched_at": "2026-12-27T12:55:22+00:00",
+ "fetched_at": "2026-12-27T16:15:13+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1571101605888.0,
+  "net_income_parent": 49589260288.0,
+  "ebitda": 328599339008.0,
+  "cfo": 225321205760.0,
+  "cash": 2659338496.0,
+  "total_debt": 1022223646720.0,
+  "book_value_per_share": 753.388,
+  "current_ratio": 0.56
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2068526950.0,
  "statements": [

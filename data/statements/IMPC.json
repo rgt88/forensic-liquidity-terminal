@@ -1,7 +1,19 @@
 {
  "ticker": "IMPC",
  "source": "yfinance:IMPC.JK",
- "fetched_at": "2026-12-27T13:01:47+00:00",
+ "fetched_at": "2026-12-27T15:54:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4970955407360.0,
+  "net_income_parent": 794512654336.0,
+  "ebitda": 1152464715776.0,
+  "cfo": 752483237888.0,
+  "cash": 562000953344.0,
+  "total_debt": 1097253847040.0,
+  "book_value_per_share": 61.276,
+  "current_ratio": 2.286
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 54685279100.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "KBLI",
  "source": "yfinance:KBLI.JK",
- "fetched_at": "2026-12-27T12:48:57+00:00",
+ "fetched_at": "2026-12-27T16:09:45+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4592406888448.0,
+  "net_income_parent": 224018530304.0,
+  "ebitda": 312216223744.0,
+  "cfo": -214580396032.0,
+  "cash": 491539759104.0,
+  "total_debt": 422505152512.0,
+  "book_value_per_share": 737.852,
+  "current_ratio": 3.774
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 560000000.0,
  "statements": [

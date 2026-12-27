@@ -1,7 +1,19 @@
 {
  "ticker": "SOHO",
  "source": "yfinance:SOHO.JK",
- "fetched_at": "2026-12-27T12:51:29+00:00",
+ "fetched_at": "2026-12-27T16:11:54+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 11130712883200.0,
+  "net_income_parent": 718979006464.0,
+  "ebitda": 957903011840.0,
+  "cfo": 792806031360.0,
+  "cash": 755588988928.0,
+  "total_debt": 13530000384.0,
+  "book_value_per_share": 208.811,
+  "current_ratio": 1.74
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 12691682390.0,
  "statements": [

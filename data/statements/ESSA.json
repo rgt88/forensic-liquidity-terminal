@@ -1,7 +1,19 @@
 {
  "ticker": "ESSA",
  "source": "yfinance:ESSA.JK",
- "fetched_at": "2026-12-27T13:00:40+00:00",
+ "fetched_at": "2026-12-27T15:51:53+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 405549760.0,
+  "net_income_parent": 70094352.0,
+  "ebitda": 172012544.0,
+  "cfo": 182425520.0,
+  "cash": 192380912.0,
+  "total_debt": 75857.0,
+  "book_value_per_share": 0.026,
+  "current_ratio": 10.281
+ },
  "statement_currency": "USD",
  "shares_outstanding": 17226975700.0,
  "statements": [

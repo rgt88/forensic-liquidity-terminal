@@ -1,7 +1,19 @@
 {
  "ticker": "FUTR",
  "source": "yfinance:FUTR.JK",
- "fetched_at": "2026-12-27T12:29:25+00:00",
+ "fetched_at": "2026-12-27T15:50:51+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 10936119296.0,
+  "net_income_parent": -51533148160.0,
+  "ebitda": -40579604480.0,
+  "cfo": -27254091776.0,
+  "cash": 30659954688.0,
+  "total_debt": 12630067200.0,
+  "book_value_per_share": 25.445,
+  "current_ratio": 5.935
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6635551959.0,
  "statements": [

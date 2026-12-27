@@ -1,7 +1,19 @@
 {
  "ticker": "INPP",
  "source": "yfinance:INPP.JK",
- "fetched_at": "2026-12-27T12:48:33+00:00",
+ "fetched_at": "2026-12-27T16:09:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1731794960384.0,
+  "net_income_parent": 77900996608.0,
+  "ebitda": 517589008384.0,
+  "cfo": 517351014400.0,
+  "cash": 772166975488.0,
+  "total_debt": 2283315920896.0,
+  "book_value_per_share": 508.286,
+  "current_ratio": 2.772
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 11181971732.0,
  "statements": [

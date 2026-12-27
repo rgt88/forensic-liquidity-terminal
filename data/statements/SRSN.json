@@ -1,7 +1,19 @@
 {
  "ticker": "SRSN",
  "source": "yfinance:SRSN.JK",
- "fetched_at": "2026-12-27T12:31:13+00:00",
+ "fetched_at": "2026-12-27T15:55:12+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1166193065984.0,
+  "net_income_parent": 132202373120.0,
+  "ebitda": 188877701120.0,
+  "cfo": 174433501184.0,
+  "cash": 18598957056.0,
+  "total_debt": 94429282304.0,
+  "book_value_per_share": 150.07,
+  "current_ratio": 3.034
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6020000000.0,
  "statements": [

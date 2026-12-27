@@ -1,7 +1,19 @@
 {
  "ticker": "PRAY",
  "source": "yfinance:PRAY.JK",
- "fetched_at": "2026-12-27T12:52:38+00:00",
+ "fetched_at": "2026-12-27T16:12:51+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2895135899648.0,
+  "net_income_parent": 147852001280.0,
+  "ebitda": 584526004224.0,
+  "cfo": 505172983808.0,
+  "cash": 565348990976.0,
+  "total_debt": 2076187033600.0,
+  "book_value_per_share": 253.494,
+  "current_ratio": 1.594
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 13959422300.0,
  "statements": [

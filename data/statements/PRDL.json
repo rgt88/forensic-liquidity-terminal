@@ -1,11 +1,23 @@
 {
  "ticker": "PRDL",
  "source": "yfinance:PRDL.JK",
- "fetched_at": "2026-12-27T12:32:35+00:00",
+ "fetched_at": "2026-12-27T15:37:08+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 40867680256.0,
+  "net_income_parent": -7814858752.0,
+  "ebitda": 3158946048.0,
+  "cfo": -61608000.0,
+  "cash": 21761431552.0,
+  "total_debt": 60579348480.0,
+  "book_value_per_share": 74.856,
+  "current_ratio": 4.206
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1742900000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

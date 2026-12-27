@@ -1,7 +1,18 @@
 {
  "ticker": "BCAP",
  "source": "yfinance:BCAP.JK",
- "fetched_at": "2026-12-27T12:43:41+00:00",
+ "fetched_at": "2026-12-27T16:05:30+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2312783003648.0,
+  "net_income_parent": 288308002816.0,
+  "cfo": -2220854083584.0,
+  "cash": 3916906102784.0,
+  "total_debt": 3710890016768.0,
+  "book_value_per_share": 106.055,
+  "current_ratio": 3.186
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 42618850927.0,
  "statements": [

@@ -1,7 +1,18 @@
 {
  "ticker": "YULE",
  "source": "yfinance:YULE.JK",
- "fetched_at": "2026-12-27T12:46:16+00:00",
+ "fetched_at": "2026-12-27T16:07:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 166640812032.0,
+  "net_income_parent": 136960180224.0,
+  "cfo": -153376653312.0,
+  "cash": 45450149888.0,
+  "total_debt": 102702489600.0,
+  "book_value_per_share": 444.048,
+  "current_ratio": 0.867
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1587286800.0,
  "statements": [

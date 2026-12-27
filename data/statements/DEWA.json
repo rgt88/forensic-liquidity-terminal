@@ -1,7 +1,19 @@
 {
  "ticker": "DEWA",
  "source": "yfinance:DEWA.JK",
- "fetched_at": "2026-12-27T12:58:37+00:00",
+ "fetched_at": "2026-12-27T15:49:04+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 6844404203520.0,
+  "net_income_parent": 4580674895872.0,
+  "ebitda": 1820191490048.0,
+  "cfo": 1821822156800.0,
+  "cash": 988933783552.0,
+  "total_debt": 6273361248256.0,
+  "book_value_per_share": 211.397,
+  "current_ratio": 0.7
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 39048640370.0,
  "statements": [

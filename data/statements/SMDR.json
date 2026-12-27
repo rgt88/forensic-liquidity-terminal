@@ -1,7 +1,19 @@
 {
  "ticker": "SMDR",
  "source": "yfinance:SMDR.JK",
- "fetched_at": "2026-12-27T12:33:02+00:00",
+ "fetched_at": "2026-12-27T15:57:13+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 877511488.0,
+  "net_income_parent": 59817424.0,
+  "ebitda": 137857504.0,
+  "cfo": 197246992.0,
+  "cash": 510996288.0,
+  "total_debt": 513468832.0,
+  "book_value_per_share": 0.035,
+  "current_ratio": 2.304
+ },
  "statement_currency": "USD",
  "shares_outstanding": 16375600000.0,
  "statements": [

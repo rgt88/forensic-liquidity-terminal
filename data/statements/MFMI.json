@@ -1,11 +1,23 @@
 {
  "ticker": "MFMI",
  "source": "yfinance:MFMI.JK",
- "fetched_at": "2026-12-27T12:57:16+00:00",
+ "fetched_at": "2026-12-27T15:47:44+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 176542728192.0,
+  "net_income_parent": 28114749440.0,
+  "ebitda": 49697681408.0,
+  "cfo": 84683472896.0,
+  "cash": 100225368064.0,
+  "total_debt": 278658220032.0,
+  "book_value_per_share": 159.092,
+  "current_ratio": 3.344
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 757581000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

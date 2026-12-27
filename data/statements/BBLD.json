@@ -1,7 +1,18 @@
 {
  "ticker": "BBLD",
  "source": "yfinance:BBLD.JK",
- "fetched_at": "2026-12-27T12:51:51+00:00",
+ "fetched_at": "2026-12-27T16:12:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 402059984896.0,
+  "net_income_parent": 11304999936.0,
+  "cfo": 267832999936.0,
+  "cash": 429075005440.0,
+  "total_debt": 5677806780416.0,
+  "book_value_per_share": 869.659,
+  "current_ratio": 2.627
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1645796054.0,
  "statements": [

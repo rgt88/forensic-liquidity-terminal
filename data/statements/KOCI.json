@@ -1,11 +1,23 @@
 {
  "ticker": "KOCI",
  "source": "yfinance:KOCI.JK",
- "fetched_at": "2026-12-27T12:36:13+00:00",
+ "fetched_at": "2026-12-27T15:38:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 56067362816.0,
+  "net_income_parent": 13827715072.0,
+  "ebitda": 15606427648.0,
+  "cfo": 18190385152.0,
+  "cash": 12931086336.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 31.725,
+  "current_ratio": 6.375
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4470679376.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

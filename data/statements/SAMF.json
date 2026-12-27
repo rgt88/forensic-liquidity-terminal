@@ -1,7 +1,19 @@
 {
  "ticker": "SAMF",
  "source": "yfinance:SAMF.JK",
- "fetched_at": "2026-12-27T12:50:37+00:00",
+ "fetched_at": "2026-12-27T16:11:15+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4424718614528.0,
+  "net_income_parent": 248067276800.0,
+  "ebitda": 440498782208.0,
+  "cfo": -509444194304.0,
+  "cash": 238263238656.0,
+  "total_debt": 1645490470912.0,
+  "book_value_per_share": 185.774,
+  "current_ratio": 1.486
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10250000000.0,
  "statements": [

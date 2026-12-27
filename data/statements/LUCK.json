@@ -1,11 +1,23 @@
 {
  "ticker": "LUCK",
  "source": "yfinance:LUCK.JK",
- "fetched_at": "2026-12-27T12:43:45+00:00",
+ "fetched_at": "2026-12-27T15:41:53+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 122465648640.0,
+  "net_income_parent": -10306531328.0,
+  "ebitda": -2743491584.0,
+  "cfo": 8359475200.0,
+  "cash": 26489700352.0,
+  "total_debt": 7682876928.0,
+  "book_value_per_share": 164.812,
+  "current_ratio": 4.922
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 715749640.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,11 +1,23 @@
 {
  "ticker": "AKKU",
  "source": "yfinance:AKKU.JK",
- "fetched_at": "2026-12-27T12:45:37+00:00",
+ "fetched_at": "2026-12-27T15:42:41+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 7690069504.0,
+  "net_income_parent": -29034891264.0,
+  "ebitda": -5766045696.0,
+  "cfo": -5080808448.0,
+  "cash": 5512829440.0,
+  "total_debt": 70833307648.0,
+  "book_value_per_share": 61.181,
+  "current_ratio": 2.905
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6449463636.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

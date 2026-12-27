@@ -1,11 +1,23 @@
 {
  "ticker": "JAST",
  "source": "yfinance:JAST.JK",
- "fetched_at": "2026-12-27T12:40:20+00:00",
+ "fetched_at": "2026-12-27T15:40:18+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 253010509824.0,
+  "net_income_parent": -5392640512.0,
+  "ebitda": 10741528576.0,
+  "cfo": 23877513216.0,
+  "cash": 18177081344.0,
+  "total_debt": 31984168960.0,
+  "book_value_per_share": 57.26,
+  "current_ratio": 0.888
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1082575738.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

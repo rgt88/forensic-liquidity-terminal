@@ -1,7 +1,19 @@
 {
  "ticker": "ANTM",
  "source": "yfinance:ANTM.JK",
- "fetched_at": "2026-12-27T12:58:50+00:00",
+ "fetched_at": "2026-12-27T15:49:20+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 101095200260096.0,
+  "net_income_parent": 10072295997440.0,
+  "ebitda": 12819635372032.0,
+  "cfo": 5892380033024.0,
+  "cash": 10841501990912.0,
+  "total_debt": 6585918160896.0,
+  "book_value_per_share": 1650.497,
+  "current_ratio": 2.601
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 24030764724.0,
  "statements": [

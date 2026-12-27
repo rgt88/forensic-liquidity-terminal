@@ -1,11 +1,23 @@
 {
  "ticker": "WIDI",
  "source": "yfinance:WIDI.JK",
- "fetched_at": "2026-12-27T12:34:57+00:00",
+ "fetched_at": "2026-12-27T15:37:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 15770884096.0,
+  "net_income_parent": -1774452864.0,
+  "ebitda": 1075422976.0,
+  "cfo": 1971623424.0,
+  "cash": 4597964288.0,
+  "total_debt": 902224064.0,
+  "book_value_per_share": 27.492,
+  "current_ratio": 15.258
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1600031683.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

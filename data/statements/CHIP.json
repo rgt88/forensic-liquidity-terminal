@@ -1,7 +1,19 @@
 {
  "ticker": "CHIP",
  "source": "yfinance:CHIP.JK",
- "fetched_at": "2026-12-27T12:49:02+00:00",
+ "fetched_at": "2026-12-27T16:09:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 156479127552.0,
+  "net_income_parent": 5908537344.0,
+  "ebitda": 18534619136.0,
+  "cfo": 9667937280.0,
+  "cash": 6423810048.0,
+  "total_debt": 32676026368.0,
+  "book_value_per_share": 90.355,
+  "current_ratio": 2.78
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 806000000.0,
  "statements": [

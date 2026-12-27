@@ -1,7 +1,19 @@
 {
  "ticker": "RAAM",
  "source": "yfinance:RAAM.JK",
- "fetched_at": "2026-12-27T12:39:57+00:00",
+ "fetched_at": "2026-12-27T16:02:53+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 227020800000.0,
+  "net_income_parent": -101239504896.0,
+  "ebitda": -9872591872.0,
+  "cfo": -13117429760.0,
+  "cash": 8321263104.0,
+  "total_debt": 227994681344.0,
+  "book_value_per_share": 180.396,
+  "current_ratio": 0.92
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6813620000.0,
  "statements": [

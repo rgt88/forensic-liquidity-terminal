@@ -1,7 +1,19 @@
 {
  "ticker": "DWGL",
  "source": "yfinance:DWGL.JK",
- "fetched_at": "2026-12-27T12:36:37+00:00",
+ "fetched_at": "2026-12-27T16:00:18+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3862039363584.0,
+  "net_income_parent": 240837509120.0,
+  "ebitda": 331536105472.0,
+  "cfo": -85589180416.0,
+  "cash": 499451822080.0,
+  "total_debt": 299666866176.0,
+  "book_value_per_share": 70.978,
+  "current_ratio": 1.637
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9252820991.0,
  "statements": [

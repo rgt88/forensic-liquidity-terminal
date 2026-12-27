@@ -1,7 +1,18 @@
 {
  "ticker": "PANS",
  "source": "yfinance:PANS.JK",
- "fetched_at": "2026-12-27T12:45:30+00:00",
+ "fetched_at": "2026-12-27T16:07:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 465433722880.0,
+  "net_income_parent": 161583464448.0,
+  "cfo": 19722371072.0,
+  "cash": 1099860934656.0,
+  "total_debt": 149657616384.0,
+  "book_value_per_share": 2105.419,
+  "current_ratio": 3.44
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 711428800.0,
  "statements": [

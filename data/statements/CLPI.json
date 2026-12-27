@@ -1,7 +1,19 @@
 {
  "ticker": "CLPI",
  "source": "yfinance:CLPI.JK",
- "fetched_at": "2026-12-27T12:45:50+00:00",
+ "fetched_at": "2026-12-27T16:07:19+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1114918617088.0,
+  "net_income_parent": 78811979776.0,
+  "ebitda": 104548392960.0,
+  "cfo": 5790009344.0,
+  "cash": 193192689664.0,
+  "total_debt": 83544735744.0,
+  "book_value_per_share": 1983.82,
+  "current_ratio": 2.812
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 306040400.0,
  "statements": [

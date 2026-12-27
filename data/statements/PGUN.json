@@ -1,7 +1,19 @@
 {
  "ticker": "PGUN",
  "source": "yfinance:PGUN.JK",
- "fetched_at": "2026-12-27T12:37:55+00:00",
+ "fetched_at": "2026-12-27T16:01:19+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 820993261568.0,
+  "net_income_parent": 193316667392.0,
+  "ebitda": 479475073024.0,
+  "cfo": 269597884416.0,
+  "cash": 7513879040.0,
+  "total_debt": 263656701952.0,
+  "book_value_per_share": 350.92,
+  "current_ratio": 2.125
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5737848882.0,
  "statements": [

@@ -1,7 +1,18 @@
 {
  "ticker": "KREN",
  "source": "yfinance:KREN.JK",
- "fetched_at": "2026-12-27T12:38:02+00:00",
+ "fetched_at": "2026-12-27T16:01:24+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3241902604288.0,
+  "net_income_parent": -37005578240.0,
+  "cfo": 4579807744.0,
+  "cash": 179397771264.0,
+  "total_debt": 445359292416.0,
+  "book_value_per_share": -0.056,
+  "current_ratio": 1.541
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 18200747800.0,
  "statements": [

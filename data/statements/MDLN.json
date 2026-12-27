@@ -1,7 +1,19 @@
 {
  "ticker": "MDLN",
  "source": "yfinance:MDLN.JK",
- "fetched_at": "2026-12-27T12:45:03+00:00",
+ "fetched_at": "2026-12-27T16:06:32+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 863829295104.0,
+  "net_income_parent": -1111597645824.0,
+  "ebitda": 41101082624.0,
+  "cfo": 62037200896.0,
+  "cash": 78339645440.0,
+  "total_debt": 6952146436096.0,
+  "book_value_per_share": 247.283,
+  "current_ratio": 0.595
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5527940476.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "NAIK",
  "source": "yfinance:NAIK.JK",
- "fetched_at": "2026-12-27T12:45:58+00:00",
+ "fetched_at": "2026-12-27T16:07:30+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 223103565824.0,
+  "net_income_parent": 25358405632.0,
+  "ebitda": 37396623360.0,
+  "cfo": -9363598336.0,
+  "cash": 43002699776.0,
+  "total_debt": 23095195648.0,
+  "book_value_per_share": 66.085,
+  "current_ratio": 3.606
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3329422047.0,
  "statements": [

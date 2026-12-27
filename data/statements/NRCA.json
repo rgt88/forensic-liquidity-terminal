@@ -1,7 +1,19 @@
 {
  "ticker": "NRCA",
  "source": "yfinance:NRCA.JK",
- "fetched_at": "2026-12-27T12:37:04+00:00",
+ "fetched_at": "2026-12-27T16:00:47+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3471356461056.0,
+  "net_income_parent": 152427937792.0,
+  "ebitda": 245502345216.0,
+  "cfo": -88953544704.0,
+  "cash": 523920408576.0,
+  "total_debt": 324486889472.0,
+  "book_value_per_share": 560.832,
+  "current_ratio": 1.854
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2496258344.0,
  "statements": [

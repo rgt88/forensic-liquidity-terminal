@@ -1,11 +1,23 @@
 {
  "ticker": "DGNS",
  "source": "yfinance:DGNS.JK",
- "fetched_at": "2026-12-27T12:32:57+00:00",
+ "fetched_at": "2026-12-27T15:37:13+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 180751745024.0,
+  "net_income_parent": 1121095168.0,
+  "ebitda": 11437664256.0,
+  "cfo": 1837260544.0,
+  "cash": 12736925696.0,
+  "total_debt": 71511638016.0,
+  "book_value_per_share": 166.382,
+  "current_ratio": 5.535
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1375000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

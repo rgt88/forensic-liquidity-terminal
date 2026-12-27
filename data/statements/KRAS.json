@@ -1,7 +1,19 @@
 {
  "ticker": "KRAS",
  "source": "yfinance:KRAS.JK",
- "fetched_at": "2026-12-27T12:31:59+00:00",
+ "fetched_at": "2026-12-27T15:56:04+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1173533056.0,
+  "net_income_parent": 384799008.0,
+  "ebitda": -27956000.0,
+  "cfo": -113655000.0,
+  "cash": 81873000.0,
+  "total_debt": 1104397952.0,
+  "book_value_per_share": 0.039,
+  "current_ratio": 0.978
+ },
  "statement_currency": "USD",
  "shares_outstanding": 19346396899.0,
  "statements": [

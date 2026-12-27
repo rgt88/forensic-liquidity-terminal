@@ -1,7 +1,19 @@
 {
  "ticker": "SCCO",
  "source": "yfinance:SCCO.JK",
- "fetched_at": "2026-12-27T12:50:28+00:00",
+ "fetched_at": "2026-12-27T16:11:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 7935049596928.0,
+  "net_income_parent": 426441637888.0,
+  "ebitda": 567322869760.0,
+  "cfo": 195917561856.0,
+  "cash": 1359887335424.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 7205.103,
+  "current_ratio": 6.354
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 822333600.0,
  "statements": [

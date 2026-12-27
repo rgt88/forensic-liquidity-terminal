@@ -1,7 +1,19 @@
 {
  "ticker": "ECII",
  "source": "yfinance:ECII.JK",
- "fetched_at": "2026-12-27T12:38:19+00:00",
+ "fetched_at": "2026-12-27T16:01:35+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2182181027840.0,
+  "net_income_parent": -141564821504.0,
+  "ebitda": -133519450112.0,
+  "cfo": 26344560640.0,
+  "cash": 249361514496.0,
+  "total_debt": 51157270528.0,
+  "book_value_per_share": 782.129,
+  "current_ratio": 1.545
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1214881805.0,
  "statements": [

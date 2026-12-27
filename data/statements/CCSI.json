@@ -1,11 +1,23 @@
 {
  "ticker": "CCSI",
  "source": "yfinance:CCSI.JK",
- "fetched_at": "2026-12-27T12:41:45+00:00",
+ "fetched_at": "2026-12-27T15:41:00+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 303597682688.0,
+  "net_income_parent": 12642919424.0,
+  "ebitda": 42917810176.0,
+  "cfo": 38076190720.0,
+  "cash": 74122117120.0,
+  "total_debt": 51185139712.0,
+  "book_value_per_share": 420.958,
+  "current_ratio": 2.9
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1333333331.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

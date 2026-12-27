@@ -1,7 +1,19 @@
 {
  "ticker": "ERAL",
  "source": "yfinance:ERAL.JK",
- "fetched_at": "2026-12-27T12:38:32+00:00",
+ "fetched_at": "2026-12-27T16:01:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 8414825021440.0,
+  "net_income_parent": 237882802176.0,
+  "ebitda": 445395435520.0,
+  "cfo": 809429630976.0,
+  "cash": 329351954432.0,
+  "total_debt": 374601515008.0,
+  "book_value_per_share": 365.465,
+  "current_ratio": 1.714
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5187500000.0,
  "statements": [

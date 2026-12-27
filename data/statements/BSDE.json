@@ -1,7 +1,19 @@
 {
  "ticker": "BSDE",
  "source": "yfinance:BSDE.JK",
- "fetched_at": "2026-12-27T13:01:30+00:00",
+ "fetched_at": "2026-12-27T15:53:29+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 11562278453248.0,
+  "net_income_parent": 2026504847360.0,
+  "ebitda": 4289035239424.0,
+  "cfo": -1574928384000.0,
+  "cash": 7970679685120.0,
+  "total_debt": 18215782580224.0,
+  "book_value_per_share": 2159.256,
+  "current_ratio": 3.437
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 20913395112.0,
  "statements": [

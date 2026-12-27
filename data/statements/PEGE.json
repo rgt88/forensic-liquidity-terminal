@@ -1,7 +1,18 @@
 {
  "ticker": "PEGE",
  "source": "yfinance:PEGE.JK",
- "fetched_at": "2026-12-27T12:39:59+00:00",
+ "fetched_at": "2026-12-27T16:02:55+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": -8161764864.0,
+  "net_income_parent": -19671644160.0,
+  "cfo": -5271276032.0,
+  "cash": 209057513472.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 63.145,
+  "current_ratio": 11.986
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3777889408.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "DMAS",
  "source": "yfinance:DMAS.JK",
- "fetched_at": "2026-12-27T12:30:20+00:00",
+ "fetched_at": "2026-12-27T15:53:49+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3177210183680.0,
+  "net_income_parent": 1766137397248.0,
+  "ebitda": 1652621836288.0,
+  "cfo": 2186579673088.0,
+  "cash": 1811928973312.0,
+  "total_debt": 1072681024.0,
+  "book_value_per_share": 151.574,
+  "current_ratio": 6.495
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 48198111100.0,
  "statements": [

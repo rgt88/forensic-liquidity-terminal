@@ -1,7 +1,19 @@
 {
  "ticker": "RMKO",
  "source": "yfinance:RMKO.JK",
- "fetched_at": "2026-12-27T12:32:53+00:00",
+ "fetched_at": "2026-12-27T15:57:05+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 533461204992.0,
+  "net_income_parent": 3144534016.0,
+  "ebitda": 83505741824.0,
+  "cfo": 248544985088.0,
+  "cash": 50755526656.0,
+  "total_debt": 56705544192.0,
+  "book_value_per_share": 184.625,
+  "current_ratio": 0.472
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1576720595.0,
  "statements": [

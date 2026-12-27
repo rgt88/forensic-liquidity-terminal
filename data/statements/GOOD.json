@@ -1,7 +1,19 @@
 {
  "ticker": "GOOD",
  "source": "yfinance:GOOD.JK",
- "fetched_at": "2026-12-27T12:52:16+00:00",
+ "fetched_at": "2026-12-27T16:12:35+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 15117466992640.0,
+  "net_income_parent": 655482355712.0,
+  "ebitda": 1425872519168.0,
+  "cfo": 910903541760.0,
+  "cash": 777679142912.0,
+  "total_debt": 2250317496320.0,
+  "book_value_per_share": 110.378,
+  "current_ratio": 1.249
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 36877600855.0,
  "statements": [

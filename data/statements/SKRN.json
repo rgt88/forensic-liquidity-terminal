@@ -1,7 +1,19 @@
 {
  "ticker": "SKRN",
  "source": "yfinance:SKRN.JK",
- "fetched_at": "2026-12-27T12:45:54+00:00",
+ "fetched_at": "2026-12-27T16:07:25+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 861861576704.0,
+  "net_income_parent": 159768592384.0,
+  "ebitda": 329246375936.0,
+  "cfo": 416509788160.0,
+  "cash": 66665033728.0,
+  "total_debt": 257337491456.0,
+  "book_value_per_share": 88.595,
+  "current_ratio": 2.401
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7117999826.0,
  "statements": [

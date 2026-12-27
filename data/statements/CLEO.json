@@ -1,7 +1,19 @@
 {
  "ticker": "CLEO",
  "source": "yfinance:CLEO.JK",
- "fetched_at": "2026-12-27T12:34:26+00:00",
+ "fetched_at": "2026-12-27T15:58:37+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3358891442176.0,
+  "net_income_parent": 444677029888.0,
+  "ebitda": 861337288704.0,
+  "cfo": 683025432576.0,
+  "cash": 37431980032.0,
+  "total_debt": 445496066048.0,
+  "book_value_per_share": 106.54,
+  "current_ratio": 1.333
+ },
  "statement_currency": "IDR",
  "statements": [
   {"audited": false, "basis": "annual", "lineage": {"capex": "yahoo:CapitalExpenditure", "cash": "yahoo:CashAndCashEquivalents", "cfi": "yahoo:InvestingCashFlow", "cfi_core": "yahoo:InvestingCashFlow (securities trades not separable)", "cfo": "yahoo:CashFlowsfromusedinOperatingActivitiesDirect", "cost_of_revenue": "yahoo:CostOfRevenue", "current_lease": "yahoo:CurrentCapitalLeaseObligation", "ebit": "yahoo:EBIT", "ebitda": "yahoo:NormalizedEBITDA", "equity_parent": "yahoo:CommonStockEquity", "interest_expense": "yahoo:InterestExpense", "inventory": "yahoo:Inventory", "long_term_debt": "yahoo:LongTermDebt", "long_term_lease": "yahoo:LongTermCapitalLeaseObligation", "minority_interest": "yahoo:MinorityInterest", "net_income": "yahoo:NetIncomeIncludingNoncontrollingInterests", "net_income_parent": "yahoo:NetIncomeCommonStockholders", "payables": "yahoo:AccountsPayable", "receivables": "yahoo:AccountsReceivable", "revenue": "yahoo:TotalRevenue", "shares_outstanding": "yahoo:OrdinarySharesNumber", "short_term_debt": "yahoo:CurrentDebt", "total_assets": "yahoo:TotalAssets", "total_debt": "yahoo:TotalDebt"}, "months": 12, "period_end": "2022-12-31", "values": {"capex": -346410856001.0, "cash": 15844388377.0, "cfi": -345773364089.0, "cfi_core": -345773364089.0, "cfo": 254798627325.0, "cost_of_revenue": 829195545388.0, "current_lease": 32436292854.0, "ebit": 265815716753.0, "ebitda": 383698467134.0, "equity_parent": 1209171716345.0, "interest_expense": 15324325106.0, "inventory": 197263936232.0, "long_term_debt": 236473301582.0, "long_term_lease": 34882787051.0, "minority_interest": 0.0, "net_income": 192467066577.0, "net_income_parent": 192467066577.0, "payables": 80172583702.0, "receivables": 65053385724.0, "revenue": 1674053536287.0, "shares_outstanding": 23919975200.0, "short_term_debt": 85337534370.0, "total_assets": 1790304606780.0, "total_debt": 389129915857.0}},

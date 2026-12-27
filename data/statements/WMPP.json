@@ -1,7 +1,19 @@
 {
  "ticker": "WMPP",
  "source": "yfinance:WMPP.JK",
- "fetched_at": "2026-12-27T12:31:48+00:00",
+ "fetched_at": "2026-12-27T15:55:53+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1276222767104.0,
+  "net_income_parent": 45805228032.0,
+  "ebitda": -9121647616.0,
+  "cfo": 12849203200.0,
+  "cash": 5457341952.0,
+  "total_debt": 1885573218304.0,
+  "book_value_per_share": 12.22,
+  "current_ratio": 1.571
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 29419000000.0,
  "statements": [

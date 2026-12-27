@@ -1,11 +1,23 @@
 {
  "ticker": "RELF",
  "source": "yfinance:RELF.JK",
- "fetched_at": "2026-12-27T12:35:46+00:00",
+ "fetched_at": "2026-12-27T15:38:17+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 35764916224.0,
+  "net_income_parent": 6762344960.0,
+  "ebitda": 8132500480.0,
+  "cfo": 10693412864.0,
+  "cash": 2441410560.0,
+  "total_debt": 22733799424.0,
+  "book_value_per_share": 43.027,
+  "current_ratio": 8.47
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5727832195.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

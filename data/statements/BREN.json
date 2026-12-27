@@ -1,7 +1,19 @@
 {
  "ticker": "BREN",
  "source": "yfinance:BREN.JK",
- "fetched_at": "2026-12-27T12:58:44+00:00",
+ "fetched_at": "2026-12-27T15:49:12+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 648604992.0,
+  "net_income_parent": 158472992.0,
+  "ebitda": 532924992.0,
+  "cfo": 312052000.0,
+  "cash": 214075008.0,
+  "total_debt": 2140043008.0,
+  "book_value_per_share": 0.006,
+  "current_ratio": 1.673
+ },
  "statement_currency": "USD",
  "shares_outstanding": 133779520000.0,
  "statements": [

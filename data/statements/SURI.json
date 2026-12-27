@@ -1,7 +1,19 @@
 {
  "ticker": "SURI",
  "source": "yfinance:SURI.JK",
- "fetched_at": "2026-12-27T12:50:12+00:00",
+ "fetched_at": "2026-12-27T16:10:55+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 159173394432.0,
+  "net_income_parent": 13355725824.0,
+  "ebitda": 19656740864.0,
+  "cfo": 59520573440.0,
+  "cash": 60968812544.0,
+  "total_debt": 1136709120.0,
+  "book_value_per_share": 55.531,
+  "current_ratio": 3.955
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6334375000.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "GTBO",
  "source": "yfinance:GTBO.JK",
- "fetched_at": "2026-12-27T12:53:22+00:00",
+ "fetched_at": "2026-12-27T16:13:35+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 2518634.0,
+  "net_income_parent": -14058646.0,
+  "ebitda": -8779996.0,
+  "cfo": -3603115.0,
+  "cash": 39354.0,
+  "total_debt": 481733.0,
+  "book_value_per_share": 0.009,
+  "current_ratio": 0.223
+ },
  "statement_currency": "USD",
  "shares_outstanding": 2500000000.0,
  "statements": [

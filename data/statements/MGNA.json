@@ -1,11 +1,22 @@
 {
  "ticker": "MGNA",
  "source": "yfinance:MGNA.JK",
- "fetched_at": "2026-12-27T12:36:22+00:00",
+ "fetched_at": "2026-12-27T15:38:34+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 40272916480.0,
+  "net_income_parent": -4780758528.0,
+  "cfo": -1128997760.0,
+  "cash": 2030430336.0,
+  "total_debt": 59843072000.0,
+  "book_value_per_share": 8.397,
+  "current_ratio": 0.319
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3411232564.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

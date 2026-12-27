@@ -1,7 +1,19 @@
 {
  "ticker": "MTDL",
  "source": "yfinance:MTDL.JK",
- "fetched_at": "2026-12-27T13:02:52+00:00",
+ "fetched_at": "2026-12-27T16:05:14+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 30460591734784.0,
+  "net_income_parent": 788301021184.0,
+  "ebitda": 1609599942656.0,
+  "cfo": -1581993033728.0,
+  "cash": 934162006016.0,
+  "total_debt": 3411501907968.0,
+  "book_value_per_share": 392.994,
+  "current_ratio": 1.609
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 12276884585.0,
  "statements": [

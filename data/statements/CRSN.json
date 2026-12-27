@@ -1,11 +1,23 @@
 {
  "ticker": "CRSN",
  "source": "yfinance:CRSN.JK",
- "fetched_at": "2026-12-27T12:49:29+00:00",
+ "fetched_at": "2026-12-27T15:44:08+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 516127260672.0,
+  "net_income_parent": 3229365248.0,
+  "ebitda": 68956995584.0,
+  "cfo": 28431595520.0,
+  "cash": 9365066752.0,
+  "total_debt": 94012735488.0,
+  "book_value_per_share": 79.572,
+  "current_ratio": 2.519
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2892000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,11 +1,23 @@
 {
  "ticker": "SNLK",
  "source": "yfinance:SNLK.JK",
- "fetched_at": "2026-12-27T12:40:05+00:00",
+ "fetched_at": "2026-12-27T15:40:08+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 48777797632.0,
+  "net_income_parent": -2201074432.0,
+  "ebitda": 5032210432.0,
+  "cfo": 7456987648.0,
+  "cash": 26915004416.0,
+  "total_debt": 28015927296.0,
+  "book_value_per_share": 355.861,
+  "current_ratio": 2.367
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 450000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

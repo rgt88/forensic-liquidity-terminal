@@ -1,11 +1,23 @@
 {
  "ticker": "NZIA",
  "source": "yfinance:NZIA.JK",
- "fetched_at": "2026-12-27T12:37:30+00:00",
+ "fetched_at": "2026-12-27T15:39:00+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 45808398336.0,
+  "net_income_parent": -13562163200.0,
+  "ebitda": -7825827840.0,
+  "cfo": 14476923904.0,
+  "cash": 6504758272.0,
+  "total_debt": 51098210304.0,
+  "book_value_per_share": 208.392,
+  "current_ratio": 5.975
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2197540705.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

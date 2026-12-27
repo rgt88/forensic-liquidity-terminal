@@ -1,7 +1,19 @@
 {
  "ticker": "RISE",
  "source": "yfinance:RISE.JK",
- "fetched_at": "2026-12-27T12:41:11+00:00",
+ "fetched_at": "2026-12-27T16:03:37+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 481054621696.0,
+  "net_income_parent": 182180380672.0,
+  "ebitda": 289698578432.0,
+  "cfo": 45029003264.0,
+  "cash": 420133076992.0,
+  "total_debt": 651118575616.0,
+  "book_value_per_share": 174.168,
+  "current_ratio": 2.291
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 16198599990.0,
  "statements": [

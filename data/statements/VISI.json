@@ -1,7 +1,19 @@
 {
  "ticker": "VISI",
  "source": "yfinance:VISI.JK",
- "fetched_at": "2026-12-27T12:47:46+00:00",
+ "fetched_at": "2026-12-27T16:08:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 240487464960.0,
+  "net_income_parent": -7887125504.0,
+  "ebitda": 12710546432.0,
+  "cfo": 122966654976.0,
+  "cash": 101984550912.0,
+  "total_debt": 130989928.0,
+  "book_value_per_share": 57.717,
+  "current_ratio": 13.552
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3195724400.0,
  "statements": [

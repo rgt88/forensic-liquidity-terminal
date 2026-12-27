@@ -1,7 +1,19 @@
 {
  "ticker": "BLTZ",
  "source": "yfinance:BLTZ.JK",
- "fetched_at": "2026-12-27T12:53:06+00:00",
+ "fetched_at": "2026-12-27T16:13:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-03-31",
+  "revenue": 1147244642304.0,
+  "net_income_parent": 33019023360.0,
+  "ebitda": 239824519168.0,
+  "cfo": 232001732608.0,
+  "cash": 133435588608.0,
+  "total_debt": 1120735985664.0,
+  "book_value_per_share": 516.75,
+  "current_ratio": 0.427
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 546709542.0,
  "statements": [

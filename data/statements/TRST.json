@@ -1,7 +1,19 @@
 {
  "ticker": "TRST",
  "source": "yfinance:TRST.JK",
- "fetched_at": "2026-12-27T12:52:52+00:00",
+ "fetched_at": "2026-12-27T16:13:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4551277019136.0,
+  "net_income_parent": 211336003584.0,
+  "ebitda": 712047984640.0,
+  "cfo": 461692993536.0,
+  "cash": 50756001792.0,
+  "total_debt": 1911168958464.0,
+  "book_value_per_share": 1051.129,
+  "current_ratio": 1.228
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2808000000.0,
  "statements": [

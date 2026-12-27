@@ -1,7 +1,19 @@
 {
  "ticker": "BTEK",
  "source": "yfinance:BTEK.JK",
- "fetched_at": "2026-12-27T12:37:38+00:00",
+ "fetched_at": "2026-12-27T16:01:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 56271323136.0,
+  "net_income_parent": -415184420864.0,
+  "ebitda": -41430876160.0,
+  "cfo": -34297718784.0,
+  "cash": 10657395712.0,
+  "total_debt": 2842156335104.0,
+  "book_value_per_share": 4.3,
+  "current_ratio": 2.401
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 46277496376.0,
  "statements": [

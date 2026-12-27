@@ -1,7 +1,18 @@
 {
  "ticker": "TIFA",
  "source": "yfinance:TIFA.JK",
- "fetched_at": "2026-12-27T12:52:11+00:00",
+ "fetched_at": "2026-12-27T16:12:30+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 150968336384.0,
+  "net_income_parent": 64597897216.0,
+  "cfo": -265828139008.0,
+  "cash": 200589262848.0,
+  "total_debt": 915244974080.0,
+  "book_value_per_share": 350.748,
+  "current_ratio": 5.156
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3552213000.0,
  "statements": [

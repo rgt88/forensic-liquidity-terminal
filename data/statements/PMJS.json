@@ -1,7 +1,19 @@
 {
  "ticker": "PMJS",
  "source": "yfinance:PMJS.JK",
- "fetched_at": "2026-12-27T12:44:32+00:00",
+ "fetched_at": "2026-12-27T16:05:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 12571411218432.0,
+  "net_income_parent": 196365287424.0,
+  "ebitda": 367922249728.0,
+  "cfo": 1825842528256.0,
+  "cash": 1857129938944.0,
+  "total_debt": 126261444608.0,
+  "book_value_per_share": 203.429,
+  "current_ratio": 1.239
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 13755600000.0,
  "statements": [

@@ -1,7 +1,18 @@
 {
  "ticker": "TRIM",
  "source": "yfinance:TRIM.JK",
- "fetched_at": "2026-12-27T12:44:43+00:00",
+ "fetched_at": "2026-12-27T16:06:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1834087612416.0,
+  "net_income_parent": 698198130688.0,
+  "cfo": -409128042496.0,
+  "cash": 4655926476800.0,
+  "total_debt": 3650346024960.0,
+  "book_value_per_share": 356.613,
+  "current_ratio": 1.73
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7109300000.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "PSAB",
  "source": "yfinance:PSAB.JK",
- "fetched_at": "2026-12-27T12:59:58+00:00",
+ "fetched_at": "2026-12-27T15:50:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 339183616.0,
+  "net_income_parent": 206648416.0,
+  "ebitda": 79812512.0,
+  "cfo": 89942648.0,
+  "cash": 201194896.0,
+  "total_debt": 105030392.0,
+  "book_value_per_share": 0.015,
+  "current_ratio": 2.019
+ },
  "statement_currency": "USD",
  "shares_outstanding": 26460000000.0,
  "statements": [

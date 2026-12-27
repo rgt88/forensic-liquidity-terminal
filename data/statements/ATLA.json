@@ -1,7 +1,19 @@
 {
  "ticker": "ATLA",
  "source": "yfinance:ATLA.JK",
- "fetched_at": "2026-12-27T12:36:58+00:00",
+ "fetched_at": "2026-12-27T16:00:39+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 55863635968.0,
+  "net_income_parent": 1829573248.0,
+  "ebitda": 8826831872.0,
+  "cfo": 3146141952.0,
+  "cash": 2780362496.0,
+  "total_debt": 4348097024.0,
+  "book_value_per_share": 26.814,
+  "current_ratio": 95.983
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6199577693.0,
  "statements": [

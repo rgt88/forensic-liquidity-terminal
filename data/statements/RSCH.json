@@ -1,11 +1,23 @@
 {
  "ticker": "RSCH",
  "source": "yfinance:RSCH.JK",
- "fetched_at": "2026-12-27T12:31:39+00:00",
+ "fetched_at": "2026-12-27T15:36:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 118981943296.0,
+  "net_income_parent": -8989612032.0,
+  "ebitda": 4116147456.0,
+  "cfo": 52685807616.0,
+  "cash": 3711700992.0,
+  "total_debt": 62099599360.0,
+  "book_value_per_share": 46.436,
+  "current_ratio": 0.507
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2650000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

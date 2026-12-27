@@ -1,11 +1,23 @@
 {
  "ticker": "ITIC",
  "source": "yfinance:ITIC.JK",
- "fetched_at": "2026-12-27T12:52:25+00:00",
+ "fetched_at": "2026-12-27T15:45:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 299597037568.0,
+  "net_income_parent": 19565858816.0,
+  "ebitda": 45312675840.0,
+  "cfo": 66684375040.0,
+  "cash": 2344435200.0,
+  "total_debt": 109518725120.0,
+  "book_value_per_share": 518.785,
+  "current_ratio": 1.471
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 940720000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

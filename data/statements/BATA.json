@@ -1,7 +1,19 @@
 {
  "ticker": "BATA",
  "source": "yfinance:BATA.JK",
- "fetched_at": "2026-12-27T12:55:47+00:00",
+ "fetched_at": "2026-12-27T16:15:39+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 295577681920.0,
+  "net_income_parent": -125575389184.0,
+  "ebitda": -103975862272.0,
+  "cfo": 20584122368.0,
+  "cash": 9017728000.0,
+  "total_debt": 133154717696.0,
+  "book_value_per_share": -147.724,
+  "current_ratio": 0.429
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1300000000.0,
  "statements": [

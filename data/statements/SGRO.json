@@ -1,7 +1,19 @@
 {
  "ticker": "SGRO",
  "source": "yfinance:SGRO.JK",
- "fetched_at": "2026-12-27T12:48:22+00:00",
+ "fetched_at": "2026-12-27T16:09:19+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 6832445194240.0,
+  "net_income_parent": 449418985472.0,
+  "ebitda": 1119496044544.0,
+  "cfo": 2177081016320.0,
+  "cash": 1541829951488.0,
+  "total_debt": 1026639003648.0,
+  "book_value_per_share": 3098.28,
+  "current_ratio": 1.157
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1818622000.0,
  "statements": [

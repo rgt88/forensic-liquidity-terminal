@@ -1,7 +1,19 @@
 {
  "ticker": "FILM",
  "source": "yfinance:FILM.JK",
- "fetched_at": "2026-12-27T12:29:44+00:00",
+ "fetched_at": "2026-12-27T15:52:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 477483663360.0,
+  "net_income_parent": -200294727680.0,
+  "ebitda": -111490367488.0,
+  "cfo": -35238100992.0,
+  "cash": 294959480832.0,
+  "total_debt": 390212878336.0,
+  "book_value_per_share": 284.027,
+  "current_ratio": 1.58
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10887566758.0,
  "statements": [

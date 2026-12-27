@@ -1,7 +1,19 @@
 {
  "ticker": "AMMN",
  "source": "yfinance:AMMN.JK",
- "fetched_at": "2026-12-27T12:58:42+00:00",
+ "fetched_at": "2026-12-27T15:49:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4538874880.0,
+  "net_income_parent": 1298979968.0,
+  "ebitda": 2632997120.0,
+  "cfo": 1252521984.0,
+  "cash": 569555968.0,
+  "total_debt": 5588903936.0,
+  "book_value_per_share": 0.085,
+  "current_ratio": 2.545
+ },
  "statement_currency": "USD",
  "shares_outstanding": 72412413856.0,
  "statements": [

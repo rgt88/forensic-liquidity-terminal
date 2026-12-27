@@ -1,11 +1,22 @@
 {
  "ticker": "RELI",
  "source": "yfinance:RELI.JK",
- "fetched_at": "2026-12-27T12:55:18+00:00",
+ "fetched_at": "2026-12-27T15:46:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 58127122432.0,
+  "net_income_parent": 18856749056.0,
+  "cfo": 28239572992.0,
+  "cash": 136053710848.0,
+  "total_debt": 31456661504.0,
+  "book_value_per_share": 294.487,
+  "current_ratio": 2.929
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1800000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "IPTV",
  "source": "yfinance:IPTV.JK",
- "fetched_at": "2026-12-27T12:44:09+00:00",
+ "fetched_at": "2026-12-27T16:05:45+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1340081963008.0,
+  "net_income_parent": -254519001088.0,
+  "ebitda": 74812997632.0,
+  "cfo": 276833992704.0,
+  "cash": 8483999744.0,
+  "total_debt": 508245999616.0,
+  "book_value_per_share": 131.133,
+  "current_ratio": 2.746
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 20807078184.0,
  "statements": [

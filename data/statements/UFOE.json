@@ -1,11 +1,23 @@
 {
  "ticker": "UFOE",
  "source": "yfinance:UFOE.JK",
- "fetched_at": "2026-12-27T12:51:18+00:00",
+ "fetched_at": "2026-12-27T15:44:46+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1261315817472.0,
+  "net_income_parent": 29406416896.0,
+  "ebitda": 69660721152.0,
+  "cfo": -875428544.0,
+  "cash": 5476214272.0,
+  "total_debt": 146316115968.0,
+  "book_value_per_share": 91.499,
+  "current_ratio": 1.053
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2898261693.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

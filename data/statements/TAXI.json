@@ -1,7 +1,19 @@
 {
  "ticker": "TAXI",
  "source": "yfinance:TAXI.JK",
- "fetched_at": "2026-12-27T12:39:25+00:00",
+ "fetched_at": "2026-12-27T16:02:32+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 11306926080.0,
+  "net_income_parent": -15807001600.0,
+  "ebitda": -5173787136.0,
+  "cfo": 11360000.0,
+  "cash": 3372412928.0,
+  "total_debt": 177460000.0,
+  "book_value_per_share": 3.556,
+  "current_ratio": 11.589
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10223647156.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "CSAP",
  "source": "yfinance:CSAP.JK",
- "fetched_at": "2026-12-27T12:54:04+00:00",
+ "fetched_at": "2026-12-27T16:14:18+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 18999903518720.0,
+  "net_income_parent": 206679539712.0,
+  "ebitda": 808851734528.0,
+  "cfo": 453383487488.0,
+  "cash": 122798022656.0,
+  "total_debt": 4687646425088.0,
+  "book_value_per_share": 647.974,
+  "current_ratio": 1.001
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5683175151.0,
  "statements": [

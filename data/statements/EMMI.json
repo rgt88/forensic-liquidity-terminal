@@ -1,11 +1,23 @@
 {
  "ticker": "EMMI",
  "source": "yfinance:EMMI.JK",
- "fetched_at": "2026-12-27T12:34:24+00:00",
+ "fetched_at": "2026-12-27T15:37:36+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 223908888576.0,
+  "net_income_parent": -29697302528.0,
+  "ebitda": 10909353984.0,
+  "cfo": -76281126912.0,
+  "cash": 118040190976.0,
+  "total_debt": 204179259392.0,
+  "book_value_per_share": 186.224,
+  "current_ratio": 1.792
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1742857000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

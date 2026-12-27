@@ -1,7 +1,19 @@
 {
  "ticker": "TINS",
  "source": "yfinance:TINS.JK",
- "fetched_at": "2026-12-27T12:58:57+00:00",
+ "fetched_at": "2026-12-27T15:49:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 21094270500864.0,
+  "net_income_parent": 4832564871168.0,
+  "ebitda": 7336368799744.0,
+  "cfo": 5446467846144.0,
+  "cash": 4300863963136.0,
+  "total_debt": 944638001152.0,
+  "book_value_per_share": 1607.455,
+  "current_ratio": 3.137
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7447753453.0,
  "statements": [

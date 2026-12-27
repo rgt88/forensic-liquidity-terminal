@@ -1,11 +1,23 @@
 {
  "ticker": "LCKM",
  "source": "yfinance:LCKM.JK",
- "fetched_at": "2026-12-27T12:57:04+00:00",
+ "fetched_at": "2026-12-27T15:47:28+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-03-31",
+  "revenue": 12358593536.0,
+  "net_income_parent": 1991733632.0,
+  "ebitda": 1920352512.0,
+  "cfo": 225747856.0,
+  "cash": 1120782592.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 137.145,
+  "current_ratio": 14.68
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1000000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

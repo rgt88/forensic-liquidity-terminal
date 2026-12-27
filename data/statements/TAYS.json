@@ -1,11 +1,23 @@
 {
  "ticker": "TAYS",
  "source": "yfinance:TAYS.JK",
- "fetched_at": "2026-12-27T12:57:59+00:00",
+ "fetched_at": "2026-12-27T15:48:30+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2025-09-30",
+  "revenue": 114443788288.0,
+  "net_income_parent": -60325232640.0,
+  "ebitda": -17779838976.0,
+  "cfo": -17373368320.0,
+  "cash": 107598072.0,
+  "total_debt": 212256882688.0,
+  "book_value_per_share": 40.456,
+  "current_ratio": 0.607
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1098920000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

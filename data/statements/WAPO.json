@@ -1,11 +1,23 @@
 {
  "ticker": "WAPO",
  "source": "yfinance:WAPO.JK",
- "fetched_at": "2026-12-27T12:42:15+00:00",
+ "fetched_at": "2026-12-27T15:41:14+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 992146817024.0,
+  "net_income_parent": -6643387392.0,
+  "ebitda": -9135653888.0,
+  "cfo": -114345536.0,
+  "cash": 3818870016.0,
+  "total_debt": 32336452.0,
+  "book_value_per_share": 47.452,
+  "current_ratio": 1.53
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1240923111.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

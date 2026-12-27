@@ -1,11 +1,23 @@
 {
  "ticker": "GLOB",
  "source": "yfinance:GLOB.JK",
- "fetched_at": "2026-12-27T12:56:25+00:00",
+ "fetched_at": "2026-12-27T15:46:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 41233170432.0,
+  "net_income_parent": -109390241792.0,
+  "ebitda": -893000320.0,
+  "cfo": 10249583616.0,
+  "cash": 563653568.0,
+  "total_debt": 450488303616.0,
+  "book_value_per_share": -1082.875,
+  "current_ratio": 0.002
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1111112000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

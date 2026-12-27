@@ -1,7 +1,19 @@
 {
  "ticker": "UNSP",
  "source": "yfinance:UNSP.JK",
- "fetched_at": "2026-12-27T12:36:00+00:00",
+ "fetched_at": "2026-12-27T15:59:49+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2903381901312.0,
+  "net_income_parent": 36150001664.0,
+  "ebitda": 624652976128.0,
+  "cfo": 374428008448.0,
+  "cash": 175212003328.0,
+  "total_debt": 715112972288.0,
+  "book_value_per_share": 163.007,
+  "current_ratio": 0.208
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1372047138.0,
  "statements": [

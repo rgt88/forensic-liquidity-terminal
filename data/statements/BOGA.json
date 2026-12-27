@@ -1,7 +1,19 @@
 {
  "ticker": "BOGA",
  "source": "yfinance:BOGA.JK",
- "fetched_at": "2026-12-27T12:52:09+00:00",
+ "fetched_at": "2026-12-27T16:12:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 267894571008.0,
+  "net_income_parent": 3512671488.0,
+  "ebitda": 39805599744.0,
+  "cfo": 23134337024.0,
+  "cash": 327842791424.0,
+  "total_debt": 241940381696.0,
+  "book_value_per_share": 122.386,
+  "current_ratio": 1.362
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3803526210.0,
  "statements": [

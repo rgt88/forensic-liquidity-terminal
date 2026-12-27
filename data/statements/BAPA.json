@@ -1,7 +1,19 @@
 {
  "ticker": "BAPA",
  "source": "yfinance:BAPA.JK",
- "fetched_at": "2026-12-27T12:37:57+00:00",
+ "fetched_at": "2026-12-27T16:01:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 7350310400.0,
+  "net_income_parent": -3256911360.0,
+  "ebitda": -2443000576.0,
+  "cfo": -2628015360.0,
+  "cash": 456553376.0,
+  "total_debt": 3000000000.0,
+  "book_value_per_share": 170.689,
+  "current_ratio": 1.823
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 661784520.0,
  "statements": [

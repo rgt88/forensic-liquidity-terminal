@@ -1,11 +1,23 @@
 {
  "ticker": "KJEN",
  "source": "yfinance:KJEN.JK",
- "fetched_at": "2026-12-27T12:31:37+00:00",
+ "fetched_at": "2026-12-27T15:36:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3584018944.0,
+  "net_income_parent": -104092896.0,
+  "ebitda": 315086848.0,
+  "cfo": 1545435392.0,
+  "cash": 1215198976.0,
+  "total_debt": 2200399616.0,
+  "book_value_per_share": 124.829,
+  "current_ratio": 5.605
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 500000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

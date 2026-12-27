@@ -1,7 +1,18 @@
 {
  "ticker": "APIC",
  "source": "yfinance:APIC.JK",
- "fetched_at": "2026-12-27T12:44:20+00:00",
+ "fetched_at": "2026-12-27T16:05:53+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1779324551168.0,
+  "net_income_parent": 29478227968.0,
+  "cfo": -613740773376.0,
+  "cash": 2077144514560.0,
+  "total_debt": 1269941272576.0,
+  "book_value_per_share": 283.199,
+  "current_ratio": 1.963
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 140023750.0,
  "statements": [

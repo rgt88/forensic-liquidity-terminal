@@ -1,11 +1,23 @@
 {
  "ticker": "ELIT",
  "source": "yfinance:ELIT.JK",
- "fetched_at": "2026-12-27T12:37:32+00:00",
+ "fetched_at": "2026-12-27T15:39:02+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 374535159808.0,
+  "net_income_parent": 33899681792.0,
+  "ebitda": 34361974784.0,
+  "cfo": 82856148992.0,
+  "cash": 40768188416.0,
+  "total_debt": 67029536768.0,
+  "book_value_per_share": 92.58,
+  "current_ratio": 1.485
+ },
  "statement_currency": "IDR",
- "shares_outstanding": 2023971757.0,
+ "shares_outstanding": 2019960457.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

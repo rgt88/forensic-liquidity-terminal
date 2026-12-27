@@ -1,7 +1,19 @@
 {
  "ticker": "CYBR",
  "source": "yfinance:CYBR.JK",
- "fetched_at": "2026-12-27T12:29:54+00:00",
+ "fetched_at": "2026-12-27T15:52:45+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 523906482176.0,
+  "net_income_parent": 74912972800.0,
+  "ebitda": 61401665536.0,
+  "cfo": 553219520.0,
+  "cash": 12234736640.0,
+  "total_debt": 45782921216.0,
+  "book_value_per_share": 22.426,
+  "current_ratio": 3.228
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 13488417044.0,
  "statements": [

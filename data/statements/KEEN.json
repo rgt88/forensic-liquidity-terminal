@@ -1,7 +1,19 @@
 {
  "ticker": "KEEN",
  "source": "yfinance:KEEN.JK",
- "fetched_at": "2026-12-27T12:38:46+00:00",
+ "fetched_at": "2026-12-27T16:02:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 30464884.0,
+  "net_income_parent": 4869802.0,
+  "ebitda": 13568569.0,
+  "cfo": 6504117.0,
+  "cash": 2530336.0,
+  "total_debt": 107700248.0,
+  "book_value_per_share": 0.049,
+  "current_ratio": 1.751
+ },
  "statement_currency": "USD",
  "shares_outstanding": 3666312500.0,
  "statements": [

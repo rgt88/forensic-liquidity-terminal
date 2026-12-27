@@ -1,7 +1,19 @@
 {
  "ticker": "DOOH",
  "source": "yfinance:DOOH.JK",
- "fetched_at": "2026-12-27T12:29:50+00:00",
+ "fetched_at": "2026-12-27T15:52:37+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 193322516480.0,
+  "net_income_parent": 83950739456.0,
+  "ebitda": 32983894016.0,
+  "cfo": 237457145856.0,
+  "cash": 222635065344.0,
+  "total_debt": 40000000.0,
+  "book_value_per_share": 40.477,
+  "current_ratio": 9.236
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7738891036.0,
  "statements": [

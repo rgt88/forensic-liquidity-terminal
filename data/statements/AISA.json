@@ -1,7 +1,19 @@
 {
  "ticker": "AISA",
  "source": "yfinance:AISA.JK",
- "fetched_at": "2026-12-27T12:37:00+00:00",
+ "fetched_at": "2026-12-27T16:00:42+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2138914029568.0,
+  "net_income_parent": 79369003008.0,
+  "ebitda": 172607995904.0,
+  "cfo": 123960000512.0,
+  "cash": 172533006336.0,
+  "total_debt": 294842990592.0,
+  "book_value_per_share": 129.753,
+  "current_ratio": 0.964
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 135000000.0,
  "statements": [

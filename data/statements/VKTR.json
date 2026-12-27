@@ -1,7 +1,19 @@
 {
  "ticker": "VKTR",
  "source": "yfinance:VKTR.JK",
- "fetched_at": "2026-12-27T12:29:18+00:00",
+ "fetched_at": "2026-12-27T15:50:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1437308026880.0,
+  "net_income_parent": -11015000064.0,
+  "ebitda": 103834001408.0,
+  "cfo": 166020005888.0,
+  "cash": 144447995904.0,
+  "total_debt": 253446995968.0,
+  "book_value_per_share": 23.854,
+  "current_ratio": 1.615
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 58750000000.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "SRAJ",
  "source": "yfinance:SRAJ.JK",
- "fetched_at": "2026-12-27T12:53:27+00:00",
+ "fetched_at": "2026-12-27T16:13:41+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2724528128000.0,
+  "net_income_parent": -458661986304.0,
+  "ebitda": 270340997120.0,
+  "cfo": 196077993984.0,
+  "cash": 1401132023808.0,
+  "total_debt": 6035128975360.0,
+  "book_value_per_share": 80.547,
+  "current_ratio": 1.335
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 12238959990.0,
  "statements": [

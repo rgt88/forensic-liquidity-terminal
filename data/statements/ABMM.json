@@ -1,7 +1,19 @@
 {
  "ticker": "ABMM",
  "source": "yfinance:ABMM.JK",
- "fetched_at": "2026-12-27T12:33:51+00:00",
+ "fetched_at": "2026-12-27T15:58:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1075046784.0,
+  "net_income_parent": 130546712.0,
+  "ebitda": 198992864.0,
+  "cfo": 335633728.0,
+  "cash": 220276576.0,
+  "total_debt": 872302144.0,
+  "book_value_per_share": 0.345,
+  "current_ratio": 1.254
+ },
  "statement_currency": "USD",
  "shares_outstanding": 2753165000.0,
  "statements": [

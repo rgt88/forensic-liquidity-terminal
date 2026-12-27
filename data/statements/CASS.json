@@ -1,7 +1,19 @@
 {
  "ticker": "CASS",
  "source": "yfinance:CASS.JK",
- "fetched_at": "2026-12-27T12:48:26+00:00",
+ "fetched_at": "2026-12-27T16:09:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3394551939072.0,
+  "net_income_parent": 460664012800.0,
+  "ebitda": 1120330055680.0,
+  "cfo": 967045021696.0,
+  "cash": 1991847968768.0,
+  "total_debt": 125806002176.0,
+  "book_value_per_share": 912.257,
+  "current_ratio": 3.875
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2086950000.0,
  "statements": [

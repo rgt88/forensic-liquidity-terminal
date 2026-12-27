@@ -1,7 +1,19 @@
 {
  "ticker": "MAIN",
  "source": "yfinance:MAIN.JK",
- "fetched_at": "2026-12-27T12:42:30+00:00",
+ "fetched_at": "2026-12-27T16:04:35+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 14777333055488.0,
+  "net_income_parent": 427387813888.0,
+  "ebitda": 887438376960.0,
+  "cfo": -105421979648.0,
+  "cash": 394834804736.0,
+  "total_debt": 2769528815616.0,
+  "book_value_per_share": 1315.894,
+  "current_ratio": 1.398
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2230497500.0,
  "statements": [

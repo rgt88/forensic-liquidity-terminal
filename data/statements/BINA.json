@@ -1,7 +1,17 @@
 {
  "ticker": "BINA",
  "source": "yfinance:BINA.JK",
- "fetched_at": "2026-12-27T12:33:24+00:00",
+ "fetched_at": "2026-12-27T15:57:37+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 222605000704.0,
+  "net_income_parent": -329024012288.0,
+  "cfo": 2748331065344.0,
+  "cash": 4022834036736.0,
+  "total_debt": 4718122762240.0,
+  "book_value_per_share": 491.653
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6302260921.0,
  "statements": [

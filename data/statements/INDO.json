@@ -1,7 +1,19 @@
 {
  "ticker": "INDO",
  "source": "yfinance:INDO.JK",
- "fetched_at": "2026-12-27T12:31:54+00:00",
+ "fetched_at": "2026-12-27T15:55:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 35015790592.0,
+  "net_income_parent": 41736613888.0,
+  "ebitda": 24561295360.0,
+  "cfo": 6470333952.0,
+  "cash": 312213733376.0,
+  "total_debt": 1030837312.0,
+  "book_value_per_share": 253.549,
+  "current_ratio": 43.436
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4480741638.0,
  "statements": [

@@ -1,11 +1,23 @@
 {
  "ticker": "IDEA",
  "source": "yfinance:IDEA.JK",
- "fetched_at": "2026-12-27T12:30:43+00:00",
+ "fetched_at": "2026-12-27T15:36:30+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 22743240704.0,
+  "net_income_parent": 1654791552.0,
+  "ebitda": 8860271616.0,
+  "cfo": 3848764416.0,
+  "cash": 7182664704.0,
+  "total_debt": 11093954560.0,
+  "book_value_per_share": 60.014,
+  "current_ratio": 3.498
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1062437500.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

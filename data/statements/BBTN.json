@@ -1,7 +1,17 @@
 {
  "ticker": "BBTN",
  "source": "yfinance:BBTN.JK",
- "fetched_at": "2026-12-27T13:01:04+00:00",
+ "fetched_at": "2026-12-27T15:52:34+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 17845914173440.0,
+  "net_income_parent": 4020826013696.0,
+  "cfo": -70257393795072.0,
+  "cash": 19145567502336.0,
+  "total_debt": 74423612735488.0,
+  "book_value_per_share": 2706.775
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 14034444412.0,
  "statements": [

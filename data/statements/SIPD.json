@@ -1,7 +1,19 @@
 {
  "ticker": "SIPD",
  "source": "yfinance:SIPD.JK",
- "fetched_at": "2026-12-27T12:52:34+00:00",
+ "fetched_at": "2026-12-27T16:12:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5807345238016.0,
+  "net_income_parent": -34992001024.0,
+  "ebitda": 120447000576.0,
+  "cfo": -210393006080.0,
+  "cash": 116849000448.0,
+  "total_debt": 982314975232.0,
+  "book_value_per_share": 641.14,
+  "current_ratio": 1.363
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7310000.0,
  "statements": [

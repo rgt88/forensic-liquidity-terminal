@@ -1,11 +1,23 @@
 {
  "ticker": "INRU",
  "source": "yfinance:INRU.JK",
- "fetched_at": "2026-12-27T12:56:45+00:00",
+ "fetched_at": "2026-12-27T15:47:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 36769000.0,
+  "net_income_parent": -186544992.0,
+  "ebitda": -113913000.0,
+  "cfo": -5063000.0,
+  "cash": 111000.0,
+  "total_debt": 359182016.0,
+  "book_value_per_share": 0.006,
+  "current_ratio": 0.435
+ },
  "statement_currency": "USD",
  "shares_outstanding": 1388883283.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "FOLK",
  "source": "yfinance:FOLK.JK",
- "fetched_at": "2026-12-27T12:30:29+00:00",
+ "fetched_at": "2026-12-27T15:54:07+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 19150852096.0,
+  "net_income_parent": 12938008576.0,
+  "ebitda": -16764442624.0,
+  "cfo": -8879050752.0,
+  "cash": 67314958336.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 38.409,
+  "current_ratio": 10.287
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4091357544.0,
  "statements": [

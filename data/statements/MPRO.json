@@ -1,7 +1,19 @@
 {
  "ticker": "MPRO",
  "source": "yfinance:MPRO.JK",
- "fetched_at": "2026-12-27T12:52:23+00:00",
+ "fetched_at": "2026-12-27T16:12:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4674372096.0,
+  "net_income_parent": -40146206720.0,
+  "ebitda": -20144197632.0,
+  "cfo": -45636370432.0,
+  "cash": 9477294080.0,
+  "total_debt": 359465254912.0,
+  "book_value_per_share": 77.633,
+  "current_ratio": 0.022
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9942500000.0,
  "statements": [

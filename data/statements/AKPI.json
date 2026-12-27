@@ -1,7 +1,19 @@
 {
  "ticker": "AKPI",
  "source": "yfinance:AKPI.JK",
- "fetched_at": "2026-12-27T12:40:45+00:00",
+ "fetched_at": "2026-12-27T16:03:24+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3479553179648.0,
+  "net_income_parent": 120253472768.0,
+  "ebitda": 419364012032.0,
+  "cfo": 117736316928.0,
+  "cash": 104626388992.0,
+  "total_debt": 1454474788864.0,
+  "book_value_per_share": 3243.628,
+  "current_ratio": 1.367
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 612248000.0,
  "statements": [

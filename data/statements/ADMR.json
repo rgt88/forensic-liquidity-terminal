@@ -1,7 +1,19 @@
 {
  "ticker": "ADMR",
  "source": "yfinance:ADMR.JK",
- "fetched_at": "2026-12-27T12:59:51+00:00",
+ "fetched_at": "2026-12-27T15:50:41+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1550782976.0,
+  "net_income_parent": 384559008.0,
+  "ebitda": 608513984.0,
+  "cfo": 177454000.0,
+  "cash": 603942016.0,
+  "total_debt": 1733517952.0,
+  "book_value_per_share": 0.043,
+  "current_ratio": 1.973
+ },
  "statement_currency": "USD",
  "shares_outstanding": 40882331500.0,
  "statements": [

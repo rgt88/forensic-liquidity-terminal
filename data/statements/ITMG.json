@@ -1,7 +1,19 @@
 {
  "ticker": "ITMG",
  "source": "yfinance:ITMG.JK",
- "fetched_at": "2026-12-27T13:00:13+00:00",
+ "fetched_at": "2026-12-27T15:51:15+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2113314944.0,
+  "net_income_parent": 223284000.0,
+  "ebitda": 343577984.0,
+  "cfo": 123998000.0,
+  "cash": 810147968.0,
+  "total_debt": 124608000.0,
+  "book_value_per_share": 1.775,
+  "current_ratio": 2.753
+ },
  "statement_currency": "USD",
  "shares_outstanding": 1069061500.0,
  "statements": [

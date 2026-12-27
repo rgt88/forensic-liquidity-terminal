@@ -1,7 +1,19 @@
 {
  "ticker": "WEHA",
  "source": "yfinance:WEHA.JK",
- "fetched_at": "2026-12-27T12:49:16+00:00",
+ "fetched_at": "2026-12-27T16:10:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 343700570112.0,
+  "net_income_parent": 22044114944.0,
+  "ebitda": 91423014912.0,
+  "cfo": 76948103168.0,
+  "cash": 16730883072.0,
+  "total_debt": 100357365760.0,
+  "book_value_per_share": 183.966,
+  "current_ratio": 0.867
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1460554819.0,
  "statements": [

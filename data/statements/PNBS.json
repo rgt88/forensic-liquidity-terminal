@@ -1,7 +1,17 @@
 {
  "ticker": "PNBS",
  "source": "yfinance:PNBS.JK",
- "fetched_at": "2026-12-27T12:49:18+00:00",
+ "fetched_at": "2026-12-27T16:10:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 479898992640.0,
+  "net_income_parent": 50175320064.0,
+  "cfo": -792444403712.0,
+  "cash": 45285433344.0,
+  "total_debt": 8401648128.0,
+  "book_value_per_share": 76.366
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 38813641319.0,
  "statements": [

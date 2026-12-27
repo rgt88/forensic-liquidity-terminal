@@ -1,7 +1,19 @@
 {
  "ticker": "BRNA",
  "source": "yfinance:BRNA.JK",
- "fetched_at": "2026-12-27T12:48:44+00:00",
+ "fetched_at": "2026-12-27T16:09:37+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1180281995264.0,
+  "net_income_parent": 2339343104.0,
+  "ebitda": 201323986944.0,
+  "cfo": 146468716544.0,
+  "cash": 64400982016.0,
+  "total_debt": 698384777216.0,
+  "book_value_per_share": 948.542,
+  "current_ratio": 1.079
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1365340107.0,
  "statements": [

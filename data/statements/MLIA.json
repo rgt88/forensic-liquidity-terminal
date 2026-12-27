@@ -1,7 +1,19 @@
 {
  "ticker": "MLIA",
  "source": "yfinance:MLIA.JK",
- "fetched_at": "2026-12-27T12:50:26+00:00",
+ "fetched_at": "2026-12-27T16:11:08+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4028587835392.0,
+  "net_income_parent": -188216066048.0,
+  "ebitda": 194695069696.0,
+  "cfo": 118783131648.0,
+  "cash": 218955726848.0,
+  "total_debt": 875629379584.0,
+  "book_value_per_share": 791.387,
+  "current_ratio": 1.699
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6615000000.0,
  "statements": [

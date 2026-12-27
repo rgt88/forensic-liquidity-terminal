@@ -1,7 +1,18 @@
 {
  "ticker": "KBLV",
  "source": "yfinance:KBLV.JK",
- "fetched_at": "2026-12-27T12:33:15+00:00",
+ "fetched_at": "2026-12-27T15:57:25+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 805000000.0,
+  "net_income_parent": -636000000.0,
+  "cfo": -64669999104.0,
+  "cash": 260452007936.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 1178.71,
+  "current_ratio": 0.198
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1742167907.0,
  "statements": [

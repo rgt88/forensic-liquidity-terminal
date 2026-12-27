@@ -1,7 +1,19 @@
 {
  "ticker": "CBRE",
  "source": "yfinance:CBRE.JK",
- "fetched_at": "2026-12-27T12:36:31+00:00",
+ "fetched_at": "2026-12-27T16:00:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 167071956992.0,
+  "net_income_parent": -229285511168.0,
+  "ebitda": 27031027712.0,
+  "cfo": -12683449344.0,
+  "cash": 5329722880.0,
+  "total_debt": 1365337571328.0,
+  "book_value_per_share": -31.921,
+  "current_ratio": 0.288
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4538067441.0,
  "statements": [

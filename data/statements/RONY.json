@@ -1,7 +1,19 @@
 {
  "ticker": "RONY",
  "source": "yfinance:RONY.JK",
- "fetched_at": "2026-12-27T12:50:50+00:00",
+ "fetched_at": "2026-12-27T16:11:25+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 77638516736.0,
+  "net_income_parent": 6001491968.0,
+  "ebitda": 11607072768.0,
+  "cfo": -1221840768.0,
+  "cash": 44320960512.0,
+  "total_debt": 50369462272.0,
+  "book_value_per_share": 6.9,
+  "current_ratio": 3.457
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1250000000.0,
  "statements": [

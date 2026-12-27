@@ -1,7 +1,19 @@
 {
  "ticker": "LPPF",
  "source": "yfinance:LPPF.JK",
- "fetched_at": "2026-12-27T12:33:04+00:00",
+ "fetched_at": "2026-12-27T15:57:15+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5909675245568.0,
+  "net_income_parent": 775920025600.0,
+  "ebitda": 1399959977984.0,
+  "cfo": 1642483941376.0,
+  "cash": 143748005888.0,
+  "total_debt": 2269623091200.0,
+  "book_value_per_share": 161.854,
+  "current_ratio": 0.614
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1395970.0,
  "statements": [

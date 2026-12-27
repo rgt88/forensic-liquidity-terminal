@@ -1,7 +1,19 @@
 {
  "ticker": "SGER",
  "source": "yfinance:SGER.JK",
- "fetched_at": "2026-12-27T12:59:49+00:00",
+ "fetched_at": "2026-12-27T15:50:38+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 7611812937728.0,
+  "net_income_parent": 212752302080.0,
+  "ebitda": 460673482752.0,
+  "cfo": 320996966400.0,
+  "cash": 322253914112.0,
+  "total_debt": 2216039546880.0,
+  "book_value_per_share": 160.734,
+  "current_ratio": 2.025
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 15586909438.0,
  "statements": [

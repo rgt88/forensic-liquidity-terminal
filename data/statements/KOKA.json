@@ -1,11 +1,23 @@
 {
  "ticker": "KOKA",
  "source": "yfinance:KOKA.JK",
- "fetched_at": "2026-12-27T12:35:12+00:00",
+ "fetched_at": "2026-12-27T15:38:04+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 112762699776.0,
+  "net_income_parent": -15725703168.0,
+  "ebitda": 15478077440.0,
+  "cfo": 33740457984.0,
+  "cash": 36912349184.0,
+  "total_debt": 3589792000.0,
+  "book_value_per_share": 50.506,
+  "current_ratio": 1.926
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2861333000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

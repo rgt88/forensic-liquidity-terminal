@@ -1,11 +1,23 @@
 {
  "ticker": "FLMC",
  "source": "yfinance:FLMC.JK",
- "fetched_at": "2026-12-27T12:40:22+00:00",
+ "fetched_at": "2026-12-27T15:40:21+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 15213070336.0,
+  "net_income_parent": -43508133888.0,
+  "ebitda": -24660252672.0,
+  "cfo": 162037568.0,
+  "cash": 322918528.0,
+  "total_debt": 6599712256.0,
+  "book_value_per_share": 17.063,
+  "current_ratio": 0.317
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 781250000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

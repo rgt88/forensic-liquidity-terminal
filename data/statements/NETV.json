@@ -1,7 +1,19 @@
 {
  "ticker": "NETV",
  "source": "yfinance:NETV.JK",
- "fetched_at": "2026-12-27T12:34:20+00:00",
+ "fetched_at": "2026-12-27T15:58:32+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 89936404480.0,
+  "net_income_parent": -219170832384.0,
+  "ebitda": -126705033216.0,
+  "cfo": -167649214464.0,
+  "cash": 7936236544.0,
+  "total_debt": 392576630784.0,
+  "book_value_per_share": 8.479,
+  "current_ratio": 1.079
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 41360517722.0,
  "statements": [

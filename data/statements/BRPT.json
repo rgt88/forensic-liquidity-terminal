@@ -1,7 +1,19 @@
 {
  "ticker": "BRPT",
  "source": "yfinance:BRPT.JK",
- "fetched_at": "2026-12-27T12:58:28+00:00",
+ "fetched_at": "2026-12-27T15:48:54+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 10761041920.0,
+  "net_income_parent": 136198000.0,
+  "ebitda": 1056201024.0,
+  "cfo": 593552000.0,
+  "cash": 3601105920.0,
+  "total_debt": 8906253312.0,
+  "book_value_per_share": 0.027,
+  "current_ratio": 1.874
+ },
  "statement_currency": "USD",
  "shares_outstanding": 93709240929.0,
  "statements": [

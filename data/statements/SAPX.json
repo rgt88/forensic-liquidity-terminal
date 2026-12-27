@@ -1,7 +1,19 @@
 {
  "ticker": "SAPX",
  "source": "yfinance:SAPX.JK",
- "fetched_at": "2026-12-27T12:36:10+00:00",
+ "fetched_at": "2026-12-27T15:59:59+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 467292323840.0,
+  "net_income_parent": 4449243136.0,
+  "ebitda": 17145841664.0,
+  "cfo": 22019567616.0,
+  "cash": 20205549568.0,
+  "total_debt": 166505594880.0,
+  "book_value_per_share": 257.456,
+  "current_ratio": 1.913
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 833333300.0,
  "statements": [

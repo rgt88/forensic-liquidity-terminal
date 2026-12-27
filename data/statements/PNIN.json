@@ -1,7 +1,17 @@
 {
  "ticker": "PNIN",
  "source": "yfinance:PNIN.JK",
- "fetched_at": "2026-12-27T12:46:42+00:00",
+ "fetched_at": "2026-12-27T16:08:04+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 10360357650432.0,
+  "net_income_parent": 1111474962432.0,
+  "cfo": 16579708321792.0,
+  "cash": 25080486690816.0,
+  "total_debt": 18479235203072.0,
+  "book_value_per_share": 5536.679
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4068323920.0,
  "statements": [

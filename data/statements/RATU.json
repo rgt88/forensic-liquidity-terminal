@@ -1,7 +1,19 @@
 {
  "ticker": "RATU",
  "source": "yfinance:RATU.JK",
- "fetched_at": "2026-12-27T12:59:15+00:00",
+ "fetched_at": "2026-12-27T15:49:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 52008524.0,
+  "net_income_parent": 28585740.0,
+  "ebitda": 28315724.0,
+  "cfo": 9070397.0,
+  "cash": 53979308.0,
+  "total_debt": 149708800.0,
+  "book_value_per_share": 0.025,
+  "current_ratio": 3.269
+ },
  "statement_currency": "USD",
  "shares_outstanding": 2715053800.0,
  "statements": [

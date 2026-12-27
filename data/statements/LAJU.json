@@ -1,11 +1,23 @@
 {
  "ticker": "LAJU",
  "source": "yfinance:LAJU.JK",
- "fetched_at": "2026-12-27T12:47:17+00:00",
+ "fetched_at": "2026-12-27T15:43:15+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 210913312768.0,
+  "net_income_parent": 12674732032.0,
+  "ebitda": 40959086592.0,
+  "cfo": 3900100608.0,
+  "cash": 51400052736.0,
+  "total_debt": 101332303872.0,
+  "book_value_per_share": 65.79,
+  "current_ratio": 1.216
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2149942974.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "SKBM",
  "source": "yfinance:SKBM.JK",
- "fetched_at": "2026-12-27T12:52:54+00:00",
+ "fetched_at": "2026-12-27T16:13:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3657023356928.0,
+  "net_income_parent": 135334264832.0,
+  "ebitda": 249858932736.0,
+  "cfo": 168097710080.0,
+  "cash": 337288757248.0,
+  "total_debt": 611065987072.0,
+  "book_value_per_share": 619.575,
+  "current_ratio": 1.496
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1730103217.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "MKPI",
  "source": "yfinance:MKPI.JK",
- "fetched_at": "2026-12-27T12:43:53+00:00",
+ "fetched_at": "2026-12-27T16:05:32+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2810813612032.0,
+  "net_income_parent": 1263725314048.0,
+  "ebitda": 1648945659904.0,
+  "cfo": 1714845384704.0,
+  "cash": 2922434002944.0,
+  "total_debt": 1522829312.0,
+  "book_value_per_share": 8200.885,
+  "current_ratio": 2.304
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 948194000.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "PZZA",
  "source": "yfinance:PZZA.JK",
- "fetched_at": "2026-12-27T12:50:52+00:00",
+ "fetched_at": "2026-12-27T16:11:28+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3028078297088.0,
+  "net_income_parent": 26103818240.0,
+  "ebitda": 269167525888.0,
+  "cfo": 435186040832.0,
+  "cash": 46137806848.0,
+  "total_debt": 315992768512.0,
+  "book_value_per_share": 348.027,
+  "current_ratio": 0.77
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3005490700.0,
  "statements": [

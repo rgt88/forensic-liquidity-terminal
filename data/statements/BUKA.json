@@ -1,7 +1,19 @@
 {
  "ticker": "BUKA",
  "source": "yfinance:BUKA.JK",
- "fetched_at": "2026-12-27T13:02:18+00:00",
+ "fetched_at": "2026-12-27T15:55:35+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 7424245760000.0,
+  "net_income_parent": -651603345408.0,
+  "ebitda": -2578008768512.0,
+  "cfo": 333723369472.0,
+  "cash": 18489362350080.0,
+  "total_debt": 101055496192.0,
+  "book_value_per_share": 263.899,
+  "current_ratio": 34.781
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 91833653260.0,
  "statements": [

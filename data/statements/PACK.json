@@ -1,7 +1,19 @@
 {
  "ticker": "PACK",
  "source": "yfinance:PACK.JK",
- "fetched_at": "2026-12-27T12:29:16+00:00",
+ "fetched_at": "2026-12-27T15:50:04+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 409038716928.0,
+  "net_income_parent": 219398881280.0,
+  "ebitda": -19279112192.0,
+  "cfo": -162321203200.0,
+  "cash": 805917229056.0,
+  "total_debt": 817362432.0,
+  "book_value_per_share": 104.665,
+  "current_ratio": 11.876
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 34148061175.0,
  "statements": [

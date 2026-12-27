@@ -1,7 +1,19 @@
 {
  "ticker": "CPIN",
  "source": "yfinance:CPIN.JK",
- "fetched_at": "2026-12-27T12:59:37+00:00",
+ "fetched_at": "2026-12-27T15:50:20+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 80304110829568.0,
+  "net_income_parent": 7460988911616.0,
+  "ebitda": 11249949605888.0,
+  "cfo": 1872699064320.0,
+  "cash": 5296017113088.0,
+  "total_debt": 11594702520320.0,
+  "book_value_per_share": 2218.141,
+  "current_ratio": 3.107
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 16398000000.0,
  "statements": [

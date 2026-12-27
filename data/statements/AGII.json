@@ -1,7 +1,19 @@
 {
  "ticker": "AGII",
  "source": "yfinance:AGII.JK",
- "fetched_at": "2026-12-27T12:38:13+00:00",
+ "fetched_at": "2026-12-27T16:01:30+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3174132088832.0,
+  "net_income_parent": 108033998848.0,
+  "ebitda": 804976984064.0,
+  "cfo": 471845011456.0,
+  "cash": 612922032128.0,
+  "total_debt": 3877453955072.0,
+  "book_value_per_share": 1249.309,
+  "current_ratio": 1.923
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3066660000.0,
  "statements": [

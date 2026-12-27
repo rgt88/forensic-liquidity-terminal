@@ -1,11 +1,23 @@
 {
  "ticker": "TRIS",
  "source": "yfinance:TRIS.JK",
- "fetched_at": "2026-12-27T12:44:21+00:00",
+ "fetched_at": "2026-12-27T15:42:13+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1877832237056.0,
+  "net_income_parent": 51264602112.0,
+  "ebitda": 189941727232.0,
+  "cfo": 135848042496.0,
+  "cash": 209842061312.0,
+  "total_debt": 200034369536.0,
+  "book_value_per_share": 173.42,
+  "current_ratio": 2.082
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3091400331.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

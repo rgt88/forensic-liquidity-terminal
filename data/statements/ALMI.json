@@ -1,7 +1,19 @@
 {
  "ticker": "ALMI",
  "source": "yfinance:ALMI.JK",
- "fetched_at": "2026-12-27T12:55:38+00:00",
+ "fetched_at": "2026-12-27T16:15:31+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 876276.0,
+  "net_income_parent": -2073514.0,
+  "ebitda": -1650942.0,
+  "cfo": -1573334.0,
+  "cash": 7797.0,
+  "total_debt": 20190526.0,
+  "book_value_per_share": 0.001,
+  "current_ratio": 0.374
+ },
  "statement_currency": "USD",
  "shares_outstanding": 3816000000.0,
  "statements": [

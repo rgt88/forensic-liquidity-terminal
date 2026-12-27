@@ -1,7 +1,19 @@
 {
  "ticker": "GWSA",
  "source": "yfinance:GWSA.JK",
- "fetched_at": "2026-12-27T12:50:08+00:00",
+ "fetched_at": "2026-12-27T16:10:52+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 77590454272.0,
+  "net_income_parent": 137244688384.0,
+  "ebitda": -45992550400.0,
+  "cfo": -126124752896.0,
+  "cash": 96016080896.0,
+  "total_debt": 148503494656.0,
+  "book_value_per_share": 939.772,
+  "current_ratio": 42.653
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7800760000.0,
  "statements": [

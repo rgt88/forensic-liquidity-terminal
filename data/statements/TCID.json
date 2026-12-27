@@ -1,7 +1,19 @@
 {
  "ticker": "TCID",
  "source": "yfinance:TCID.JK",
- "fetched_at": "2026-12-27T12:54:33+00:00",
+ "fetched_at": "2026-12-27T16:14:38+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2078011817984.0,
+  "net_income_parent": 26970464256.0,
+  "ebitda": 70727270400.0,
+  "cfo": 257275904000.0,
+  "cash": 712266481664.0,
+  "total_debt": 6462932992.0,
+  "book_value_per_share": 4561.336,
+  "current_ratio": 6.973
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 402133334.0,
  "statements": [

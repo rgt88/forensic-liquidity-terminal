@@ -1,7 +1,19 @@
 {
  "ticker": "RICY",
  "source": "yfinance:RICY.JK",
- "fetched_at": "2026-12-27T12:51:46+00:00",
+ "fetched_at": "2026-12-27T16:12:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 393187065856.0,
+  "net_income_parent": -283553497088.0,
+  "ebitda": -314287751168.0,
+  "cfo": 35357573120.0,
+  "cash": 18275813376.0,
+  "total_debt": 1292577406976.0,
+  "book_value_per_share": 306.637,
+  "current_ratio": 3.026
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 641717510.0,
  "statements": [

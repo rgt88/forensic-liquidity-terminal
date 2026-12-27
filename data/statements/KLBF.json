@@ -1,7 +1,19 @@
 {
  "ticker": "KLBF",
  "source": "yfinance:KLBF.JK",
- "fetched_at": "2026-12-27T13:00:18+00:00",
+ "fetched_at": "2026-12-27T15:51:21+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 38310261030912.0,
+  "net_income_parent": 3770547961856.0,
+  "ebitda": 5518315749376.0,
+  "cfo": 3727541927936.0,
+  "cash": 5579271045120.0,
+  "total_debt": 295099006976.0,
+  "book_value_per_share": 555.592,
+  "current_ratio": 3.495
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 45193316810.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "CBDK",
  "source": "yfinance:CBDK.JK",
- "fetched_at": "2026-12-27T13:02:32+00:00",
+ "fetched_at": "2026-12-27T15:56:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2763173920768.0,
+  "net_income_parent": 1876617199616.0,
+  "ebitda": 1974530473984.0,
+  "cfo": 291301457920.0,
+  "cash": 3636795801600.0,
+  "total_debt": 201821552640.0,
+  "book_value_per_share": 1894.989,
+  "current_ratio": 1.599
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5635272800.0,
  "statements": [

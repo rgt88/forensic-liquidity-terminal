@@ -1,11 +1,23 @@
 {
  "ticker": "LMPI",
  "source": "yfinance:LMPI.JK",
- "fetched_at": "2026-12-27T12:54:18+00:00",
+ "fetched_at": "2026-12-27T15:45:37+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 232371126272.0,
+  "net_income_parent": -45279936512.0,
+  "ebitda": -142081228800.0,
+  "cfo": 106621042688.0,
+  "cash": 9613110272.0,
+  "total_debt": 160225411072.0,
+  "book_value_per_share": 73.195,
+  "current_ratio": 0.942
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1008517669.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

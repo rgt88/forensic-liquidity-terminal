@@ -1,11 +1,23 @@
 {
  "ticker": "HYGN",
  "source": "yfinance:HYGN.JK",
- "fetched_at": "2026-12-27T12:46:22+00:00",
+ "fetched_at": "2026-12-27T15:42:54+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 415945588736.0,
+  "net_income_parent": 23052951552.0,
+  "ebitda": 54878236672.0,
+  "cfo": 47229239296.0,
+  "cash": 27399118848.0,
+  "total_debt": 13305462784.0,
+  "book_value_per_share": 69.607,
+  "current_ratio": 2.353
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2496620300.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

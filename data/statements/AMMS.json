@@ -1,11 +1,23 @@
 {
  "ticker": "AMMS",
  "source": "yfinance:AMMS.JK",
- "fetched_at": "2026-12-27T12:42:48+00:00",
+ "fetched_at": "2026-12-27T15:41:32+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 14314420224.0,
+  "net_income_parent": -2650131456.0,
+  "ebitda": -1003896192.0,
+  "cfo": -3461420288.0,
+  "cash": 6625066496.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 58.779,
+  "current_ratio": 20.998
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1200000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

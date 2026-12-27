@@ -1,11 +1,23 @@
 {
  "ticker": "SPRE",
  "source": "yfinance:SPRE.JK",
- "fetched_at": "2026-12-27T12:39:38+00:00",
+ "fetched_at": "2026-12-27T15:39:55+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 41980858368.0,
+  "net_income_parent": 717052736.0,
+  "ebitda": 2916865792.0,
+  "cfo": 1730566144.0,
+  "cash": 2006145664.0,
+  "total_debt": 2207327232.0,
+  "book_value_per_share": 62.922,
+  "current_ratio": 16.909
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 800000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

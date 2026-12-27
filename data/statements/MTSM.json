@@ -1,11 +1,23 @@
 {
  "ticker": "MTSM",
  "source": "yfinance:MTSM.JK",
- "fetched_at": "2026-12-27T12:57:27+00:00",
+ "fetched_at": "2026-12-27T15:47:47+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 35522326528.0,
+  "net_income_parent": 804321408.0,
+  "ebitda": 3177890048.0,
+  "cfo": 482724512.0,
+  "cash": 3213304320.0,
+  "total_debt": 2624384512.0,
+  "book_value_per_share": 94.817,
+  "current_ratio": 1.195
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 232848000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

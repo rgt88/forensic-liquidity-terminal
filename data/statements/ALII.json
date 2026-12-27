@@ -1,7 +1,19 @@
 {
  "ticker": "ALII",
  "source": "yfinance:ALII.JK",
- "fetched_at": "2026-12-27T12:34:35+00:00",
+ "fetched_at": "2026-12-27T15:58:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 907036327936.0,
+  "net_income_parent": 373362262016.0,
+  "ebitda": 374931619840.0,
+  "cfo": 303359819776.0,
+  "cash": 7019570176.0,
+  "total_debt": 379937685504.0,
+  "book_value_per_share": 137.02,
+  "current_ratio": 1.874
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 15825800000.0,
  "statements": [

@@ -1,7 +1,17 @@
 {
  "ticker": "BCIC",
  "source": "yfinance:BCIC.JK",
- "fetched_at": "2026-12-27T12:52:05+00:00",
+ "fetched_at": "2026-12-27T16:12:25+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 801077985280.0,
+  "net_income_parent": -434608996352.0,
+  "cfo": -5186676850688.0,
+  "cash": 4674629926912.0,
+  "total_debt": 682088005632.0,
+  "book_value_per_share": 215.342
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 283501.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "TRUE",
  "source": "yfinance:TRUE.JK",
- "fetched_at": "2026-12-27T12:31:31+00:00",
+ "fetched_at": "2026-12-27T15:55:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 99447013376.0,
+  "net_income_parent": -51587993600.0,
+  "ebitda": -13498504192.0,
+  "cfo": -95963832320.0,
+  "cash": 10169757696.0,
+  "total_debt": 371085148160.0,
+  "book_value_per_share": 25.153,
+  "current_ratio": 4.684
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7571107860.0,
  "statements": [

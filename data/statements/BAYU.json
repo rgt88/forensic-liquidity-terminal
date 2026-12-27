@@ -1,11 +1,23 @@
 {
  "ticker": "BAYU",
  "source": "yfinance:BAYU.JK",
- "fetched_at": "2026-12-27T12:48:53+00:00",
+ "fetched_at": "2026-12-27T15:43:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1998879719424.0,
+  "net_income_parent": 108233408512.0,
+  "ebitda": 73773162496.0,
+  "cfo": 36535513088.0,
+  "cash": 466270748672.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 1718.466,
+  "current_ratio": 2.117
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 353220780.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

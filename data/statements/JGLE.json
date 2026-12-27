@@ -1,7 +1,19 @@
 {
  "ticker": "JGLE",
  "source": "yfinance:JGLE.JK",
- "fetched_at": "2026-12-27T12:33:08+00:00",
+ "fetched_at": "2026-12-27T15:57:18+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 150845997056.0,
+  "net_income_parent": -53780000768.0,
+  "ebitda": 22901000192.0,
+  "cfo": 1086000000.0,
+  "cash": 10433000448.0,
+  "total_debt": 238224998400.0,
+  "book_value_per_share": 47.456,
+  "current_ratio": 1.196
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 22581909405.0,
  "statements": [

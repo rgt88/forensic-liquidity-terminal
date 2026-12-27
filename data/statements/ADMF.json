@@ -1,7 +1,18 @@
 {
  "ticker": "ADMF",
  "source": "yfinance:ADMF.JK",
- "fetched_at": "2026-12-27T12:32:55+00:00",
+ "fetched_at": "2026-12-27T15:57:08+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 8325956108288.0,
+  "net_income_parent": 2149667045376.0,
+  "cfo": 2700830048256.0,
+  "cash": 1188210016256.0,
+  "total_debt": 17774376124416.0,
+  "book_value_per_share": 13066.583,
+  "current_ratio": 5.605
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1225986955.0,
  "statements": [

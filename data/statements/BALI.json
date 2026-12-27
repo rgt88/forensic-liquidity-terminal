@@ -1,7 +1,19 @@
 {
  "ticker": "BALI",
  "source": "yfinance:BALI.JK",
- "fetched_at": "2026-12-27T12:54:44+00:00",
+ "fetched_at": "2026-12-27T16:14:46+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1225300115456.0,
+  "net_income_parent": 148610285568.0,
+  "ebitda": 776388149248.0,
+  "cfo": 770056519680.0,
+  "cash": 450785509376.0,
+  "total_debt": 3646085398528.0,
+  "book_value_per_share": 622.195,
+  "current_ratio": 0.619
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3934592500.0,
  "statements": [

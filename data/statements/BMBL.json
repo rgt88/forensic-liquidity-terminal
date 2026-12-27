@@ -1,11 +1,23 @@
 {
  "ticker": "BMBL",
  "source": "yfinance:BMBL.JK",
- "fetched_at": "2026-12-27T12:37:42+00:00",
+ "fetched_at": "2026-12-27T15:39:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 14438319104.0,
+  "net_income_parent": -3199243520.0,
+  "ebitda": -2183723264.0,
+  "cfo": 2286204160.0,
+  "cash": 294206432.0,
+  "total_debt": 1558500864.0,
+  "book_value_per_share": 64.973,
+  "current_ratio": 4.487
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1030080995.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

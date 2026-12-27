@@ -1,7 +1,19 @@
 {
  "ticker": "PEHA",
  "source": "yfinance:PEHA.JK",
- "fetched_at": "2026-12-27T12:51:21+00:00",
+ "fetched_at": "2026-12-27T16:11:49+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1043868680192.0,
+  "net_income_parent": 51958554624.0,
+  "ebitda": 186177830912.0,
+  "cfo": 200201142272.0,
+  "cash": 157542612992.0,
+  "total_debt": 683316871168.0,
+  "book_value_per_share": 528.855,
+  "current_ratio": 2.128
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 840000000.0,
  "statements": [

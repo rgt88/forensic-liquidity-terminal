@@ -1,7 +1,19 @@
 {
  "ticker": "MLBI",
  "source": "yfinance:MLBI.JK",
- "fetched_at": "2026-12-27T12:35:43+00:00",
+ "fetched_at": "2026-12-27T15:59:36+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4051783909376.0,
+  "net_income_parent": 1357113982976.0,
+  "ebitda": 2263807950848.0,
+  "cfo": 1904066953216.0,
+  "cash": 1219748036608.0,
+  "total_debt": 28406999040.0,
+  "book_value_per_share": 699.38,
+  "current_ratio": 1.004
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2107000000.0,
  "statements": [

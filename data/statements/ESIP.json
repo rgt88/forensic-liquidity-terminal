@@ -1,11 +1,23 @@
 {
  "ticker": "ESIP",
  "source": "yfinance:ESIP.JK",
- "fetched_at": "2026-12-27T12:34:49+00:00",
+ "fetched_at": "2026-12-27T15:37:41+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 64546824192.0,
+  "net_income_parent": 2733740800.0,
+  "ebitda": 5109282816.0,
+  "cfo": 3244229376.0,
+  "cash": 3471894016.0,
+  "total_debt": 962902528.0,
+  "book_value_per_share": 90.15,
+  "current_ratio": 14.595
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1109953847.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

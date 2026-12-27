@@ -1,7 +1,19 @@
 {
  "ticker": "JARR",
  "source": "yfinance:JARR.JK",
- "fetched_at": "2026-12-27T12:29:41+00:00",
+ "fetched_at": "2026-12-27T15:52:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4717622067200.0,
+  "net_income_parent": 393743597568.0,
+  "ebitda": 757688369152.0,
+  "cfo": 505125044224.0,
+  "cash": 388692738048.0,
+  "total_debt": 1696400015360.0,
+  "book_value_per_share": 239.015,
+  "current_ratio": 3.256
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9230665050.0,
  "statements": [

@@ -1,7 +1,18 @@
 {
  "ticker": "IMJS",
  "source": "yfinance:IMJS.JK",
- "fetched_at": "2026-12-27T12:45:28+00:00",
+ "fetched_at": "2026-12-27T16:06:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 5557839200256.0,
+  "net_income_parent": 193339998208.0,
+  "cfo": 1453454000128.0,
+  "cash": 1561546063872.0,
+  "total_debt": 26952880619520.0,
+  "book_value_per_share": 507.051,
+  "current_ratio": 1.41
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10849262500.0,
  "statements": [

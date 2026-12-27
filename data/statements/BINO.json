@@ -1,11 +1,23 @@
 {
  "ticker": "BINO",
  "source": "yfinance:BINO.JK",
- "fetched_at": "2026-12-27T12:50:33+00:00",
+ "fetched_at": "2026-12-27T15:44:25+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 462395736064.0,
+  "net_income_parent": 2806251776.0,
+  "ebitda": 15484712960.0,
+  "cfo": 9042774016.0,
+  "cash": 19616204800.0,
+  "total_debt": 72125792256.0,
+  "book_value_per_share": 182.631,
+  "current_ratio": 2.23
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2275316111.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

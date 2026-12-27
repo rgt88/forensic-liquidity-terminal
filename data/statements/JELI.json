@@ -1,7 +1,19 @@
 {
  "ticker": "JELI",
  "source": "yfinance:JELI.JK",
- "fetched_at": "2026-12-27T12:33:13+00:00",
+ "fetched_at": "2026-12-27T15:57:23+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 667128823808.0,
+  "net_income_parent": 21194475520.0,
+  "ebitda": 67480768512.0,
+  "cfo": -15111415808.0,
+  "cash": 173143982080.0,
+  "total_debt": 150979919872.0,
+  "book_value_per_share": 255.251,
+  "current_ratio": 2.192
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1266000000.0,
  "statements": [

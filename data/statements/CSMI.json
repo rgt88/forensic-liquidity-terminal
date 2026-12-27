@@ -1,7 +1,19 @@
 {
  "ticker": "CSMI",
  "source": "yfinance:CSMI.JK",
- "fetched_at": "2026-12-27T12:29:48+00:00",
+ "fetched_at": "2026-12-27T15:52:24+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1867773184.0,
+  "net_income_parent": -988022912.0,
+  "ebitda": 747518592.0,
+  "cfo": 174230608.0,
+  "cash": 364562816.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 3.579,
+  "current_ratio": 0.163
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 816061500.0,
  "statements": [

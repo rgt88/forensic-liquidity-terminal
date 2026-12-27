@@ -1,7 +1,19 @@
 {
  "ticker": "TRGU",
  "source": "yfinance:TRGU.JK",
- "fetched_at": "2026-12-27T12:46:11+00:00",
+ "fetched_at": "2026-12-27T16:07:41+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4134355075072.0,
+  "net_income_parent": 30850342912.0,
+  "ebitda": 244021231616.0,
+  "cfo": -287805112320.0,
+  "cash": 876182016.0,
+  "total_debt": 1789127557120.0,
+  "book_value_per_share": 126.568,
+  "current_ratio": 1.01
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7945412700.0,
  "statements": [

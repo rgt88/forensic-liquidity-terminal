@@ -1,7 +1,19 @@
 {
  "ticker": "COIN",
  "source": "yfinance:COIN.JK",
- "fetched_at": "2026-12-27T13:01:58+00:00",
+ "fetched_at": "2026-12-27T15:54:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 185284263936.0,
+  "net_income_parent": -51144355840.0,
+  "ebitda": -54718382080.0,
+  "cfo": -32588511232.0,
+  "cash": 317957373952.0,
+  "total_debt": 9061345280.0,
+  "book_value_per_share": 101.409,
+  "current_ratio": 22.054
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 14705882400.0,
  "statements": [

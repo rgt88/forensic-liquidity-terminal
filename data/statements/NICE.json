@@ -1,7 +1,19 @@
 {
  "ticker": "NICE",
  "source": "yfinance:NICE.JK",
- "fetched_at": "2026-12-27T12:44:02+00:00",
+ "fetched_at": "2026-12-27T16:05:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1855777013760.0,
+  "net_income_parent": 23195451392.0,
+  "ebitda": 403051642880.0,
+  "cfo": 152429805568.0,
+  "cash": 34957053952.0,
+  "total_debt": 256785514496.0,
+  "book_value_per_share": 55.721,
+  "current_ratio": 0.533
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6082020000.0,
  "statements": [

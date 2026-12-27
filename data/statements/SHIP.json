@@ -1,7 +1,19 @@
 {
  "ticker": "SHIP",
  "source": "yfinance:SHIP.JK",
- "fetched_at": "2026-12-27T12:46:51+00:00",
+ "fetched_at": "2026-12-27T16:08:12+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 210226784.0,
+  "net_income_parent": 18865368.0,
+  "ebitda": 87293056.0,
+  "cfo": 89817832.0,
+  "cash": 63107132.0,
+  "total_debt": 369034304.0,
+  "book_value_per_share": 0.057,
+  "current_ratio": 1.401
+ },
  "statement_currency": "USD",
  "shares_outstanding": 2719790000.0,
  "statements": [

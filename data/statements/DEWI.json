@@ -1,11 +1,23 @@
 {
  "ticker": "DEWI",
  "source": "yfinance:DEWI.JK",
- "fetched_at": "2026-12-27T12:30:50+00:00",
+ "fetched_at": "2026-12-27T15:36:33+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 91949522944.0,
+  "net_income_parent": 7547901952.0,
+  "ebitda": 11073315840.0,
+  "cfo": 17200945152.0,
+  "cash": 8777248768.0,
+  "total_debt": 25622831104.0,
+  "book_value_per_share": 83.466,
+  "current_ratio": 3.74
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2000000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

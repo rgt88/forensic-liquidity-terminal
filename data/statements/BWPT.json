@@ -1,7 +1,19 @@
 {
  "ticker": "BWPT",
  "source": "yfinance:BWPT.JK",
- "fetched_at": "2026-12-27T12:31:08+00:00",
+ "fetched_at": "2026-12-27T15:55:07+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 6950944768000.0,
+  "net_income_parent": 453633998848.0,
+  "ebitda": 1583680061440.0,
+  "cfo": 1001580003328.0,
+  "cash": 120769003520.0,
+  "total_debt": 4882651152384.0,
+  "book_value_per_share": 101.275,
+  "current_ratio": 0.749
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 31122368200.0,
  "statements": [

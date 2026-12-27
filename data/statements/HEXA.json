@@ -1,7 +1,19 @@
 {
  "ticker": "HEXA",
  "source": "yfinance:HEXA.JK",
- "fetched_at": "2026-12-27T12:39:55+00:00",
+ "fetched_at": "2026-12-27T16:02:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 502783456.0,
+  "net_income_parent": 13412872.0,
+  "ebitda": 23857658.0,
+  "cfo": 92634720.0,
+  "cash": 9870320.0,
+  "total_debt": 63069340.0,
+  "book_value_per_share": 0.195,
+  "current_ratio": 1.594
+ },
  "statement_currency": "USD",
  "shares_outstanding": 840000000.0,
  "statements": [

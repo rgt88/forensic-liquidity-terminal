@@ -1,11 +1,23 @@
 {
  "ticker": "INTD",
  "source": "yfinance:INTD.JK",
- "fetched_at": "2026-12-27T12:51:39+00:00",
+ "fetched_at": "2026-12-27T15:44:56+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 33966761984.0,
+  "net_income_parent": -2673051136.0,
+  "ebitda": -5064311296.0,
+  "cfo": -15334884352.0,
+  "cash": 2663010048.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 56.417,
+  "current_ratio": 14.644
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 591828000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

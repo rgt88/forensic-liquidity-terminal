@@ -1,7 +1,19 @@
 {
  "ticker": "PKPK",
  "source": "yfinance:PKPK.JK",
- "fetched_at": "2026-12-27T12:29:52+00:00",
+ "fetched_at": "2026-12-27T15:52:42+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1063620247552.0,
+  "net_income_parent": 144859758592.0,
+  "ebitda": 155177353216.0,
+  "cfo": 76060049408.0,
+  "cash": 93775036416.0,
+  "total_debt": 1063427440640.0,
+  "book_value_per_share": 175.304,
+  "current_ratio": 0.504
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1200000000.0,
  "statements": [

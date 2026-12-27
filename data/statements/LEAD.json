@@ -1,11 +1,23 @@
 {
  "ticker": "LEAD",
  "source": "yfinance:LEAD.JK",
- "fetched_at": "2026-12-27T12:36:15+00:00",
+ "fetched_at": "2026-12-27T15:38:29+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 35411960.0,
+  "net_income_parent": 9019107.0,
+  "ebitda": 15960354.0,
+  "cfo": 18389616.0,
+  "cash": 5061731.0,
+  "total_debt": 36571624.0,
+  "book_value_per_share": 0.009,
+  "current_ratio": 1.656
+ },
  "statement_currency": "USD",
  "shares_outstanding": 5799616328.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "PNGO",
  "source": "yfinance:PNGO.JK",
- "fetched_at": "2026-12-27T12:53:31+00:00",
+ "fetched_at": "2026-12-27T16:13:46+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2480501948416.0,
+  "net_income_parent": 381429481472.0,
+  "ebitda": 575523258368.0,
+  "cfo": 483018997760.0,
+  "cash": 97275207680.0,
+  "total_debt": 171055906816.0,
+  "book_value_per_share": 1762.248,
+  "current_ratio": 2.06
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 781250000.0,
  "statements": [

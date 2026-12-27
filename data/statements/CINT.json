@@ -1,11 +1,23 @@
 {
  "ticker": "CINT",
  "source": "yfinance:CINT.JK",
- "fetched_at": "2026-12-27T12:48:42+00:00",
+ "fetched_at": "2026-12-27T15:43:53+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 614411862016.0,
+  "net_income_parent": 40990220288.0,
+  "ebitda": 70301220864.0,
+  "cfo": 27828330496.0,
+  "cash": 26279501824.0,
+  "total_debt": 79073746944.0,
+  "book_value_per_share": 313.369,
+  "current_ratio": 1.724
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1000000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

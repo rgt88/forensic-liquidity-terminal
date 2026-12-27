@@ -1,11 +1,23 @@
 {
  "ticker": "PMUI",
  "source": "yfinance:PMUI.JK",
- "fetched_at": "2026-12-27T12:40:40+00:00",
+ "fetched_at": "2026-12-27T15:40:29+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3845222039552.0,
+  "net_income_parent": 36279738368.0,
+  "ebitda": 47538442240.0,
+  "cfo": 63244087296.0,
+  "cash": 229313134592.0,
+  "total_debt": 23620591616.0,
+  "book_value_per_share": 72.902,
+  "current_ratio": 5.729
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5800000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,11 +1,23 @@
 {
  "ticker": "HDIT",
  "source": "yfinance:HDIT.JK",
- "fetched_at": "2026-12-27T12:44:15+00:00",
+ "fetched_at": "2026-12-27T15:42:08+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 234644000.0,
+  "net_income_parent": -21669437440.0,
+  "ebitda": -46588801024.0,
+  "cfo": -15228562.0,
+  "cash": 2072841.0,
+  "total_debt": 4999956992.0,
+  "book_value_per_share": 146.448,
+  "current_ratio": 9.083
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1524680000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

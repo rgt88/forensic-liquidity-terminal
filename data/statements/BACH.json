@@ -1,7 +1,19 @@
 {
  "ticker": "BACH",
  "source": "yfinance:BACH.JK",
- "fetched_at": "2026-12-27T12:31:00+00:00",
+ "fetched_at": "2026-12-27T15:54:51+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1964333465600.0,
+  "net_income_parent": 188744794112.0,
+  "ebitda": 404802895872.0,
+  "cfo": -251514011648.0,
+  "cash": 8585710592.0,
+  "total_debt": 889100238848.0,
+  "book_value_per_share": 228.127,
+  "current_ratio": 1.323
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4084430000.0,
  "statements": [

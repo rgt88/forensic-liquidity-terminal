@@ -1,7 +1,19 @@
 {
  "ticker": "UANG",
  "source": "yfinance:UANG.JK",
- "fetched_at": "2026-12-27T12:43:55+00:00",
+ "fetched_at": "2026-12-27T16:05:35+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 122803003392.0,
+  "net_income_parent": -36144001024.0,
+  "ebitda": -54291001344.0,
+  "cfo": -150440001536.0,
+  "cash": 40211001344.0,
+  "total_debt": 865311981568.0,
+  "book_value_per_share": 255.821,
+  "current_ratio": 1.346
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1210000000.0,
  "statements": [

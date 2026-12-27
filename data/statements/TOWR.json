@@ -1,7 +1,19 @@
 {
  "ticker": "TOWR",
  "source": "yfinance:TOWR.JK",
- "fetched_at": "2026-12-27T13:01:12+00:00",
+ "fetched_at": "2026-12-27T15:53:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 14701313392640.0,
+  "net_income_parent": 3897201000448.0,
+  "ebitda": 10186028744704.0,
+  "cfo": 9918486675456.0,
+  "cash": 901542969344.0,
+  "total_debt": 46428177039360.0,
+  "book_value_per_share": 506.189,
+  "current_ratio": 0.216
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 58412989177.0,
  "statements": [

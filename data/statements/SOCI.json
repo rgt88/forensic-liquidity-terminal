@@ -1,7 +1,19 @@
 {
  "ticker": "SOCI",
  "source": "yfinance:SOCI.JK",
- "fetched_at": "2026-12-27T12:33:26+00:00",
+ "fetched_at": "2026-12-27T15:57:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 174780736.0,
+  "net_income_parent": 27855104.0,
+  "ebitda": 62198424.0,
+  "cfo": 42646704.0,
+  "cash": 10166309.0,
+  "total_debt": 245875408.0,
+  "book_value_per_share": 0.062,
+  "current_ratio": 0.636
+ },
  "statement_currency": "USD",
  "shares_outstanding": 7059000000.0,
  "statements": [

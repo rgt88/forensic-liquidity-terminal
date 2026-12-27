@@ -1,7 +1,19 @@
 {
  "ticker": "BHAT",
  "source": "yfinance:BHAT.JK",
- "fetched_at": "2026-12-27T12:55:51+00:00",
+ "fetched_at": "2026-12-27T16:15:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2025-03-31",
+  "revenue": 171762302976.0,
+  "net_income_parent": -349516512.0,
+  "ebitda": 22229135360.0,
+  "cfo": -23892781056.0,
+  "cash": 695731224576.0,
+  "total_debt": 251513192448.0,
+  "book_value_per_share": 124.167,
+  "current_ratio": 6.911
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5000000000.0,
  "statements": [

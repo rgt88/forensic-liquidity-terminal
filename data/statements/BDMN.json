@@ -1,7 +1,17 @@
 {
  "ticker": "BDMN",
  "source": "yfinance:BDMN.JK",
- "fetched_at": "2026-12-27T13:01:43+00:00",
+ "fetched_at": "2026-12-27T15:53:57+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 20107564679168.0,
+  "net_income_parent": 4520531197952.0,
+  "cfo": -13467646951424.0,
+  "cash": 14771856343040.0,
+  "total_debt": 30421607776256.0,
+  "book_value_per_share": 5679.692
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 22400000.0,
  "statements": [

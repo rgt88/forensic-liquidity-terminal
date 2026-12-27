@@ -1,7 +1,19 @@
 {
  "ticker": "LUCY",
  "source": "yfinance:LUCY.JK",
- "fetched_at": "2026-12-27T12:36:33+00:00",
+ "fetched_at": "2026-12-27T16:00:13+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 69094629376.0,
+  "net_income_parent": -37386694656.0,
+  "ebitda": -24353994752.0,
+  "cfo": -1081442560.0,
+  "cash": 14641818624.0,
+  "total_debt": 1101724160.0,
+  "book_value_per_share": 11.628,
+  "current_ratio": 2.228
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1514773893.0,
  "statements": [

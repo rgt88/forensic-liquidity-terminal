@@ -1,11 +1,23 @@
 {
  "ticker": "OBMD",
  "source": "yfinance:OBMD.JK",
- "fetched_at": "2026-12-27T12:44:06+00:00",
+ "fetched_at": "2026-12-27T15:42:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 110613929984.0,
+  "net_income_parent": 3232600576.0,
+  "ebitda": -2252966656.0,
+  "cfo": -45875150848.0,
+  "cash": 85378973696.0,
+  "total_debt": 1737826304.0,
+  "book_value_per_share": 261.775,
+  "current_ratio": 53.214
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 805992931.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

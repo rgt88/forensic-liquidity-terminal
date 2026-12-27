@@ -1,7 +1,19 @@
 {
  "ticker": "PORT",
  "source": "yfinance:PORT.JK",
- "fetched_at": "2026-12-27T12:49:23+00:00",
+ "fetched_at": "2026-12-27T16:10:14+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1297010786304.0,
+  "net_income_parent": 192337182720.0,
+  "ebitda": 449770553344.0,
+  "cfo": 380686041088.0,
+  "cash": 640248315904.0,
+  "total_debt": 876803457024.0,
+  "book_value_per_share": 466.403,
+  "current_ratio": 4.086
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2813941985.0,
  "statements": [

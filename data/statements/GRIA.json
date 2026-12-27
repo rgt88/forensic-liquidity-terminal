@@ -1,7 +1,19 @@
 {
  "ticker": "GRIA",
  "source": "yfinance:GRIA.JK",
- "fetched_at": "2026-12-27T12:31:43+00:00",
+ "fetched_at": "2026-12-27T15:55:47+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 49251405824.0,
+  "net_income_parent": 4772784128.0,
+  "ebitda": 5924605440.0,
+  "cfo": -1386841984.0,
+  "cash": 12461637632.0,
+  "total_debt": 45847728128.0,
+  "book_value_per_share": 54.103,
+  "current_ratio": 5.325
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7375720674.0,
  "statements": [

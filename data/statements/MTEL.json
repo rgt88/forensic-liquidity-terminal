@@ -1,7 +1,19 @@
 {
  "ticker": "MTEL",
  "source": "yfinance:MTEL.JK",
- "fetched_at": "2026-12-27T13:00:11+00:00",
+ "fetched_at": "2026-12-27T15:51:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 9658785857536.0,
+  "net_income_parent": 2131197952000.0,
+  "ebitda": 6297416105984.0,
+  "cfo": 6404103995392.0,
+  "cash": 572983017472.0,
+  "total_debt": 22575600107520.0,
+  "book_value_per_share": 401.787,
+  "current_ratio": 0.314
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 80303054344.0,
  "statements": [

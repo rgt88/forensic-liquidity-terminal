@@ -1,7 +1,19 @@
 {
  "ticker": "MYOR",
  "source": "yfinance:MYOR.JK",
- "fetched_at": "2026-12-27T13:01:39+00:00",
+ "fetched_at": "2026-12-27T15:53:46+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 39656783609856.0,
+  "net_income_parent": 3442930876416.0,
+  "ebitda": 6023365525504.0,
+  "cfo": 6338466283520.0,
+  "cash": 4259220029440.0,
+  "total_debt": 4752618815488.0,
+  "book_value_per_share": 857.216,
+  "current_ratio": 3.465
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 22026684225.0,
  "statements": [

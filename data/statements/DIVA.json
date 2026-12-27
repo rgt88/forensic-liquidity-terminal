@@ -1,7 +1,19 @@
 {
  "ticker": "DIVA",
  "source": "yfinance:DIVA.JK",
- "fetched_at": "2026-12-27T12:41:23+00:00",
+ "fetched_at": "2026-12-27T16:03:47+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3020567347200.0,
+  "net_income_parent": -5832203264.0,
+  "ebitda": 13166840832.0,
+  "cfo": 4068336640.0,
+  "cash": 104209514496.0,
+  "total_debt": 18897274880.0,
+  "book_value_per_share": 426.928,
+  "current_ratio": 14.798
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1400287600.0,
  "statements": [

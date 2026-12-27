@@ -1,7 +1,19 @@
 {
  "ticker": "KETR",
  "source": "yfinance:KETR.JK",
- "fetched_at": "2026-12-27T12:30:37+00:00",
+ "fetched_at": "2026-12-27T15:54:23+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 968521940992.0,
+  "net_income_parent": 160418037760.0,
+  "ebitda": 326207864832.0,
+  "cfo": 294825132032.0,
+  "cash": 349050863616.0,
+  "total_debt": 632180506624.0,
+  "book_value_per_share": 465.266,
+  "current_ratio": 2.751
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2841262838.0,
  "statements": [

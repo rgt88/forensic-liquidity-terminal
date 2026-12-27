@@ -1,7 +1,19 @@
 {
  "ticker": "IFII",
  "source": "yfinance:IFII.JK",
- "fetched_at": "2026-12-27T12:51:44+00:00",
+ "fetched_at": "2026-12-27T16:12:04+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1380855185408.0,
+  "net_income_parent": 187607711744.0,
+  "ebitda": 425262055424.0,
+  "cfo": 306942050304.0,
+  "cash": 156205252608.0,
+  "total_debt": 170221125632.0,
+  "book_value_per_share": 153.028,
+  "current_ratio": 2.438
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9412000000.0,
  "statements": [

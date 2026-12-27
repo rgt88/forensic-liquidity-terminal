@@ -1,7 +1,19 @@
 {
  "ticker": "GZCO",
  "source": "yfinance:GZCO.JK",
- "fetched_at": "2026-12-27T12:34:07+00:00",
+ "fetched_at": "2026-12-27T15:58:19+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 850611011584.0,
+  "net_income_parent": 143550005248.0,
+  "ebitda": 289668988928.0,
+  "cfo": 108200001536.0,
+  "cash": 125329997824.0,
+  "total_debt": 310424010752.0,
+  "book_value_per_share": 218.091,
+  "current_ratio": 0.546
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5779661000.0,
  "statements": [

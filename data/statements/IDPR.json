@@ -1,7 +1,19 @@
 {
  "ticker": "IDPR",
  "source": "yfinance:IDPR.JK",
- "fetched_at": "2026-12-27T12:50:19+00:00",
+ "fetched_at": "2026-12-27T16:11:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1565682040832.0,
+  "net_income_parent": 42208972800.0,
+  "ebitda": 154064257024.0,
+  "cfo": 32681588736.0,
+  "cash": 5534260736.0,
+  "total_debt": 525054640128.0,
+  "book_value_per_share": 347.329,
+  "current_ratio": 1.198
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2003000000.0,
  "statements": [

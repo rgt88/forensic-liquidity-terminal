@@ -1,11 +1,23 @@
 {
  "ticker": "CANI",
  "source": "yfinance:CANI.JK",
- "fetched_at": "2026-12-27T12:56:02+00:00",
+ "fetched_at": "2026-12-27T15:46:24+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2265557.0,
+  "net_income_parent": -84451.0,
+  "ebitda": 1214514.0,
+  "cfo": 137607.0,
+  "cash": 2035182.0,
+  "total_debt": 229915.0,
+  "book_value_per_share": -0.041,
+  "current_ratio": 0.094
+ },
  "statement_currency": "USD",
  "shares_outstanding": 833440000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

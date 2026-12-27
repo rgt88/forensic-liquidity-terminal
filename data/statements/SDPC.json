@@ -1,7 +1,19 @@
 {
  "ticker": "SDPC",
  "source": "yfinance:SDPC.JK",
- "fetched_at": "2026-12-27T12:54:00+00:00",
+ "fetched_at": "2026-12-27T16:14:12+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4388412719104.0,
+  "net_income_parent": 48511508480.0,
+  "ebitda": 134414491648.0,
+  "cfo": 53373837312.0,
+  "cash": 79569739776.0,
+  "total_debt": 867760275456.0,
+  "book_value_per_share": 268.47,
+  "current_ratio": 1.116
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1274000000.0,
  "statements": [

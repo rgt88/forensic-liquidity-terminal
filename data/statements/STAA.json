@@ -1,7 +1,19 @@
 {
  "ticker": "STAA",
  "source": "yfinance:STAA.JK",
- "fetched_at": "2026-12-27T12:35:29+00:00",
+ "fetched_at": "2026-12-27T15:59:23+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 14237719068672.0,
+  "net_income_parent": 1908475953152.0,
+  "ebitda": 3181116129280.0,
+  "cfo": 1424966942720.0,
+  "cash": 1359487959040.0,
+  "total_debt": 1952471973888.0,
+  "book_value_per_share": 654.999,
+  "current_ratio": 2.614
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10896230200.0,
  "statements": [

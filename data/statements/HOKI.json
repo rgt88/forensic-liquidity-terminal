@@ -1,7 +1,19 @@
 {
  "ticker": "HOKI",
  "source": "yfinance:HOKI.JK",
- "fetched_at": "2026-12-27T12:41:32+00:00",
+ "fetched_at": "2026-12-27T16:03:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1247397150720.0,
+  "net_income_parent": -107901730816.0,
+  "ebitda": -66793709568.0,
+  "cfo": 70158606336.0,
+  "cash": 270525497344.0,
+  "total_debt": 299885461504.0,
+  "book_value_per_share": 53.347,
+  "current_ratio": 1.57
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9677752680.0,
  "statements": [

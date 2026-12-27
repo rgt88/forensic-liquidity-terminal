@@ -1,11 +1,23 @@
 {
  "ticker": "FWCT",
  "source": "yfinance:FWCT.JK",
- "fetched_at": "2026-12-27T12:41:03+00:00",
+ "fetched_at": "2026-12-27T15:40:39+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 895604555776.0,
+  "net_income_parent": -82160902144.0,
+  "ebitda": -39196000256.0,
+  "cfo": -112223281152.0,
+  "cash": 35594444800.0,
+  "total_debt": 358432079872.0,
+  "book_value_per_share": 152.901,
+  "current_ratio": 1.486
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1963000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

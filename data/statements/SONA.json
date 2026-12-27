@@ -1,7 +1,19 @@
 {
  "ticker": "SONA",
  "source": "yfinance:SONA.JK",
- "fetched_at": "2026-12-27T12:53:46+00:00",
+ "fetched_at": "2026-12-27T16:14:02+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 968835203072.0,
+  "net_income_parent": 101925756928.0,
+  "ebitda": 125400268800.0,
+  "cfo": 110319681536.0,
+  "cash": 715461623808.0,
+  "total_debt": 91865309184.0,
+  "book_value_per_share": 1158.739,
+  "current_ratio": 5.428
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 662400000.0,
  "statements": [

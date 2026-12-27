@@ -1,7 +1,19 @@
 {
  "ticker": "LIFE",
  "source": "yfinance:LIFE.JK",
- "fetched_at": "2026-12-27T12:50:46+00:00",
+ "fetched_at": "2026-12-27T16:11:20+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2738310086656.0,
+  "net_income_parent": 268632997888.0,
+  "ebitda": 336772005888.0,
+  "cfo": 260970004480.0,
+  "cash": 5437644079104.0,
+  "total_debt": 9047000064.0,
+  "book_value_per_share": 3954.762,
+  "current_ratio": 11.273
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2100000000.0,
  "statements": [

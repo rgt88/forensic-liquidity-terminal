@@ -1,7 +1,19 @@
 {
  "ticker": "TAMU",
  "source": "yfinance:TAMU.JK",
- "fetched_at": "2026-12-27T12:45:48+00:00",
+ "fetched_at": "2026-12-27T16:07:17+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3853226.0,
+  "net_income_parent": -1839217.0,
+  "ebitda": 2608480.0,
+  "cfo": -1042794.0,
+  "cash": 675312.0,
+  "total_debt": 12712131.0,
+  "book_value_per_share": 0.0,
+  "current_ratio": 2.487
+ },
  "statement_currency": "USD",
  "shares_outstanding": 37500000000.0,
  "statements": [

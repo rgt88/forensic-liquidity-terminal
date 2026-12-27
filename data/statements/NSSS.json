@@ -1,7 +1,19 @@
 {
  "ticker": "NSSS",
  "source": "yfinance:NSSS.JK",
- "fetched_at": "2026-12-27T12:34:18+00:00",
+ "fetched_at": "2026-12-27T15:58:29+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2264901091328.0,
+  "net_income_parent": 594994003968.0,
+  "ebitda": 1064480997376.0,
+  "cfo": 806158008320.0,
+  "cash": 905176023040.0,
+  "total_debt": 1575263010816.0,
+  "book_value_per_share": 97.598,
+  "current_ratio": 1.734
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 23801568645.0,
  "statements": [

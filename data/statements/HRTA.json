@@ -1,7 +1,19 @@
 {
  "ticker": "HRTA",
  "source": "yfinance:HRTA.JK",
- "fetched_at": "2026-12-27T13:01:17+00:00",
+ "fetched_at": "2026-12-27T15:53:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 64041938583552.0,
+  "net_income_parent": 1301602500608.0,
+  "ebitda": 2023870431232.0,
+  "cfo": 460468224000.0,
+  "cash": 1346735702016.0,
+  "total_debt": 4140302073856.0,
+  "book_value_per_share": 854.293,
+  "current_ratio": 1.913
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4605262400.0,
  "statements": [

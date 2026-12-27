@@ -1,11 +1,23 @@
 {
  "ticker": "ACRO",
  "source": "yfinance:ACRO.JK",
- "fetched_at": "2026-12-27T12:51:01+00:00",
+ "fetched_at": "2026-12-27T15:44:38+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 47872905216.0,
+  "net_income_parent": 7124219392.0,
+  "ebitda": 18853015552.0,
+  "cfo": 2041582464.0,
+  "cash": 34256300032.0,
+  "total_debt": 45372956672.0,
+  "book_value_per_share": 50.147,
+  "current_ratio": 1.22
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3469345537.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

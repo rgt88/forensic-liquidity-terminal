@@ -1,7 +1,19 @@
 {
  "ticker": "DVLA",
  "source": "yfinance:DVLA.JK",
- "fetched_at": "2026-12-27T12:44:48+00:00",
+ "fetched_at": "2026-12-27T16:06:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2452049362944.0,
+  "net_income_parent": 142285307904.0,
+  "ebitda": 260870897664.0,
+  "cfo": 131648561152.0,
+  "cash": 324339367936.0,
+  "total_debt": 74995000.0,
+  "book_value_per_share": 1382.237,
+  "current_ratio": 2.33
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1120000000.0,
  "statements": [

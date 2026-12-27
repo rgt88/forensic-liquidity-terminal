@@ -1,7 +1,19 @@
 {
  "ticker": "UNTR",
  "source": "yfinance:UNTR.JK",
- "fetched_at": "2026-12-27T12:59:08+00:00",
+ "fetched_at": "2026-12-27T15:49:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 121170212945920.0,
+  "net_income_parent": 7800645746688.0,
+  "ebitda": 25758349131776.0,
+  "cfo": 18470951452672.0,
+  "cash": 23034385661952.0,
+  "total_debt": 27631439314944.0,
+  "book_value_per_share": 28741.498,
+  "current_ratio": 1.211
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3433487436.0,
  "statements": [

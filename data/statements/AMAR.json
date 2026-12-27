@@ -1,7 +1,17 @@
 {
  "ticker": "AMAR",
  "source": "yfinance:AMAR.JK",
- "fetched_at": "2026-12-27T12:46:05+00:00",
+ "fetched_at": "2026-12-27T16:07:35+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1065249013760.0,
+  "net_income_parent": 302646001664.0,
+  "cfo": -994620997632.0,
+  "cash": 870254968832.0,
+  "total_debt": 10488999936.0,
+  "book_value_per_share": 191.774
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 18013673305.0,
  "statements": [

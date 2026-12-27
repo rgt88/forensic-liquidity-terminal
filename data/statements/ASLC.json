@@ -1,7 +1,19 @@
 {
  "ticker": "ASLC",
  "source": "yfinance:ASLC.JK",
- "fetched_at": "2026-12-27T12:43:18+00:00",
+ "fetched_at": "2026-12-27T16:05:04+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1255665041408.0,
+  "net_income_parent": 19858964480.0,
+  "ebitda": 14618019840.0,
+  "cfo": -48588386304.0,
+  "cash": 311911153664.0,
+  "total_debt": 21130600448.0,
+  "book_value_per_share": 59.472,
+  "current_ratio": 4.668
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 12746354780.0,
  "statements": [

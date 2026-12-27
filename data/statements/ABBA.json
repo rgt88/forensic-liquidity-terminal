@@ -1,7 +1,19 @@
 {
  "ticker": "ABBA",
  "source": "yfinance:ABBA.JK",
- "fetched_at": "2026-12-27T12:55:31+00:00",
+ "fetched_at": "2026-12-27T16:15:23+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 159396085760.0,
+  "net_income_parent": -20780591104.0,
+  "ebitda": -7330305536.0,
+  "cfo": -15323850752.0,
+  "cash": 13730160640.0,
+  "total_debt": 217522143232.0,
+  "book_value_per_share": 3.79,
+  "current_ratio": 0.5
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3935892857.0,
  "statements": [

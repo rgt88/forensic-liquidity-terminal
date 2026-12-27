@@ -1,11 +1,23 @@
 {
  "ticker": "GULA",
  "source": "yfinance:GULA.JK",
- "fetched_at": "2026-12-27T12:29:37+00:00",
+ "fetched_at": "2026-12-27T15:36:15+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 317790846976.0,
+  "net_income_parent": 465917792.0,
+  "ebitda": 9126829056.0,
+  "cfo": -12673912832.0,
+  "cash": 18216742912.0,
+  "total_debt": 75196284928.0,
+  "book_value_per_share": 133.994,
+  "current_ratio": 1.251
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1070362500.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

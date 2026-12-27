@@ -1,7 +1,19 @@
 {
  "ticker": "CMRY",
  "source": "yfinance:CMRY.JK",
- "fetched_at": "2026-12-27T13:01:00+00:00",
+ "fetched_at": "2026-12-27T15:52:29+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 12780293849088.0,
+  "net_income_parent": 2149505040384.0,
+  "ebitda": 2556759900160.0,
+  "cfo": 1601710063616.0,
+  "cash": 899082027008.0,
+  "total_debt": 459000000.0,
+  "book_value_per_share": 871.533,
+  "current_ratio": 1.991
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7934683000.0,
  "statements": [

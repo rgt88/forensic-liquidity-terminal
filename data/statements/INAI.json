@@ -1,7 +1,19 @@
 {
  "ticker": "INAI",
  "source": "yfinance:INAI.JK",
- "fetched_at": "2026-12-27T12:49:40+00:00",
+ "fetched_at": "2026-12-27T16:10:29+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 870065045504.0,
+  "net_income_parent": -77835976704.0,
+  "ebitda": 41590480896.0,
+  "cfo": -40895209472.0,
+  "cash": 30795636736.0,
+  "total_debt": 687020965888.0,
+  "book_value_per_share": 104.733,
+  "current_ratio": 0.733
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 633600000.0,
  "statements": [

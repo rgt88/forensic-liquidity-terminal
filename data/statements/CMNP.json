@@ -1,7 +1,19 @@
 {
  "ticker": "CMNP",
  "source": "yfinance:CMNP.JK",
- "fetched_at": "2026-12-27T12:38:30+00:00",
+ "fetched_at": "2026-12-27T16:01:45+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 6503876526080.0,
+  "net_income_parent": 1092874862592.0,
+  "ebitda": 1901553385472.0,
+  "cfo": 1724626632704.0,
+  "cash": 399492317184.0,
+  "total_debt": 7612763471872.0,
+  "book_value_per_share": 2324.482,
+  "current_ratio": 1.07
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6696354391.0,
  "statements": [

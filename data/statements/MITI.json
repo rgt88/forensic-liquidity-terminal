@@ -1,7 +1,19 @@
 {
  "ticker": "MITI",
  "source": "yfinance:MITI.JK",
- "fetched_at": "2026-12-27T12:35:23+00:00",
+ "fetched_at": "2026-12-27T15:59:18+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 203386683392.0,
+  "net_income_parent": 3401146880.0,
+  "ebitda": 15120275456.0,
+  "cfo": 11073950720.0,
+  "cash": 224456294400.0,
+  "total_debt": 22836248576.0,
+  "book_value_per_share": 123.614,
+  "current_ratio": 6.249
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3750526603.0,
  "statements": [

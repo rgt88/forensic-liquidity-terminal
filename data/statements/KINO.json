@@ -1,7 +1,19 @@
 {
  "ticker": "KINO",
  "source": "yfinance:KINO.JK",
- "fetched_at": "2026-12-27T12:48:13+00:00",
+ "fetched_at": "2026-12-27T16:09:12+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5334689644544.0,
+  "net_income_parent": 270524792832.0,
+  "ebitda": 495872049152.0,
+  "cfo": 872657649664.0,
+  "cash": 201611296768.0,
+  "total_debt": 1337527238656.0,
+  "book_value_per_share": 1383.606,
+  "current_ratio": 0.727
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1378818900.0,
  "statements": [

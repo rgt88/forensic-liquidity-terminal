@@ -1,11 +1,23 @@
 {
  "ticker": "ISEA",
  "source": "yfinance:ISEA.JK",
- "fetched_at": "2026-12-27T12:46:09+00:00",
+ "fetched_at": "2026-12-27T15:42:49+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 763827585024.0,
+  "net_income_parent": 8106501120.0,
+  "ebitda": 29662500864.0,
+  "cfo": 1814114304.0,
+  "cash": 1266428032.0,
+  "total_debt": 229922521088.0,
+  "book_value_per_share": 137.436,
+  "current_ratio": 1.526
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1390000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

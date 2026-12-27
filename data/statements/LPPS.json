@@ -1,7 +1,18 @@
 {
  "ticker": "LPPS",
  "source": "yfinance:LPPS.JK",
- "fetched_at": "2026-12-27T12:51:53+00:00",
+ "fetched_at": "2026-12-27T16:12:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5458251264.0,
+  "net_income_parent": -197542150144.0,
+  "cfo": 1281318016.0,
+  "cash": 125708812288.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 228.554,
+  "current_ratio": 3763.287
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1109250000.0,
  "statements": [

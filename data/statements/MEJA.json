@@ -1,11 +1,23 @@
 {
  "ticker": "MEJA",
  "source": "yfinance:MEJA.JK",
- "fetched_at": "2026-12-27T12:34:13+00:00",
+ "fetched_at": "2026-12-27T15:37:34+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 3371804672.0,
+  "net_income_parent": -31483039744.0,
+  "ebitda": -29118042112.0,
+  "cfo": -21391552512.0,
+  "cash": 30297649152.0,
+  "total_debt": 14915278848.0,
+  "book_value_per_share": 34.789,
+  "current_ratio": 3.428
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2608081058.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,11 +1,23 @@
 {
  "ticker": "DSFI",
  "source": "yfinance:DSFI.JK",
- "fetched_at": "2026-12-27T12:39:07+00:00",
+ "fetched_at": "2026-12-27T15:39:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 737961115648.0,
+  "net_income_parent": 26484119552.0,
+  "ebitda": 39317225472.0,
+  "cfo": 31403485184.0,
+  "cash": 102979411968.0,
+  "total_debt": 123321671680.0,
+  "book_value_per_share": 164.989,
+  "current_ratio": 1.963
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1857135500.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

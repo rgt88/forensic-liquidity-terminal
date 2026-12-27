@@ -1,7 +1,19 @@
 {
  "ticker": "IPCM",
  "source": "yfinance:IPCM.JK",
- "fetched_at": "2026-12-27T12:45:56+00:00",
+ "fetched_at": "2026-12-27T16:07:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1533094133760.0,
+  "net_income_parent": 149892661248.0,
+  "ebitda": 181930098688.0,
+  "cfo": 318484905984.0,
+  "cash": 515728179200.0,
+  "total_debt": 25767333888.0,
+  "book_value_per_share": 255.763,
+  "current_ratio": 2.707
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5284811100.0,
  "statements": [

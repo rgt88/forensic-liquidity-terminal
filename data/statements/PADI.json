@@ -1,7 +1,18 @@
 {
  "ticker": "PADI",
  "source": "yfinance:PADI.JK",
- "fetched_at": "2026-12-27T12:33:28+00:00",
+ "fetched_at": "2026-12-27T15:57:42+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 37579915264.0,
+  "net_income_parent": -24033263616.0,
+  "cfo": -79428534272.0,
+  "cash": 216304058368.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 19.724,
+  "current_ratio": 9.736
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 13568695829.0,
  "statements": [

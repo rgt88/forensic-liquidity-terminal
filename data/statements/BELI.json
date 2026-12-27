@@ -1,7 +1,19 @@
 {
  "ticker": "BELI",
  "source": "yfinance:BELI.JK",
- "fetched_at": "2026-12-27T12:40:12+00:00",
+ "fetched_at": "2026-12-27T16:03:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 29359800844288.0,
+  "net_income_parent": -1550561050624.0,
+  "ebitda": -867324985344.0,
+  "cfo": -1481792946176.0,
+  "cash": 2556769075200.0,
+  "total_debt": 4197836128256.0,
+  "book_value_per_share": 63.756,
+  "current_ratio": 1.182
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 137218985689.0,
  "statements": [

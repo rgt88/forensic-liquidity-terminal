@@ -1,7 +1,19 @@
 {
  "ticker": "TBIG",
  "source": "yfinance:TBIG.JK",
- "fetched_at": "2026-12-27T13:02:30+00:00",
+ "fetched_at": "2026-12-27T15:56:37+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 7119750823936.0,
+  "net_income_parent": 1394247991296.0,
+  "ebitda": 6483176062976.0,
+  "cfo": 4947426934784.0,
+  "cash": 749633994752.0,
+  "total_debt": 31459966451712.0,
+  "book_value_per_share": 572.45,
+  "current_ratio": 0.177
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 22550614345.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "KPIG",
  "source": "yfinance:KPIG.JK",
- "fetched_at": "2026-12-27T13:02:47+00:00",
+ "fetched_at": "2026-12-27T15:59:54+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2188820611072.0,
+  "net_income_parent": 460177965056.0,
+  "ebitda": 249278726144.0,
+  "cfo": 74733510656.0,
+  "cash": 179051053056.0,
+  "total_debt": 5437825482752.0,
+  "book_value_per_share": 275.204,
+  "current_ratio": 0.705
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 107312842189.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "GDST",
  "source": "yfinance:GDST.JK",
- "fetched_at": "2026-12-27T12:35:37+00:00",
+ "fetched_at": "2026-12-27T15:59:31+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2352422060032.0,
+  "net_income_parent": 80155492352.0,
+  "ebitda": 92054831104.0,
+  "cfo": -171918180352.0,
+  "cash": 1250788900864.0,
+  "total_debt": 1763262332928.0,
+  "book_value_per_share": 160.393,
+  "current_ratio": 0.974
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9242500000.0,
  "statements": [

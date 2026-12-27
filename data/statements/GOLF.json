@@ -1,7 +1,19 @@
 {
  "ticker": "GOLF",
  "source": "yfinance:GOLF.JK",
- "fetched_at": "2026-12-27T12:35:41+00:00",
+ "fetched_at": "2026-12-27T15:59:34+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 239057272832.0,
+  "net_income_parent": 53450706944.0,
+  "ebitda": 86073212928.0,
+  "cfo": -34709045248.0,
+  "cash": 156743237632.0,
+  "total_debt": 480225263616.0,
+  "book_value_per_share": 411.984,
+  "current_ratio": 5.07
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 19486760000.0,
  "statements": [

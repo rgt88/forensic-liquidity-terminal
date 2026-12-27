@@ -1,7 +1,19 @@
 {
  "ticker": "NASA",
  "source": "yfinance:NASA.JK",
- "fetched_at": "2026-12-27T12:46:45+00:00",
+ "fetched_at": "2026-12-27T16:08:07+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3428379136.0,
+  "net_income_parent": -2115109888.0,
+  "ebitda": -2242439680.0,
+  "cfo": -9319937024.0,
+  "cash": 57648459776.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 99.114,
+  "current_ratio": 2.986
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 11004929322.0,
  "statements": [

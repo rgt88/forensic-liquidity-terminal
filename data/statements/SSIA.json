@@ -1,7 +1,19 @@
 {
  "ticker": "SSIA",
  "source": "yfinance:SSIA.JK",
- "fetched_at": "2026-12-27T13:01:53+00:00",
+ "fetched_at": "2026-12-27T15:54:28+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5912622792704.0,
+  "net_income_parent": 248599953408.0,
+  "ebitda": 939424088064.0,
+  "cfo": 212690272256.0,
+  "cash": 978959073280.0,
+  "total_debt": 2450490916864.0,
+  "book_value_per_share": 1246.876,
+  "current_ratio": 2.005
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4705249440.0,
  "statements": [

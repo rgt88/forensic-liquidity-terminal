@@ -1,7 +1,19 @@
 {
  "ticker": "ANJT",
  "source": "yfinance:ANJT.JK",
- "fetched_at": "2026-12-27T12:49:38+00:00",
+ "fetched_at": "2026-12-27T16:10:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 4683137024000.0,
+  "net_income_parent": -516442521600.0,
+  "ebitda": 1338646069248.0,
+  "cfo": 858640613376.0,
+  "cash": 1604370432000.0,
+  "total_debt": 2094705541120.0,
+  "book_value_per_share": 1267.619,
+  "current_ratio": 2.491
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3354175000.0,
  "statements": [

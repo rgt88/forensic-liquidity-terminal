@@ -1,7 +1,19 @@
 {
  "ticker": "FORE",
  "source": "yfinance:FORE.JK",
- "fetched_at": "2026-12-27T12:39:42+00:00",
+ "fetched_at": "2026-12-27T16:02:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2052547936256.0,
+  "net_income_parent": 120032755712.0,
+  "ebitda": 291385901056.0,
+  "cfo": 434662965248.0,
+  "cash": 233248407552.0,
+  "total_debt": 277645590528.0,
+  "book_value_per_share": 86.505,
+  "current_ratio": 1.071
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 8918359270.0,
  "statements": [

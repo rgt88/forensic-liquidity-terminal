@@ -1,11 +1,23 @@
 {
  "ticker": "DKHH",
  "source": "yfinance:DKHH.JK",
- "fetched_at": "2026-12-27T12:30:41+00:00",
+ "fetched_at": "2026-12-27T15:36:28+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 150982557696.0,
+  "net_income_parent": 5191432192.0,
+  "ebitda": 21560223744.0,
+  "cfo": -4443600384.0,
+  "cash": 41713946624.0,
+  "total_debt": 137440886784.0,
+  "book_value_per_share": 82.793,
+  "current_ratio": 2.57
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2550078941.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

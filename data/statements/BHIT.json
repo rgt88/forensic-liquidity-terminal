@@ -1,7 +1,19 @@
 {
  "ticker": "BHIT",
  "source": "yfinance:BHIT.JK",
- "fetched_at": "2026-12-27T12:40:16+00:00",
+ "fetched_at": "2026-12-27T16:03:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 12896610287616.0,
+  "net_income_parent": 279957012480.0,
+  "ebitda": 3186124914688.0,
+  "cfo": -1333468987392.0,
+  "cash": 7736778031104.0,
+  "total_debt": 9564618489856.0,
+  "book_value_per_share": 197.753,
+  "current_ratio": 1.108
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 83542741759.0,
  "statements": [

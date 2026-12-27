@@ -1,7 +1,19 @@
 {
  "ticker": "YPAS",
  "source": "yfinance:YPAS.JK",
- "fetched_at": "2026-12-27T12:48:07+00:00",
+ "fetched_at": "2026-12-27T16:09:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 427251924992.0,
+  "net_income_parent": 37887868928.0,
+  "ebitda": 61684428800.0,
+  "cfo": 30728482816.0,
+  "cash": 5408237568.0,
+  "total_debt": 40599998464.0,
+  "book_value_per_share": 242.247,
+  "current_ratio": 2.407
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 668000089.0,
  "statements": [

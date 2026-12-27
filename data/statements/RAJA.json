@@ -1,7 +1,19 @@
 {
  "ticker": "RAJA",
  "source": "yfinance:RAJA.JK",
- "fetched_at": "2026-12-27T12:59:00+00:00",
+ "fetched_at": "2026-12-27T15:49:30+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 274475328.0,
+  "net_income_parent": 40564520.0,
+  "ebitda": 65477200.0,
+  "cfo": 34400932.0,
+  "cash": 93247520.0,
+  "total_debt": 322760128.0,
+  "book_value_per_share": 0.011,
+  "current_ratio": 1.173
+ },
  "statement_currency": "USD",
  "shares_outstanding": 21061699000.0,
  "statements": [

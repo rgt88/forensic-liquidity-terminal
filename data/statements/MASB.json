@@ -1,7 +1,17 @@
 {
  "ticker": "MASB",
  "source": "yfinance:MASB.JK",
- "fetched_at": "2026-12-27T12:53:56+00:00",
+ "fetched_at": "2026-12-27T16:14:07+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1078528114688.0,
+  "net_income_parent": 217740886016.0,
+  "cfo": -1839369682944.0,
+  "cash": 1317603377152.0,
+  "total_debt": 699296972800.0,
+  "book_value_per_share": 3018.902
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1402010763.0,
  "statements": [

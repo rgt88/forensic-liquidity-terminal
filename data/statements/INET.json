@@ -1,7 +1,19 @@
 {
  "ticker": "INET",
  "source": "yfinance:INET.JK",
- "fetched_at": "2026-12-27T13:00:25+00:00",
+ "fetched_at": "2026-12-27T15:51:29+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1569765851136.0,
+  "net_income_parent": 63179616256.0,
+  "ebitda": 172301582336.0,
+  "cfo": 343315709952.0,
+  "cash": 3955126960128.0,
+  "total_debt": 1992326774784.0,
+  "book_value_per_share": 164.55,
+  "current_ratio": 2.415
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 22378515216.0,
  "statements": [

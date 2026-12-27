@@ -1,7 +1,19 @@
 {
  "ticker": "IKBI",
  "source": "yfinance:IKBI.JK",
- "fetched_at": "2026-12-27T12:52:49+00:00",
+ "fetched_at": "2026-12-27T16:13:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 273197760.0,
+  "net_income_parent": 5608263.0,
+  "ebitda": 10944424.0,
+  "cfo": 5471998.0,
+  "cash": 3428831.0,
+  "total_debt": 6211346.0,
+  "book_value_per_share": 0.07,
+  "current_ratio": 2.428
+ },
  "statement_currency": "USD",
  "shares_outstanding": 1224000000.0,
  "statements": [

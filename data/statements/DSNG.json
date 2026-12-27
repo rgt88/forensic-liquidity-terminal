@@ -1,7 +1,19 @@
 {
  "ticker": "DSNG",
  "source": "yfinance:DSNG.JK",
- "fetched_at": "2026-12-27T13:02:34+00:00",
+ "fetched_at": "2026-12-27T15:57:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 12479603146752.0,
+  "net_income_parent": 1988620058624.0,
+  "ebitda": 3897977995264.0,
+  "cfo": 2621247062016.0,
+  "cash": 580077027328.0,
+  "total_debt": 3247176941568.0,
+  "book_value_per_share": 1174.324,
+  "current_ratio": 1.473
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10599842400.0,
  "statements": [

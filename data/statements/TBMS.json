@@ -1,11 +1,23 @@
 {
  "ticker": "TBMS",
  "source": "yfinance:TBMS.JK",
- "fetched_at": "2026-12-27T12:53:48+00:00",
+ "fetched_at": "2026-12-27T15:45:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1065944896.0,
+  "net_income_parent": 6243154.0,
+  "ebitda": 13257932.0,
+  "cfo": -60497904.0,
+  "cash": 10613167.0,
+  "total_debt": 71255976.0,
+  "book_value_per_share": 0.11,
+  "current_ratio": 1.479
+ },
  "statement_currency": "USD",
  "shares_outstanding": 734680000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "MSKY",
  "source": "yfinance:MSKY.JK",
- "fetched_at": "2026-12-27T12:45:52+00:00",
+ "fetched_at": "2026-12-27T16:07:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 246120005632.0,
+  "net_income_parent": -8108000256.0,
+  "ebitda": 83782000640.0,
+  "cfo": 189800005632.0,
+  "cash": 2108999936.0,
+  "total_debt": 131159998464.0,
+  "book_value_per_share": 66.76,
+  "current_ratio": 0.563
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9971852402.0,
  "statements": [

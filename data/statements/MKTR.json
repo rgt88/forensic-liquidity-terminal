@@ -1,7 +1,19 @@
 {
  "ticker": "MKTR",
  "source": "yfinance:MKTR.JK",
- "fetched_at": "2026-12-27T12:50:54+00:00",
+ "fetched_at": "2026-12-27T16:11:31+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1411314876416.0,
+  "net_income_parent": 99132268544.0,
+  "ebitda": 198554124288.0,
+  "cfo": 197641666560.0,
+  "cash": 205019676672.0,
+  "total_debt": 687478341632.0,
+  "book_value_per_share": 60.142,
+  "current_ratio": 1.889
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 12060428584.0,
  "statements": [

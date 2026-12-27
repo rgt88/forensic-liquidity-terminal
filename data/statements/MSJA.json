@@ -1,7 +1,19 @@
 {
  "ticker": "MSJA",
  "source": "yfinance:MSJA.JK",
- "fetched_at": "2026-12-27T12:30:11+00:00",
+ "fetched_at": "2026-12-27T15:53:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 72733552.0,
+  "net_income_parent": 5268569.0,
+  "ebitda": 9212643.0,
+  "cfo": 561368.0,
+  "cash": 12578324.0,
+  "total_debt": 13163031.0,
+  "book_value_per_share": 0.014,
+  "current_ratio": 2.425
+ },
  "statement_currency": "USD",
  "shares_outstanding": 5732224400.0,
  "statements": [

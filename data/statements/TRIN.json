@@ -1,7 +1,19 @@
 {
  "ticker": "TRIN",
  "source": "yfinance:TRIN.JK",
- "fetched_at": "2026-12-27T12:30:03+00:00",
+ "fetched_at": "2026-12-27T15:52:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 45519577088.0,
+  "net_income_parent": -21789841408.0,
+  "ebitda": -24628013056.0,
+  "cfo": -112611500032.0,
+  "cash": 8434146816.0,
+  "total_debt": 1049941180416.0,
+  "book_value_per_share": 135.049,
+  "current_ratio": 1.044
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4551458000.0,
  "statements": [

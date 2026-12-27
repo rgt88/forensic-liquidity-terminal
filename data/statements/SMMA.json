@@ -1,7 +1,19 @@
 {
  "ticker": "SMMA",
  "source": "yfinance:SMMA.JK",
- "fetched_at": "2026-12-27T12:54:54+00:00",
+ "fetched_at": "2026-12-27T16:14:57+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 33710621589504.0,
+  "net_income_parent": 1319209009152.0,
+  "ebitda": 5415626080256.0,
+  "cfo": -983052976128.0,
+  "cash": 90477269352448.0,
+  "total_debt": 13373821419520.0,
+  "book_value_per_share": 4156.309,
+  "current_ratio": 1.926
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 142474368.0,
  "statements": [

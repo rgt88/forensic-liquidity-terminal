@@ -1,7 +1,19 @@
 {
  "ticker": "HATM",
  "source": "yfinance:HATM.JK",
- "fetched_at": "2026-12-27T12:32:19+00:00",
+ "fetched_at": "2026-12-27T15:56:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1024145883136.0,
+  "net_income_parent": 85218312192.0,
+  "ebitda": 195947757568.0,
+  "cfo": 222292246528.0,
+  "cash": 524711493632.0,
+  "total_debt": 128560611328.0,
+  "book_value_per_share": 216.332,
+  "current_ratio": 5.09
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9320000000.0,
  "statements": [

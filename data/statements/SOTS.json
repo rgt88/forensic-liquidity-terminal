@@ -1,7 +1,19 @@
 {
  "ticker": "SOTS",
  "source": "yfinance:SOTS.JK",
- "fetched_at": "2026-12-27T12:46:18+00:00",
+ "fetched_at": "2026-12-27T16:07:46+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 21732419584.0,
+  "net_income_parent": -9912912896.0,
+  "ebitda": -5101107712.0,
+  "cfo": -1254748928.0,
+  "cash": 4708427264.0,
+  "total_debt": 143868559360.0,
+  "book_value_per_share": 166.84,
+  "current_ratio": 0.706
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1000003979.0,
  "statements": [

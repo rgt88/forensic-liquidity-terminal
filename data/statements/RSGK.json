@@ -1,7 +1,19 @@
 {
  "ticker": "RSGK",
  "source": "yfinance:RSGK.JK",
- "fetched_at": "2026-12-27T12:54:28+00:00",
+ "fetched_at": "2026-12-27T16:14:33+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 530713837568.0,
+  "net_income_parent": 39769538560.0,
+  "ebitda": 104120885248.0,
+  "cfo": 98086608896.0,
+  "cash": 62944821248.0,
+  "total_debt": 113222967296.0,
+  "book_value_per_share": 927.072,
+  "current_ratio": 1.404
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 929675000.0,
  "statements": [

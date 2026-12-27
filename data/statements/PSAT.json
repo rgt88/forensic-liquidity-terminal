@@ -1,7 +1,19 @@
 {
  "ticker": "PSAT",
  "source": "yfinance:PSAT.JK",
- "fetched_at": "2026-12-27T12:41:43+00:00",
+ "fetched_at": "2026-12-27T16:04:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 997240471552.0,
+  "net_income_parent": 23205603328.0,
+  "ebitda": 196534763520.0,
+  "cfo": 141803552768.0,
+  "cash": 55170015232.0,
+  "total_debt": 169346334720.0,
+  "book_value_per_share": 899.214,
+  "current_ratio": 2.779
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1482353000.0,
  "statements": [

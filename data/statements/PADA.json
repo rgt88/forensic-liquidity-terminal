@@ -1,11 +1,23 @@
 {
  "ticker": "PADA",
  "source": "yfinance:PADA.JK",
- "fetched_at": "2026-12-27T12:37:06+00:00",
+ "fetched_at": "2026-12-27T15:38:42+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1767209959424.0,
+  "net_income_parent": 5076230144.0,
+  "ebitda": 32793327616.0,
+  "cfo": -89738567680.0,
+  "cash": 17745764352.0,
+  "total_debt": 200524464128.0,
+  "book_value_per_share": 39.169,
+  "current_ratio": 1.318
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3150000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

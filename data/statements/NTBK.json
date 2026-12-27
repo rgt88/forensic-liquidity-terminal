@@ -1,11 +1,23 @@
 {
  "ticker": "NTBK",
  "source": "yfinance:NTBK.JK",
- "fetched_at": "2026-12-27T12:35:17+00:00",
+ "fetched_at": "2026-12-27T15:38:07+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 64534872064.0,
+  "net_income_parent": -4456442880.0,
+  "ebitda": -3708973056.0,
+  "cfo": 3567255040.0,
+  "cash": 6676895744.0,
+  "total_debt": 8999999488.0,
+  "book_value_per_share": 33.266,
+  "current_ratio": 3.273
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2700064877.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

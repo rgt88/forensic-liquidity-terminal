@@ -1,11 +1,23 @@
 {
  "ticker": "MPOW",
  "source": "yfinance:MPOW.JK",
- "fetched_at": "2026-12-27T12:48:24+00:00",
+ "fetched_at": "2026-12-27T15:43:45+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 19814170624.0,
+  "net_income_parent": -18864031744.0,
+  "ebitda": 2884677888.0,
+  "cfo": 7062146048.0,
+  "cash": 1711300992.0,
+  "total_debt": 28698019840.0,
+  "book_value_per_share": 113.168,
+  "current_ratio": 0.252
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 816997053.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

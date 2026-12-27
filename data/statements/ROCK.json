@@ -1,7 +1,19 @@
 {
  "ticker": "ROCK",
  "source": "yfinance:ROCK.JK",
- "fetched_at": "2026-12-27T12:49:00+00:00",
+ "fetched_at": "2026-12-27T16:09:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 139915444224.0,
+  "net_income_parent": 34068307968.0,
+  "ebitda": 48786935808.0,
+  "cfo": 72385699840.0,
+  "cash": 79479152640.0,
+  "total_debt": 1335048192.0,
+  "book_value_per_share": 589.356,
+  "current_ratio": 2.914
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1435185100.0,
  "statements": [

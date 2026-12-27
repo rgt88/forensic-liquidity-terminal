@@ -1,7 +1,19 @@
 {
  "ticker": "MBMA",
  "source": "yfinance:MBMA.JK",
- "fetched_at": "2026-12-27T12:59:19+00:00",
+ "fetched_at": "2026-12-27T15:49:53+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2279553280.0,
+  "net_income_parent": 150453552.0,
+  "ebitda": 628873472.0,
+  "cfo": 353228096.0,
+  "cash": 349575808.0,
+  "total_debt": 1216979328.0,
+  "book_value_per_share": 0.016,
+  "current_ratio": 1.856
+ },
  "statement_currency": "USD",
  "shares_outstanding": 107345538100.0,
  "statements": [

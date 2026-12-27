@@ -1,7 +1,19 @@
 {
  "ticker": "BOLT",
  "source": "yfinance:BOLT.JK",
- "fetched_at": "2026-12-27T12:52:43+00:00",
+ "fetched_at": "2026-12-27T16:12:56+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1829740085248.0,
+  "net_income_parent": 141197099008.0,
+  "ebitda": 317898326016.0,
+  "cfo": 128560979968.0,
+  "cash": 54121406464.0,
+  "total_debt": 358097125376.0,
+  "book_value_per_share": 380.972,
+  "current_ratio": 1.664
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2343750000.0,
  "statements": [

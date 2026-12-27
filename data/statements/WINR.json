@@ -1,11 +1,23 @@
 {
  "ticker": "WINR",
  "source": "yfinance:WINR.JK",
- "fetched_at": "2026-12-27T12:36:06+00:00",
+ "fetched_at": "2026-12-27T15:38:25+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 43238739968.0,
+  "net_income_parent": 12256167936.0,
+  "ebitda": 12950879232.0,
+  "cfo": 1014466624.0,
+  "cash": 6380056576.0,
+  "total_debt": 97631854592.0,
+  "book_value_per_share": 71.665,
+  "current_ratio": 3.096
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5235316030.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

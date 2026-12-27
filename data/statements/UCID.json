@@ -1,7 +1,19 @@
 {
  "ticker": "UCID",
  "source": "yfinance:UCID.JK",
- "fetched_at": "2026-12-27T12:44:52+00:00",
+ "fetched_at": "2026-12-27T16:06:24+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 8253896916992.0,
+  "net_income_parent": -1037798014976.0,
+  "ebitda": -160881000448.0,
+  "cfo": 355702013952.0,
+  "cash": 1802600054784.0,
+  "total_debt": 969998008320.0,
+  "book_value_per_share": 1120.388,
+  "current_ratio": 2.421
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4156572300.0,
  "statements": [

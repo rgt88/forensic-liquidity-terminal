@@ -1,7 +1,19 @@
 {
  "ticker": "DAYA",
  "source": "yfinance:DAYA.JK",
- "fetched_at": "2026-12-27T12:54:02+00:00",
+ "fetched_at": "2026-12-27T16:14:15+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3326522949632.0,
+  "net_income_parent": 107386150912.0,
+  "ebitda": 249914425344.0,
+  "cfo": 216913035264.0,
+  "cash": 42969755648.0,
+  "total_debt": 381312139264.0,
+  "book_value_per_share": 92.477,
+  "current_ratio": 0.896
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2420547025.0,
  "statements": [

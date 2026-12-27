@@ -1,7 +1,19 @@
 {
  "ticker": "DPUM",
  "source": "yfinance:DPUM.JK",
- "fetched_at": "2026-12-27T12:34:02+00:00",
+ "fetched_at": "2026-12-27T15:58:14+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1122011709440.0,
+  "net_income_parent": 2017735168.0,
+  "ebitda": 62763520000.0,
+  "cfo": -14731281408.0,
+  "cash": 8920194048.0,
+  "total_debt": 640690946048.0,
+  "book_value_per_share": 88.445,
+  "current_ratio": 2.901
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4164540000.0,
  "statements": [

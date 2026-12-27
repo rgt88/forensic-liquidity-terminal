@@ -1,7 +1,19 @@
 {
  "ticker": "SMDM",
  "source": "yfinance:SMDM.JK",
- "fetched_at": "2026-12-27T12:53:42+00:00",
+ "fetched_at": "2026-12-27T16:13:56+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 466519588864.0,
+  "net_income_parent": 38125293568.0,
+  "ebitda": 89657581568.0,
+  "cfo": 5801325056.0,
+  "cash": 188805103616.0,
+  "total_debt": 30763988992.0,
+  "book_value_per_share": 491.342,
+  "current_ratio": 4.047
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4772138237.0,
  "statements": [

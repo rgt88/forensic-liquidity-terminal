@@ -1,11 +1,23 @@
 {
  "ticker": "PLAN",
  "source": "yfinance:PLAN.JK",
- "fetched_at": "2026-12-27T12:34:55+00:00",
+ "fetched_at": "2026-12-27T15:37:46+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 11578281984.0,
+  "net_income_parent": -2425382400.0,
+  "ebitda": 1879942528.0,
+  "cfo": -264795392.0,
+  "cash": 116459704.0,
+  "total_debt": 22192850944.0,
+  "book_value_per_share": 58.735,
+  "current_ratio": 0.052
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 896709596.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "BLUE",
  "source": "yfinance:BLUE.JK",
- "fetched_at": "2026-12-27T12:45:20+00:00",
+ "fetched_at": "2026-12-27T16:06:47+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 147324583936.0,
+  "net_income_parent": 13687797760.0,
+  "ebitda": 20545538048.0,
+  "cfo": 23657713664.0,
+  "cash": 5256271360.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 244.874,
+  "current_ratio": 11.126
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 418000000.0,
  "statements": [

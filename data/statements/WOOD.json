@@ -1,7 +1,19 @@
 {
  "ticker": "WOOD",
  "source": "yfinance:WOOD.JK",
- "fetched_at": "2026-12-27T12:43:20+00:00",
+ "fetched_at": "2026-12-27T16:05:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2818660368384.0,
+  "net_income_parent": 75165589504.0,
+  "ebitda": 484499619840.0,
+  "cfo": 152994447360.0,
+  "cash": 106534576128.0,
+  "total_debt": 2844789571584.0,
+  "book_value_per_share": 732.091,
+  "current_ratio": 1.751
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6263956900.0,
  "statements": [

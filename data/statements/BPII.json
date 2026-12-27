@@ -1,7 +1,18 @@
 {
  "ticker": "BPII",
  "source": "yfinance:BPII.JK",
- "fetched_at": "2026-12-27T12:53:19+00:00",
+ "fetched_at": "2026-12-27T16:13:33+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1306163806208.0,
+  "net_income_parent": 86436741120.0,
+  "cfo": 32752289792.0,
+  "cash": 383470141440.0,
+  "total_debt": 1576845967360.0,
+  "book_value_per_share": 147.325,
+  "current_ratio": 1.076
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9884153240.0,
  "statements": [

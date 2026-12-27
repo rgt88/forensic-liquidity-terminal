@@ -1,7 +1,19 @@
 {
  "ticker": "MAPI",
  "source": "yfinance:MAPI.JK",
- "fetched_at": "2026-12-27T13:01:15+00:00",
+ "fetched_at": "2026-12-27T15:53:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 50453719023616.0,
+  "net_income_parent": 2577181966336.0,
+  "ebitda": 5969358094336.0,
+  "cfo": 6915049914368.0,
+  "cash": 5963876139008.0,
+  "total_debt": 8610164244480.0,
+  "book_value_per_share": 953.748,
+  "current_ratio": 1.596
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 16600000000.0,
  "statements": [

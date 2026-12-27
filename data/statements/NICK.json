@@ -1,11 +1,23 @@
 {
  "ticker": "NICK",
  "source": "yfinance:NICK.JK",
- "fetched_at": "2026-12-27T12:53:53+00:00",
+ "fetched_at": "2026-12-27T15:45:29+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 22504957952.0,
+  "net_income_parent": 24559904768.0,
+  "ebitda": 13012353024.0,
+  "cfo": 46070693888.0,
+  "cash": 279822204928.0,
+  "total_debt": 65199316992.0,
+  "book_value_per_share": 477.867,
+  "current_ratio": 20.586
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 651150000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

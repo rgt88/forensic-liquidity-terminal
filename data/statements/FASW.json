@@ -1,7 +1,19 @@
 {
  "ticker": "FASW",
  "source": "yfinance:FASW.JK",
- "fetched_at": "2026-12-27T12:56:18+00:00",
+ "fetched_at": "2026-12-27T16:16:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 9028969168896.0,
+  "net_income_parent": -174009008128.0,
+  "ebitda": 701757980672.0,
+  "cfo": 372649000960.0,
+  "cash": 71789002752.0,
+  "total_debt": 4282456997888.0,
+  "book_value_per_share": 1853.078,
+  "current_ratio": 0.827
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3221255423.0,
  "statements": [

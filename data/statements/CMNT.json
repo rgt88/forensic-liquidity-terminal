@@ -1,7 +1,19 @@
 {
  "ticker": "CMNT",
  "source": "yfinance:CMNT.JK",
- "fetched_at": "2026-12-27T12:30:31+00:00",
+ "fetched_at": "2026-12-27T15:54:13+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 10019650142208.0,
+  "net_income_parent": -204255002624.0,
+  "ebitda": 1571632054272.0,
+  "cfo": 1251752017920.0,
+  "cash": 515510009856.0,
+  "total_debt": 9135661776896.0,
+  "book_value_per_share": 132.569,
+  "current_ratio": 0.529
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 17125504000.0,
  "statements": [

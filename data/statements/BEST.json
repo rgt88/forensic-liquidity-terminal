@@ -1,7 +1,19 @@
 {
  "ticker": "BEST",
  "source": "yfinance:BEST.JK",
- "fetched_at": "2026-12-27T12:38:54+00:00",
+ "fetched_at": "2026-12-27T16:02:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 622612250624.0,
+  "net_income_parent": 183501848576.0,
+  "ebitda": 286818238464.0,
+  "cfo": 423549337600.0,
+  "cash": 387124527104.0,
+  "total_debt": 1025234436096.0,
+  "book_value_per_share": 475.734,
+  "current_ratio": 6.438
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9647311150.0,
  "statements": [

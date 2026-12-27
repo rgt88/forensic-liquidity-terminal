@@ -1,7 +1,19 @@
 {
  "ticker": "BCIP",
  "source": "yfinance:BCIP.JK",
- "fetched_at": "2026-12-27T12:47:35+00:00",
+ "fetched_at": "2026-12-27T16:08:41+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 112955793408.0,
+  "net_income_parent": 17817468928.0,
+  "ebitda": 10194131968.0,
+  "cfo": 13915913216.0,
+  "cash": 7783102464.0,
+  "total_debt": 11235860480.0,
+  "book_value_per_share": 361.315,
+  "current_ratio": 3.007
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1429915525.0,
  "statements": [

@@ -1,7 +1,17 @@
 {
  "ticker": "BBYB",
  "source": "yfinance:BBYB.JK",
- "fetched_at": "2026-12-27T13:02:00+00:00",
+ "fetched_at": "2026-12-27T15:54:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1391640969216.0,
+  "net_income_parent": 532665991168.0,
+  "cfo": 3215210053632.0,
+  "cash": 1575318061056.0,
+  "total_debt": 210179997696.0,
+  "book_value_per_share": 341.079
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 13350482346.0,
  "statements": [

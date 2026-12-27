@@ -1,7 +1,19 @@
 {
  "ticker": "AMFG",
  "source": "yfinance:AMFG.JK",
- "fetched_at": "2026-12-27T12:54:59+00:00",
+ "fetched_at": "2026-12-27T16:15:00+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5542606012416.0,
+  "net_income_parent": 190166007808.0,
+  "ebitda": 929056030720.0,
+  "cfo": 753455005696.0,
+  "cash": 66218000384.0,
+  "total_debt": 1080324980736.0,
+  "book_value_per_share": 11248.134,
+  "current_ratio": 1.949
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 434000000.0,
  "statements": [

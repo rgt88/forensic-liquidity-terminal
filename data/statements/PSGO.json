@@ -1,7 +1,19 @@
 {
  "ticker": "PSGO",
  "source": "yfinance:PSGO.JK",
- "fetched_at": "2026-12-27T12:50:48+00:00",
+ "fetched_at": "2026-12-27T16:11:23+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2541938016256.0,
+  "net_income_parent": 465122000896.0,
+  "ebitda": 756979662848.0,
+  "cfo": 722758795264.0,
+  "cash": 778553917440.0,
+  "total_debt": 210694029312.0,
+  "book_value_per_share": 155.297,
+  "current_ratio": 2.417
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 18850000000.0,
  "statements": [

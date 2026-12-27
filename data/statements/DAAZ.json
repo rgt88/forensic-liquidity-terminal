@@ -1,7 +1,19 @@
 {
  "ticker": "DAAZ",
  "source": "yfinance:DAAZ.JK",
- "fetched_at": "2026-12-27T12:39:14+00:00",
+ "fetched_at": "2026-12-27T16:02:21+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 15602686099456.0,
+  "net_income_parent": 303805661184.0,
+  "ebitda": 766286036992.0,
+  "cfo": 54416715776.0,
+  "cash": 317490102272.0,
+  "total_debt": 2890777755648.0,
+  "book_value_per_share": 871.223,
+  "current_ratio": 1.406
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1997000000.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "SMIL",
  "source": "yfinance:SMIL.JK",
- "fetched_at": "2026-12-27T13:00:29+00:00",
+ "fetched_at": "2026-12-27T15:51:34+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 443946893312.0,
+  "net_income_parent": 72654987264.0,
+  "ebitda": 277353431040.0,
+  "cfo": 266138370048.0,
+  "cash": 112321839104.0,
+  "total_debt": 414386028544.0,
+  "book_value_per_share": 94.261,
+  "current_ratio": 3.425
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 8709668469.0,
  "statements": [

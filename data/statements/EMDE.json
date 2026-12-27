@@ -1,7 +1,19 @@
 {
  "ticker": "EMDE",
  "source": "yfinance:EMDE.JK",
- "fetched_at": "2026-12-27T12:48:18+00:00",
+ "fetched_at": "2026-12-27T16:09:17+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 208063037440.0,
+  "net_income_parent": -73858834432.0,
+  "ebitda": 42540003328.0,
+  "cfo": 475305869312.0,
+  "cash": 66401009664.0,
+  "total_debt": 434294521856.0,
+  "book_value_per_share": 541.913,
+  "current_ratio": 3.13
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3350000000.0,
  "statements": [

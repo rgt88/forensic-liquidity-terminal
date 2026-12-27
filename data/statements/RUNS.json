@@ -1,11 +1,23 @@
 {
  "ticker": "RUNS",
  "source": "yfinance:RUNS.JK",
- "fetched_at": "2026-12-27T12:39:53+00:00",
+ "fetched_at": "2026-12-27T15:40:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 13819025408.0,
+  "net_income_parent": -9236684800.0,
+  "ebitda": -3967315712.0,
+  "cfo": 3486385408.0,
+  "cash": 1253020288.0,
+  "total_debt": 12487057408.0,
+  "book_value_per_share": 53.52,
+  "current_ratio": 1.025
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 980869375.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

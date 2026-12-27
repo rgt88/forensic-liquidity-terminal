@@ -1,7 +1,17 @@
 {
  "ticker": "BJBR",
  "source": "yfinance:BJBR.JK",
- "fetched_at": "2026-12-27T13:02:39+00:00",
+ "fetched_at": "2026-12-27T15:57:55+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 9280664109056.0,
+  "net_income_parent": 1447681982464.0,
+  "cfo": 17397570338816.0,
+  "cash": 4909290749952.0,
+  "total_debt": 39139185524736.0,
+  "book_value_per_share": 1581.82
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3106729025.0,
  "statements": [

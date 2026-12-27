@@ -1,7 +1,19 @@
 {
  "ticker": "JAYA",
  "source": "yfinance:JAYA.JK",
- "fetched_at": "2026-12-27T12:43:25+00:00",
+ "fetched_at": "2026-12-27T16:05:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 117805424640.0,
+  "net_income_parent": 11610682368.0,
+  "ebitda": 49723723776.0,
+  "cfo": 16759568384.0,
+  "cash": 2720071424.0,
+  "total_debt": 216976097280.0,
+  "book_value_per_share": 170.98,
+  "current_ratio": 0.305
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 789499394.0,
  "statements": [

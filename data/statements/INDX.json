@@ -1,11 +1,23 @@
 {
  "ticker": "INDX",
  "source": "yfinance:INDX.JK",
- "fetched_at": "2026-12-27T12:56:43+00:00",
+ "fetched_at": "2026-12-27T15:47:07+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2025-12-31",
+  "revenue": 30973966.0,
+  "net_income_parent": -3520051200.0,
+  "ebitda": -915258752.0,
+  "cfo": -3293438720.0,
+  "cash": 135072544.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 58.162,
+  "current_ratio": 0.08
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 437913588.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "FMII",
  "source": "yfinance:FMII.JK",
- "fetched_at": "2026-12-27T12:54:30+00:00",
+ "fetched_at": "2026-12-27T16:14:36+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 10295236608.0,
+  "net_income_parent": -2726438912.0,
+  "ebitda": -2005351680.0,
+  "cfo": -4970869248.0,
+  "cash": 1485119488.0,
+  "total_debt": 42432299008.0,
+  "book_value_per_share": 108.217,
+  "current_ratio": 2.845
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6400000000.0,
  "statements": [

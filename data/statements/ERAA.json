@@ -1,7 +1,19 @@
 {
  "ticker": "ERAA",
  "source": "yfinance:ERAA.JK",
- "fetched_at": "2026-12-27T13:00:47+00:00",
+ "fetched_at": "2026-12-27T15:52:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 88214903717888.0,
+  "net_income_parent": 1498124779520.0,
+  "ebitda": 3369635414016.0,
+  "cfo": 4154797588480.0,
+  "cash": 1625455591424.0,
+  "total_debt": 8224644268032.0,
+  "book_value_per_share": 632.102,
+  "current_ratio": 1.263
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 15208805278.0,
  "statements": [

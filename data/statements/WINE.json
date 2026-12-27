@@ -1,7 +1,19 @@
 {
  "ticker": "WINE",
  "source": "yfinance:WINE.JK",
- "fetched_at": "2026-12-27T12:48:05+00:00",
+ "fetched_at": "2026-12-27T16:09:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 293783633920.0,
+  "net_income_parent": 36365496320.0,
+  "ebitda": 61812432896.0,
+  "cfo": 56781983744.0,
+  "cash": 3698898176.0,
+  "total_debt": 60742070272.0,
+  "book_value_per_share": 131.815,
+  "current_ratio": 3.798
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2710000000.0,
  "statements": [

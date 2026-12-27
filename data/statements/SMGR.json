@@ -1,7 +1,19 @@
 {
  "ticker": "SMGR",
  "source": "yfinance:SMGR.JK",
- "fetched_at": "2026-12-27T13:01:02+00:00",
+ "fetched_at": "2026-12-27T15:52:32+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 37607497007104.0,
+  "net_income_parent": 607851970560.0,
+  "ebitda": 3871544967168.0,
+  "cfo": 4943724937216.0,
+  "cash": 3759973072896.0,
+  "total_debt": 7558109069312.0,
+  "book_value_per_share": 6529.219,
+  "current_ratio": 1.101
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6700973859.0,
  "statements": [

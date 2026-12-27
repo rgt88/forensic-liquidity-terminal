@@ -1,7 +1,19 @@
 {
  "ticker": "JIHD",
  "source": "yfinance:JIHD.JK",
- "fetched_at": "2026-12-27T12:45:22+00:00",
+ "fetched_at": "2026-12-27T16:06:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1621428928512.0,
+  "net_income_parent": 79624019968.0,
+  "ebitda": -67068387328.0,
+  "cfo": 395280089088.0,
+  "cash": 780010913792.0,
+  "total_debt": 577582661632.0,
+  "book_value_per_share": 1650.024,
+  "current_ratio": 1.103
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2329040482.0,
  "statements": [

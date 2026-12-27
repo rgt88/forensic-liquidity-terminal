@@ -1,11 +1,23 @@
 {
  "ticker": "LOPI",
  "source": "yfinance:LOPI.JK",
- "fetched_at": "2026-12-27T12:36:28+00:00",
+ "fetched_at": "2026-12-27T15:38:37+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 134423732224.0,
+  "net_income_parent": 1799428864.0,
+  "ebitda": 2721595904.0,
+  "cfo": -8403824640.0,
+  "cash": 5092849152.0,
+  "total_debt": 39732490240.0,
+  "book_value_per_share": 55.517,
+  "current_ratio": 2.483
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1100011289.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "MLPL",
  "source": "yfinance:MLPL.JK",
- "fetched_at": "2026-12-27T12:39:18+00:00",
+ "fetched_at": "2026-12-27T16:02:24+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 11946713677824.0,
+  "net_income_parent": -227615997952.0,
+  "ebitda": 454628016128.0,
+  "cfo": -52702998528.0,
+  "cash": 1024754974720.0,
+  "total_debt": 1764330962944.0,
+  "book_value_per_share": 301.177,
+  "current_ratio": 1.075
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 467942000.0,
  "statements": [

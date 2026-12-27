@@ -1,7 +1,17 @@
 {
  "ticker": "INPC",
  "source": "yfinance:INPC.JK",
- "fetched_at": "2026-12-27T12:35:57+00:00",
+ "fetched_at": "2026-12-27T15:59:47+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1459826065408.0,
+  "net_income_parent": -497586995200.0,
+  "cfo": 1167034023936.0,
+  "cash": 1728187990016.0,
+  "total_debt": 688171974656.0,
+  "book_value_per_share": 194.239
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 20223412907.0,
  "statements": [

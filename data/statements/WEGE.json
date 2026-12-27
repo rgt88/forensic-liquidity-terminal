@@ -1,7 +1,19 @@
 {
  "ticker": "WEGE",
  "source": "yfinance:WEGE.JK",
- "fetched_at": "2026-12-27T12:46:27+00:00",
+ "fetched_at": "2026-12-27T16:07:51+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1024488964096.0,
+  "net_income_parent": -688262217728.0,
+  "ebitda": -151020601344.0,
+  "cfo": -27627974656.0,
+  "cash": 108552593408.0,
+  "total_debt": 158590435328.0,
+  "book_value_per_share": 194.379,
+  "current_ratio": 1.814
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9572000000.0,
  "statements": [

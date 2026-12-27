@@ -1,11 +1,23 @@
 {
  "ticker": "MARI",
  "source": "yfinance:MARI.JK",
- "fetched_at": "2026-12-27T12:57:09+00:00",
+ "fetched_at": "2026-12-27T15:47:36+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 92645859328.0,
+  "net_income_parent": -24390291456.0,
+  "ebitda": -39027068928.0,
+  "cfo": 3707217152.0,
+  "cash": 9911918592.0,
+  "total_debt": 392647016448.0,
+  "book_value_per_share": -2.072,
+  "current_ratio": 3.489
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5252644000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

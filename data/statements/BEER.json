@@ -1,11 +1,23 @@
 {
  "ticker": "BEER",
  "source": "yfinance:BEER.JK",
- "fetched_at": "2026-12-27T12:42:11+00:00",
+ "fetched_at": "2026-12-27T15:41:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 35665883136.0,
+  "net_income_parent": 1550923648.0,
+  "ebitda": 4866540032.0,
+  "cfo": 4323336192.0,
+  "cash": 608171136.0,
+  "total_debt": 11163410432.0,
+  "book_value_per_share": 59.25,
+  "current_ratio": 16.77
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4000000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

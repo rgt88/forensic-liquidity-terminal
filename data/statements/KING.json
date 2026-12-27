@@ -1,11 +1,23 @@
 {
  "ticker": "KING",
  "source": "yfinance:KING.JK",
- "fetched_at": "2026-12-27T12:48:20+00:00",
+ "fetched_at": "2026-12-27T15:43:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 122653237248.0,
+  "net_income_parent": 4360519680.0,
+  "ebitda": 9896715264.0,
+  "cfo": -11140576256.0,
+  "cash": 28616126464.0,
+  "total_debt": 111225724928.0,
+  "book_value_per_share": 26.817,
+  "current_ratio": 0.766
+ },
  "statement_currency": "IDR",
- "shares_outstanding": 2602852170.0,
+ "shares_outstanding": 2601523713.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

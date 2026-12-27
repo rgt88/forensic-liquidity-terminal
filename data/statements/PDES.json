@@ -1,11 +1,23 @@
 {
  "ticker": "PDES",
  "source": "yfinance:PDES.JK",
- "fetched_at": "2026-12-27T12:54:41+00:00",
+ "fetched_at": "2026-12-27T15:45:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 608629489664.0,
+  "net_income_parent": 27598995456.0,
+  "ebitda": 77856727040.0,
+  "cfo": 77239623680.0,
+  "cash": 87674535936.0,
+  "total_debt": 142853210112.0,
+  "book_value_per_share": 164.219,
+  "current_ratio": 1.76
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 715000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

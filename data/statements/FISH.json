@@ -1,7 +1,19 @@
 {
  "ticker": "FISH",
  "source": "yfinance:FISH.JK",
- "fetched_at": "2026-12-27T12:49:20+00:00",
+ "fetched_at": "2026-12-27T16:10:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1174411008.0,
+  "net_income_parent": 8542855.0,
+  "ebitda": 29549632.0,
+  "cfo": -8875511.0,
+  "cash": 93954056.0,
+  "total_debt": 170971664.0,
+  "book_value_per_share": 0.036,
+  "current_ratio": 1.408
+ },
  "statement_currency": "USD",
  "shares_outstanding": 4800000000.0,
  "statements": [

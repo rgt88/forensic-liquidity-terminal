@@ -1,7 +1,19 @@
 {
  "ticker": "GGRP",
  "source": "yfinance:GGRP.JK",
- "fetched_at": "2026-12-27T12:49:08+00:00",
+ "fetched_at": "2026-12-27T16:09:56+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 232029040.0,
+  "net_income_parent": -141065.0,
+  "ebitda": 17503228.0,
+  "cfo": -90583696.0,
+  "cash": 7483518.0,
+  "total_debt": 134362416.0,
+  "book_value_per_share": 0.053,
+  "current_ratio": 1.573
+ },
  "statement_currency": "USD",
  "shares_outstanding": 12111376157.0,
  "statements": [

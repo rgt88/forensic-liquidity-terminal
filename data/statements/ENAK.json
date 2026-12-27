@@ -1,7 +1,19 @@
 {
  "ticker": "ENAK",
  "source": "yfinance:ENAK.JK",
- "fetched_at": "2026-12-27T12:43:38+00:00",
+ "fetched_at": "2026-12-27T16:05:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1215125913600.0,
+  "net_income_parent": -149871149056.0,
+  "ebitda": 3316222976.0,
+  "cfo": -12002270208.0,
+  "cash": 12477241344.0,
+  "total_debt": 520630108160.0,
+  "book_value_per_share": 62.249,
+  "current_ratio": 0.161
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2159479800.0,
  "statements": [

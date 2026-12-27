@@ -1,7 +1,19 @@
 {
  "ticker": "ATIC",
  "source": "yfinance:ATIC.JK",
- "fetched_at": "2026-12-27T12:51:57+00:00",
+ "fetched_at": "2026-12-27T16:12:17+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 9619858522112.0,
+  "net_income_parent": 181701197824.0,
+  "ebitda": 608976764928.0,
+  "cfo": -36957728768.0,
+  "cash": 946105679872.0,
+  "total_debt": 2175823642624.0,
+  "book_value_per_share": 342.483,
+  "current_ratio": 1.068
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2894201693.0,
  "statements": [

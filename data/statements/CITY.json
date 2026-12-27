@@ -1,7 +1,19 @@
 {
  "ticker": "CITY",
  "source": "yfinance:CITY.JK",
- "fetched_at": "2026-12-27T12:38:39+00:00",
+ "fetched_at": "2026-12-27T16:01:55+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 165416222720.0,
+  "net_income_parent": 23896985600.0,
+  "ebitda": 28020121600.0,
+  "cfo": -32815130624.0,
+  "cash": 61111025664.0,
+  "total_debt": 114345852928.0,
+  "book_value_per_share": 167.033,
+  "current_ratio": 5.197
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5405188966.0,
  "statements": [

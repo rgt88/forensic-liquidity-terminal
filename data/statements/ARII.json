@@ -1,7 +1,19 @@
 {
  "ticker": "ARII",
  "source": "yfinance:ARII.JK",
- "fetched_at": "2026-12-27T12:39:29+00:00",
+ "fetched_at": "2026-12-27T16:02:35+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 420944992.0,
+  "net_income_parent": 17241000.0,
+  "ebitda": 66509000.0,
+  "cfo": 24273000.0,
+  "cash": 17559000.0,
+  "total_debt": 92478000.0,
+  "book_value_per_share": 0.024,
+  "current_ratio": 0.813
+ },
  "statement_currency": "USD",
  "shares_outstanding": 3750000000.0,
  "statements": [

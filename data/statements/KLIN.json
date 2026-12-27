@@ -1,11 +1,23 @@
 {
  "ticker": "KLIN",
  "source": "yfinance:KLIN.JK",
- "fetched_at": "2026-12-27T12:54:48+00:00",
+ "fetched_at": "2026-12-27T15:45:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 4279218176.0,
+  "net_income_parent": -3647873280.0,
+  "ebitda": -1966350976.0,
+  "cfo": -125462848.0,
+  "cash": 84508056.0,
+  "total_debt": 484894080.0,
+  "book_value_per_share": 20.986,
+  "current_ratio": 14.831
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1307530330.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

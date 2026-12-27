@@ -1,11 +1,23 @@
 {
  "ticker": "KRYA",
  "source": "yfinance:KRYA.JK",
- "fetched_at": "2026-12-27T12:39:27+00:00",
+ "fetched_at": "2026-12-27T15:39:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 35462758400.0,
+  "net_income_parent": -8340144128.0,
+  "ebitda": -7370631680.0,
+  "cfo": 42963005440.0,
+  "cash": 492952288.0,
+  "total_debt": 46190198784.0,
+  "book_value_per_share": 15.075,
+  "current_ratio": 1.229
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1663943474.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

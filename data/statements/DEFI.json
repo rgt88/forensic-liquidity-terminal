@@ -1,11 +1,23 @@
 {
  "ticker": "DEFI",
  "source": "yfinance:DEFI.JK",
- "fetched_at": "2026-12-27T12:37:33+00:00",
+ "fetched_at": "2026-12-27T15:39:05+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4247182592.0,
+  "net_income_parent": -27889121280.0,
+  "ebitda": -6654311424.0,
+  "cfo": -3325707008.0,
+  "cash": 697311104.0,
+  "total_debt": 1464570624.0,
+  "book_value_per_share": 34.783,
+  "current_ratio": 4.45
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 676000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

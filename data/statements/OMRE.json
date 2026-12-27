@@ -1,7 +1,19 @@
 {
  "ticker": "OMRE",
  "source": "yfinance:OMRE.JK",
- "fetched_at": "2026-12-27T12:54:37+00:00",
+ "fetched_at": "2026-12-27T16:14:44+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": -16118233088.0,
+  "net_income_parent": -181942943744.0,
+  "ebitda": -181159411712.0,
+  "cfo": -114496954368.0,
+  "cash": 15848513536.0,
+  "total_debt": 236898140160.0,
+  "book_value_per_share": 1080.164,
+  "current_ratio": 0.109
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2450211000.0,
  "statements": [

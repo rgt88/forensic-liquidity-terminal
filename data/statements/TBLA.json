@@ -1,7 +1,19 @@
 {
  "ticker": "TBLA",
  "source": "yfinance:TBLA.JK",
- "fetched_at": "2026-12-27T12:41:00+00:00",
+ "fetched_at": "2026-12-27T16:03:34+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 25675576639488.0,
+  "net_income_parent": 861860986880.0,
+  "ebitda": 4059149893632.0,
+  "cfo": 889667977216.0,
+  "cash": 553810984960.0,
+  "total_debt": 18869173354496.0,
+  "book_value_per_share": 1577.258,
+  "current_ratio": 1.183
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6004151372.0,
  "statements": [

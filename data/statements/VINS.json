@@ -1,11 +1,23 @@
 {
  "ticker": "VINS",
  "source": "yfinance:VINS.JK",
- "fetched_at": "2026-12-27T12:45:43+00:00",
+ "fetched_at": "2026-12-27T15:42:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 170392764416.0,
+  "net_income_parent": 19549706240.0,
+  "ebitda": 19983230976.0,
+  "cfo": -1514819200.0,
+  "cash": 34546839552.0,
+  "total_debt": 1072203456.0,
+  "book_value_per_share": 153.146,
+  "current_ratio": 1.215
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1460573616.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

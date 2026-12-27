@@ -1,7 +1,19 @@
 {
  "ticker": "LPCK",
  "source": "yfinance:LPCK.JK",
- "fetched_at": "2026-12-27T12:47:59+00:00",
+ "fetched_at": "2026-12-27T16:08:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3427028959232.0,
+  "net_income_parent": 91842002944.0,
+  "ebitda": 223485001728.0,
+  "cfo": -198965002240.0,
+  "cash": 467610992640.0,
+  "total_debt": 767322030080.0,
+  "book_value_per_share": 1325.532,
+  "current_ratio": 3.077
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5134685692.0,
  "statements": [

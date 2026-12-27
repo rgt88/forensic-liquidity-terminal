@@ -1,7 +1,19 @@
 {
  "ticker": "BEBS",
  "source": "yfinance:BEBS.JK",
- "fetched_at": "2026-12-27T12:55:49+00:00",
+ "fetched_at": "2026-12-27T16:15:47+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2024-09-30",
+  "revenue": 90156482560.0,
+  "net_income_parent": -37607305216.0,
+  "ebitda": -32305960960.0,
+  "cfo": -174232453120.0,
+  "cash": 1845777024.0,
+  "total_debt": 3804470016.0,
+  "book_value_per_share": 17.95,
+  "current_ratio": 0.747
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 45000000000.0,
  "statements": [

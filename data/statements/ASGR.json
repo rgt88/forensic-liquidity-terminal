@@ -1,7 +1,19 @@
 {
  "ticker": "ASGR",
  "source": "yfinance:ASGR.JK",
- "fetched_at": "2026-12-27T12:30:07+00:00",
+ "fetched_at": "2026-12-27T15:52:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3083855986688.0,
+  "net_income_parent": 297943007232.0,
+  "ebitda": 447696994304.0,
+  "cfo": 392870985728.0,
+  "cash": 1803142955008.0,
+  "total_debt": 22751000576.0,
+  "book_value_per_share": 1494.773,
+  "current_ratio": 2.544
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1348780500.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "UNIC",
  "source": "yfinance:UNIC.JK",
- "fetched_at": "2026-12-27T12:44:37+00:00",
+ "fetched_at": "2026-12-27T16:06:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 402438240.0,
+  "net_income_parent": 58359108.0,
+  "ebitda": 70521144.0,
+  "cfo": 97832952.0,
+  "cash": 207788448.0,
+  "total_debt": 5686051.0,
+  "book_value_per_share": 0.849,
+  "current_ratio": 9.661
+ },
  "statement_currency": "USD",
  "shares_outstanding": 383331363.0,
  "statements": [

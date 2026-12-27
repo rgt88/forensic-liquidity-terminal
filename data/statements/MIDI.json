@@ -1,7 +1,19 @@
 {
  "ticker": "MIDI",
  "source": "yfinance:MIDI.JK",
- "fetched_at": "2026-12-27T12:32:17+00:00",
+ "fetched_at": "2026-12-27T15:56:25+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 22043506507776.0,
+  "net_income_parent": 907206983680.0,
+  "ebitda": 1644142002176.0,
+  "cfo": 1597908975616.0,
+  "cash": 320564985856.0,
+  "total_debt": 680770011136.0,
+  "book_value_per_share": 145.094,
+  "current_ratio": 1.004
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 33435294800.0,
  "statements": [

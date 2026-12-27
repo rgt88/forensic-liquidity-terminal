@@ -1,11 +1,23 @@
 {
  "ticker": "PEVE",
  "source": "yfinance:PEVE.JK",
- "fetched_at": "2026-12-27T12:48:11+00:00",
+ "fetched_at": "2026-12-27T15:43:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3780177559552.0,
+  "net_income_parent": 58119086080.0,
+  "ebitda": 98577948672.0,
+  "cfo": -91199201280.0,
+  "cash": 15126199296.0,
+  "total_debt": 448060424192.0,
+  "book_value_per_share": 222.569,
+  "current_ratio": 1.35
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1765625000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

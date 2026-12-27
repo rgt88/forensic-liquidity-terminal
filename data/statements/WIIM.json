@@ -1,7 +1,19 @@
 {
  "ticker": "WIIM",
  "source": "yfinance:WIIM.JK",
- "fetched_at": "2026-12-27T12:32:46+00:00",
+ "fetched_at": "2026-12-27T15:56:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4037623939072.0,
+  "net_income_parent": 630040428544.0,
+  "ebitda": 896118685696.0,
+  "cfo": 552941649920.0,
+  "cash": 351498534912.0,
+  "total_debt": 201967091712.0,
+  "book_value_per_share": 1190.373,
+  "current_ratio": 2.56
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2086903760.0,
  "statements": [

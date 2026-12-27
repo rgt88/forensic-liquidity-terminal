@@ -1,11 +1,23 @@
 {
  "ticker": "DADA",
  "source": "yfinance:DADA.JK",
- "fetched_at": "2026-12-27T12:38:08+00:00",
+ "fetched_at": "2026-12-27T15:39:23+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 63039442944.0,
+  "net_income_parent": 10888417280.0,
+  "ebitda": 17072475136.0,
+  "cfo": 4177129216.0,
+  "cash": 22962018304.0,
+  "total_debt": 100790304768.0,
+  "book_value_per_share": 48.871,
+  "current_ratio": 0.999
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7431530800.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

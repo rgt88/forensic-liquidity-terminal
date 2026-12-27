@@ -1,7 +1,19 @@
 {
  "ticker": "DKFT",
  "source": "yfinance:DKFT.JK",
- "fetched_at": "2026-12-27T13:01:41+00:00",
+ "fetched_at": "2026-12-27T15:53:54+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1791142395904.0,
+  "net_income_parent": 679489306624.0,
+  "ebitda": 788917780480.0,
+  "cfo": 632688803840.0,
+  "cash": 800658227200.0,
+  "total_debt": 520722350080.0,
+  "book_value_per_share": 261.32,
+  "current_ratio": 2.148
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5513485875.0,
  "statements": [

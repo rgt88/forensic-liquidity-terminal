@@ -1,7 +1,19 @@
 {
  "ticker": "CSRA",
  "source": "yfinance:CSRA.JK",
- "fetched_at": "2026-12-27T12:45:16+00:00",
+ "fetched_at": "2026-12-27T16:06:42+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2626380365824.0,
+  "net_income_parent": 360945221632.0,
+  "ebitda": 666547060736.0,
+  "cfo": 415877496832.0,
+  "cash": 169125281792.0,
+  "total_debt": 711283638272.0,
+  "book_value_per_share": 906.906,
+  "current_ratio": 2.115
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2050000000.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "SPMA",
  "source": "yfinance:SPMA.JK",
- "fetched_at": "2026-12-27T12:51:35+00:00",
+ "fetched_at": "2026-12-27T16:11:59+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2950009978880.0,
+  "net_income_parent": 101175156736.0,
+  "ebitda": 344061444096.0,
+  "cfo": 595484540928.0,
+  "cash": 108288696320.0,
+  "total_debt": 1045815754752.0,
+  "book_value_per_share": 478.922,
+  "current_ratio": 1.708
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5330410085.0,
  "statements": [

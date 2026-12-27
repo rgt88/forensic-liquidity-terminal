@@ -1,7 +1,19 @@
 {
  "ticker": "SFAN",
  "source": "yfinance:SFAN.JK",
- "fetched_at": "2026-12-27T12:47:54+00:00",
+ "fetched_at": "2026-12-27T16:08:54+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 7577775616.0,
+  "net_income_parent": -19067129856.0,
+  "ebitda": -30693865472.0,
+  "cfo": -29342699520.0,
+  "cash": 52774821888.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 92.562,
+  "current_ratio": 4.064
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1359934021.0,
  "statements": [

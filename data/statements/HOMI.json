@@ -1,7 +1,19 @@
 {
  "ticker": "HOMI",
  "source": "yfinance:HOMI.JK",
- "fetched_at": "2026-12-27T12:54:52+00:00",
+ "fetched_at": "2026-12-27T16:14:54+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 17383815168.0,
+  "net_income_parent": -194051728.0,
+  "ebitda": 1422414464.0,
+  "cfo": 4766360576.0,
+  "cash": 1278663296.0,
+  "total_debt": 11119949824.0,
+  "book_value_per_share": 84.21,
+  "current_ratio": 2.235
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1575000000.0,
  "statements": [

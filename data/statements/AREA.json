@@ -1,11 +1,23 @@
 {
  "ticker": "AREA",
  "source": "yfinance:AREA.JK",
- "fetched_at": "2026-12-27T12:35:02+00:00",
+ "fetched_at": "2026-12-27T15:37:53+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 75922866176.0,
+  "net_income_parent": 111896728.0,
+  "ebitda": 16245065728.0,
+  "cfo": 62497996800.0,
+  "cash": 72320270336.0,
+  "total_debt": 17999157248.0,
+  "book_value_per_share": 94.025,
+  "current_ratio": 1.84
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2539601000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

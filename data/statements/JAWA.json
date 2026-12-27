@@ -1,7 +1,19 @@
 {
  "ticker": "JAWA",
  "source": "yfinance:JAWA.JK",
- "fetched_at": "2026-12-27T12:41:27+00:00",
+ "fetched_at": "2026-12-27T16:03:52+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1718241984512.0,
+  "net_income_parent": 9206254592.0,
+  "ebitda": 367610691584.0,
+  "cfo": 134496870400.0,
+  "cash": 6004440064.0,
+  "total_debt": 2391910121472.0,
+  "book_value_per_share": 88.317,
+  "current_ratio": 0.83
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 16232951842.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "ULTJ",
  "source": "yfinance:ULTJ.JK",
- "fetched_at": "2026-12-27T13:01:37+00:00",
+ "fetched_at": "2026-12-27T15:53:44+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 10709359394816.0,
+  "net_income_parent": 1822982012928.0,
+  "ebitda": 2485528035328.0,
+  "cfo": 1725221044224.0,
+  "cash": 2573393985536.0,
+  "total_debt": 37462999040.0,
+  "book_value_per_share": 799.096,
+  "current_ratio": 6.361
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10398175200.0,
  "statements": [

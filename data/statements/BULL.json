@@ -1,7 +1,19 @@
 {
  "ticker": "BULL",
  "source": "yfinance:BULL.JK",
- "fetched_at": "2026-12-27T12:59:47+00:00",
+ "fetched_at": "2026-12-27T15:50:35+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 221270912.0,
+  "net_income_parent": 91642800.0,
+  "ebitda": 114558576.0,
+  "cfo": 43317040.0,
+  "cash": 14462745.0,
+  "total_debt": 217124832.0,
+  "book_value_per_share": 0.018,
+  "current_ratio": 0.953
+ },
  "statement_currency": "USD",
  "shares_outstanding": 15494436593.0,
  "statements": [

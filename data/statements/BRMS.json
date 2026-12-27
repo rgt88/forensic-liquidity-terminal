@@ -1,7 +1,19 @@
 {
  "ticker": "BRMS",
  "source": "yfinance:BRMS.JK",
- "fetched_at": "2026-12-27T12:58:26+00:00",
+ "fetched_at": "2026-12-27T15:48:51+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 233357984.0,
+  "net_income_parent": 36039548.0,
+  "ebitda": 83203392.0,
+  "cfo": 42544696.0,
+  "cash": 30643104.0,
+  "total_debt": 307811360.0,
+  "book_value_per_share": 0.009,
+  "current_ratio": 2.705
+ },
  "statement_currency": "USD",
  "shares_outstanding": 25570150644.0,
  "statements": [

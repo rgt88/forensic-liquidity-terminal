@@ -1,7 +1,19 @@
 {
  "ticker": "IPOL",
  "source": "yfinance:IPOL.JK",
- "fetched_at": "2026-12-27T12:53:15+00:00",
+ "fetched_at": "2026-12-27T16:13:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 277397248.0,
+  "net_income_parent": 2187694.0,
+  "ebitda": 30083110.0,
+  "cfo": 9795032.0,
+  "cash": 14280286.0,
+  "total_debt": 164196208.0,
+  "book_value_per_share": 0.027,
+  "current_ratio": 1.256
+ },
  "statement_currency": "USD",
  "shares_outstanding": 6443379509.0,
  "statements": [

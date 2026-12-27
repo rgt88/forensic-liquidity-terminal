@@ -1,11 +1,23 @@
 {
  "ticker": "PAMG",
  "source": "yfinance:PAMG.JK",
- "fetched_at": "2026-12-27T12:47:15+00:00",
+ "fetched_at": "2026-12-27T15:43:12+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 45770801152.0,
+  "net_income_parent": -2548169216.0,
+  "ebitda": 9293399040.0,
+  "cfo": -7447605760.0,
+  "cash": 2100798976.0,
+  "total_debt": 127549497344.0,
+  "book_value_per_share": 136.693,
+  "current_ratio": 0.701
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3125000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

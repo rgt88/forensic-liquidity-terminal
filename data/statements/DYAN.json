@@ -1,7 +1,19 @@
 {
  "ticker": "DYAN",
  "source": "yfinance:DYAN.JK",
- "fetched_at": "2026-12-27T12:43:29+00:00",
+ "fetched_at": "2026-12-27T16:05:19+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1245648125952.0,
+  "net_income_parent": 23391975424.0,
+  "ebitda": 122532593664.0,
+  "cfo": 107589345280.0,
+  "cash": 280800493568.0,
+  "total_debt": 211328827392.0,
+  "book_value_per_share": 172.676,
+  "current_ratio": 1.729
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4272964279.0,
  "statements": [

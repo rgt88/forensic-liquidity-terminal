@@ -1,7 +1,19 @@
 {
  "ticker": "TLDN",
  "source": "yfinance:TLDN.JK",
- "fetched_at": "2026-12-27T12:42:25+00:00",
+ "fetched_at": "2026-12-27T16:04:29+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5959125565440.0,
+  "net_income_parent": 1152545456128.0,
+  "ebitda": 1845744107520.0,
+  "cfo": 1235686653952.0,
+  "cash": 514624552960.0,
+  "total_debt": 757234794496.0,
+  "book_value_per_share": 310.755,
+  "current_ratio": 1.448
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 12946530200.0,
  "statements": [

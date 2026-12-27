@@ -1,7 +1,19 @@
 {
  "ticker": "IMAS",
  "source": "yfinance:IMAS.JK",
- "fetched_at": "2026-12-27T12:49:14+00:00",
+ "fetched_at": "2026-12-27T16:10:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 35277313671168.0,
+  "net_income_parent": -110078001152.0,
+  "ebitda": 5416623800320.0,
+  "cfo": -3134383980544.0,
+  "cash": 3163631124480.0,
+  "total_debt": 57768471953408.0,
+  "book_value_per_share": 3451.547,
+  "current_ratio": 0.903
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3994291039.0,
  "statements": [

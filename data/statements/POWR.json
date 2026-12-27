@@ -1,7 +1,19 @@
 {
  "ticker": "POWR",
  "source": "yfinance:POWR.JK",
- "fetched_at": "2026-12-27T12:31:23+00:00",
+ "fetched_at": "2026-12-27T15:55:25+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 568916544.0,
+  "net_income_parent": 85672000.0,
+  "ebitda": 187264928.0,
+  "cfo": 162871072.0,
+  "cash": 344870240.0,
+  "total_debt": 344507488.0,
+  "book_value_per_share": 0.047,
+  "current_ratio": 7.228
+ },
  "statement_currency": "USD",
  "shares_outstanding": 16080364100.0,
  "statements": [

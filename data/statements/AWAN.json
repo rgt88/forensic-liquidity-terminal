@@ -1,11 +1,23 @@
 {
  "ticker": "AWAN",
  "source": "yfinance:AWAN.JK",
- "fetched_at": "2026-12-27T12:50:44+00:00",
+ "fetched_at": "2026-12-27T15:44:33+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 54951596032.0,
+  "net_income_parent": -9722792960.0,
+  "ebitda": 288987136.0,
+  "cfo": 9315110912.0,
+  "cash": 6000996352.0,
+  "total_debt": 11519477760.0,
+  "book_value_per_share": 21.341,
+  "current_ratio": 2.672
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3435000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

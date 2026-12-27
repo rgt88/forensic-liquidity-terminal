@@ -1,7 +1,19 @@
 {
  "ticker": "TPMA",
  "source": "yfinance:TPMA.JK",
- "fetched_at": "2026-12-27T12:41:14+00:00",
+ "fetched_at": "2026-12-27T16:03:39+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 124692800.0,
+  "net_income_parent": 7034822.0,
+  "ebitda": 42759176.0,
+  "cfo": 28447654.0,
+  "cash": 12632287.0,
+  "total_debt": 118818328.0,
+  "book_value_per_share": 0.036,
+  "current_ratio": 0.93
+ },
  "statement_currency": "USD",
  "shares_outstanding": 3496480134.0,
  "statements": [

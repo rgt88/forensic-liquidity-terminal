@@ -1,7 +1,17 @@
 {
  "ticker": "ARTO",
  "source": "yfinance:ARTO.JK",
- "fetched_at": "2026-12-27T13:01:45+00:00",
+ "fetched_at": "2026-12-27T15:54:04+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2467075981312.0,
+  "net_income_parent": 375178985472.0,
+  "cfo": -1459364036608.0,
+  "cash": 2179902996480.0,
+  "total_debt": 3005430104064.0,
+  "book_value_per_share": 659.301
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 13861330900.0,
  "statements": [

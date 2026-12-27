@@ -1,11 +1,23 @@
 {
  "ticker": "TNCA",
  "source": "yfinance:TNCA.JK",
- "fetched_at": "2026-12-27T12:38:25+00:00",
+ "fetched_at": "2026-12-27T15:39:28+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 85641224192.0,
+  "net_income_parent": -1547219072.0,
+  "ebitda": -1266950912.0,
+  "cfo": -3143744256.0,
+  "cash": 1288478336.0,
+  "total_debt": 632106112.0,
+  "book_value_per_share": 101.291,
+  "current_ratio": 1.995
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 421640000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

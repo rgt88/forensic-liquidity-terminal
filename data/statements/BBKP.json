@@ -1,7 +1,17 @@
 {
  "ticker": "BBKP",
  "source": "yfinance:BBKP.JK",
- "fetched_at": "2026-12-27T12:35:04+00:00",
+ "fetched_at": "2026-12-27T15:59:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 973898973184.0,
+  "net_income_parent": -342786015232.0,
+  "cfo": -35000999936.0,
+  "cash": 14878235426816.0,
+  "total_debt": 29207740547072.0,
+  "book_value_per_share": 43.047
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 187866201892.0,
  "statements": [

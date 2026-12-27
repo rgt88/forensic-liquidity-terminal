@@ -1,7 +1,19 @@
 {
  "ticker": "SIMP",
  "source": "yfinance:SIMP.JK",
- "fetched_at": "2026-12-27T12:32:06+00:00",
+ "fetched_at": "2026-12-27T15:56:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 21780882259968.0,
+  "net_income_parent": 2702882111488.0,
+  "ebitda": 6559413829632.0,
+  "cfo": 2665372975104.0,
+  "cash": 9294886993920.0,
+  "total_debt": 8965823922176.0,
+  "book_value_per_share": 1425.121,
+  "current_ratio": 1.652
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 15501310000.0,
  "statements": [

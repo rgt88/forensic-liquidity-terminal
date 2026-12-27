@@ -1,7 +1,19 @@
 {
  "ticker": "SULI",
  "source": "yfinance:SULI.JK",
- "fetched_at": "2026-12-27T12:46:29+00:00",
+ "fetched_at": "2026-12-27T16:07:54+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 14925433.0,
+  "net_income_parent": -3691674.0,
+  "ebitda": -2394292.0,
+  "cfo": -1683946.0,
+  "cash": 332084.0,
+  "total_debt": 7111042.0,
+  "book_value_per_share": 0.002,
+  "current_ratio": 0.249
+ },
  "statement_currency": "USD",
  "shares_outstanding": 1236022311.0,
  "statements": [

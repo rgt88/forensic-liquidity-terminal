@@ -1,7 +1,19 @@
 {
  "ticker": "BMTR",
  "source": "yfinance:BMTR.JK",
- "fetched_at": "2026-12-27T12:34:00+00:00",
+ "fetched_at": "2026-12-27T15:58:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 8424091811840.0,
+  "net_income_parent": 456943009792.0,
+  "ebitda": 1888758005760.0,
+  "cfo": 1209543032832.0,
+  "cash": 2342090964992.0,
+  "total_debt": 5387023024128.0,
+  "book_value_per_share": 969.944,
+  "current_ratio": 4.047
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 16352512086.0,
  "statements": [

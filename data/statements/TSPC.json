@@ -1,7 +1,19 @@
 {
  "ticker": "TSPC",
  "source": "yfinance:TSPC.JK",
- "fetched_at": "2026-12-27T12:34:51+00:00",
+ "fetched_at": "2026-12-27T15:59:05+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 14866795462656.0,
+  "net_income_parent": 1320968912896.0,
+  "ebitda": 1807941763072.0,
+  "cfo": 925867442176.0,
+  "cash": 4966605914112.0,
+  "total_debt": 1323780538368.0,
+  "book_value_per_share": 2220.666,
+  "current_ratio": 2.947
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4509864300.0,
  "statements": [

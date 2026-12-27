@@ -1,7 +1,19 @@
 {
  "ticker": "CMPP",
  "source": "yfinance:CMPP.JK",
- "fetched_at": "2026-12-27T12:56:04+00:00",
+ "fetched_at": "2026-12-27T16:15:59+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 7628596969472.0,
+  "net_income_parent": -2049573519360.0,
+  "ebitda": 40480432128.0,
+  "cfo": 729495764992.0,
+  "cash": 29109069824.0,
+  "total_debt": 5220452532224.0,
+  "book_value_per_share": -1494.252,
+  "current_ratio": 0.052
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10685124441.0,
  "statements": [

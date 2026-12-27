@@ -1,7 +1,19 @@
 {
  "ticker": "CAMP",
  "source": "yfinance:CAMP.JK",
- "fetched_at": "2026-12-27T12:49:10+00:00",
+ "fetched_at": "2026-12-27T16:09:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1199175630848.0,
+  "net_income_parent": 74677731328.0,
+  "ebitda": 154284523520.0,
+  "cfo": 157920215040.0,
+  "cash": 240264101888.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 179.023,
+  "current_ratio": 5.723
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5885000000.0,
  "statements": [

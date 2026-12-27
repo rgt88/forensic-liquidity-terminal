@@ -1,7 +1,19 @@
 {
  "ticker": "ASRI",
  "source": "yfinance:ASRI.JK",
- "fetched_at": "2026-12-27T12:37:44+00:00",
+ "fetched_at": "2026-12-27T16:01:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3372809715712.0,
+  "net_income_parent": 411028881408.0,
+  "ebitda": 1297869307904.0,
+  "cfo": 918738173952.0,
+  "cash": 700014854144.0,
+  "total_debt": 5862757761024.0,
+  "book_value_per_share": 590.605,
+  "current_ratio": 0.731
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 19649411888.0,
  "statements": [

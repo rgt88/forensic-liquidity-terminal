@@ -1,7 +1,19 @@
 {
  "ticker": "DILD",
  "source": "yfinance:DILD.JK",
- "fetched_at": "2026-12-27T12:38:41+00:00",
+ "fetched_at": "2026-12-27T16:01:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2259929530368.0,
+  "net_income_parent": 59657015296.0,
+  "ebitda": 729490849792.0,
+  "cfo": 627773210624.0,
+  "cash": 709758484480.0,
+  "total_debt": 2936242700288.0,
+  "book_value_per_share": 546.182,
+  "current_ratio": 1.192
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10365854185.0,
  "statements": [

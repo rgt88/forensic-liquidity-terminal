@@ -1,7 +1,19 @@
 {
  "ticker": "MSTI",
  "source": "yfinance:MSTI.JK",
- "fetched_at": "2026-12-27T12:33:48+00:00",
+ "fetched_at": "2026-12-27T15:58:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5403614117888.0,
+  "net_income_parent": 537097961472.0,
+  "ebitda": 706345566208.0,
+  "cfo": 588793708544.0,
+  "cash": 875435917312.0,
+  "total_debt": 135351738368.0,
+  "book_value_per_share": 720.679,
+  "current_ratio": 3.702
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3139416200.0,
  "statements": [

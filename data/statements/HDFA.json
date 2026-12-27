@@ -1,7 +1,18 @@
 {
  "ticker": "HDFA",
  "source": "yfinance:HDFA.JK",
- "fetched_at": "2026-12-27T12:44:39+00:00",
+ "fetched_at": "2026-12-27T16:06:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 33207334912.0,
+  "net_income_parent": -78253187072.0,
+  "cfo": 730973405184.0,
+  "cash": 94567497728.0,
+  "total_debt": 2325346254848.0,
+  "book_value_per_share": 75.23,
+  "current_ratio": 3.862
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6542445783.0,
  "statements": [

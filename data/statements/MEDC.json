@@ -1,7 +1,19 @@
 {
  "ticker": "MEDC",
  "source": "yfinance:MEDC.JK",
- "fetched_at": "2026-12-27T12:59:12+00:00",
+ "fetched_at": "2026-12-27T15:49:46+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2659082752.0,
+  "net_income_parent": 424778176.0,
+  "ebitda": 1319891456.0,
+  "cfo": 1113144832.0,
+  "cash": 1020504384.0,
+  "total_debt": 3909559808.0,
+  "book_value_per_share": 0.094,
+  "current_ratio": 1.655
+ },
  "statement_currency": "USD",
  "shares_outstanding": 24727012724.0,
  "statements": [

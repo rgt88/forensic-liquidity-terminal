@@ -1,7 +1,19 @@
 {
  "ticker": "ICBP",
  "source": "yfinance:ICBP.JK",
- "fetched_at": "2026-12-27T13:00:00+00:00",
+ "fetched_at": "2026-12-27T15:50:54+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 83029838004224.0,
+  "net_income_parent": 8282536148992.0,
+  "ebitda": 18298492157952.0,
+  "cfo": 12343255760896.0,
+  "cash": 33549610647552.0,
+  "total_debt": 50546052431872.0,
+  "book_value_per_share": 4744.568,
+  "current_ratio": 4.46
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 11661908000.0,
  "statements": [

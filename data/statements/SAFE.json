@@ -1,7 +1,19 @@
 {
  "ticker": "SAFE",
  "source": "yfinance:SAFE.JK",
- "fetched_at": "2026-12-27T12:40:38+00:00",
+ "fetched_at": "2026-12-27T16:03:19+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 218885505024.0,
+  "net_income_parent": 32396228608.0,
+  "ebitda": 88803663872.0,
+  "cfo": 56817733632.0,
+  "cash": 53401300992.0,
+  "total_debt": 594252352.0,
+  "book_value_per_share": 106.17,
+  "current_ratio": 0.837
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 821207512.0,
  "statements": [

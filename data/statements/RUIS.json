@@ -1,7 +1,19 @@
 {
  "ticker": "RUIS",
  "source": "yfinance:RUIS.JK",
- "fetched_at": "2026-12-27T12:50:04+00:00",
+ "fetched_at": "2026-12-27T16:10:47+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2075219984384.0,
+  "net_income_parent": 14991921152.0,
+  "ebitda": 138439950336.0,
+  "cfo": 12494938112.0,
+  "cash": 167530528768.0,
+  "total_debt": 535511269376.0,
+  "book_value_per_share": 738.901,
+  "current_ratio": 1.573
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 770000000.0,
  "statements": [

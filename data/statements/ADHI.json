@@ -1,7 +1,19 @@
 {
  "ticker": "ADHI",
  "source": "yfinance:ADHI.JK",
- "fetched_at": "2026-12-27T12:55:36+00:00",
+ "fetched_at": "2026-12-27T16:15:28+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 9385437822976.0,
+  "net_income_parent": -5391599009792.0,
+  "ebitda": -1126310084608.0,
+  "cfo": 1160671920128.0,
+  "cash": 862314233856.0,
+  "total_debt": 8081756913664.0,
+  "book_value_per_share": 342.65,
+  "current_ratio": 1.0
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 8407608979.0,
  "statements": [

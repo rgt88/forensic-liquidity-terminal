@@ -1,7 +1,19 @@
 {
  "ticker": "PBSA",
  "source": "yfinance:PBSA.JK",
- "fetched_at": "2026-12-27T12:41:25+00:00",
+ "fetched_at": "2026-12-27T16:03:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1752300519424.0,
+  "net_income_parent": 250299088896.0,
+  "ebitda": 288966639616.0,
+  "cfo": -75741184000.0,
+  "cash": 203625496576.0,
+  "total_debt": 113172856832.0,
+  "book_value_per_share": 137.01,
+  "current_ratio": 2.4
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6000000000.0,
  "statements": [

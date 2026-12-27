@@ -1,7 +1,19 @@
 {
  "ticker": "PBRX",
  "source": "yfinance:PBRX.JK",
- "fetched_at": "2026-12-27T12:41:55+00:00",
+ "fetched_at": "2026-12-27T16:04:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 296947840.0,
+  "net_income_parent": -72728376.0,
+  "ebitda": 7740585.0,
+  "cfo": 5898307.0,
+  "cash": 18097116.0,
+  "total_debt": 94329856.0,
+  "book_value_per_share": 0.004,
+  "current_ratio": 4.016
+ },
  "statement_currency": "USD",
  "shares_outstanding": 21482028246.0,
  "statements": [

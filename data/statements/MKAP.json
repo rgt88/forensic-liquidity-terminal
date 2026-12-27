@@ -1,7 +1,19 @@
 {
  "ticker": "MKAP",
  "source": "yfinance:MKAP.JK",
- "fetched_at": "2026-12-27T12:30:54+00:00",
+ "fetched_at": "2026-12-27T15:54:41+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 368437592064.0,
+  "net_income_parent": 26062307328.0,
+  "ebitda": 72359878656.0,
+  "cfo": 25532585984.0,
+  "cash": 38556282880.0,
+  "total_debt": 155971043328.0,
+  "book_value_per_share": 99.712,
+  "current_ratio": 1.832
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3250000000.0,
  "statements": [

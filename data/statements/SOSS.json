@@ -1,11 +1,23 @@
 {
  "ticker": "SOSS",
  "source": "yfinance:SOSS.JK",
- "fetched_at": "2026-12-27T12:45:07+00:00",
+ "fetched_at": "2026-12-27T15:42:33+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-03-31",
+  "revenue": 2365619699712.0,
+  "net_income_parent": -22899830784.0,
+  "ebitda": 4719546880.0,
+  "cfo": -486317391872.0,
+  "cash": 63830454272.0,
+  "total_debt": 126834450432.0,
+  "book_value_per_share": 639.096,
+  "current_ratio": 1.489
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1030922161.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

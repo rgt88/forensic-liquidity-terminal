@@ -1,7 +1,18 @@
 {
  "ticker": "BPFI",
  "source": "yfinance:BPFI.JK",
- "fetched_at": "2026-12-27T12:52:59+00:00",
+ "fetched_at": "2026-12-27T16:13:14+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 436703330304.0,
+  "net_income_parent": 116987797504.0,
+  "cfo": -995848093696.0,
+  "cash": 38830493696.0,
+  "total_debt": 2139039727616.0,
+  "book_value_per_share": 464.752,
+  "current_ratio": 48.451
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2673995362.0,
  "statements": [

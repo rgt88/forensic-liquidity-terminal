@@ -1,7 +1,19 @@
 {
  "ticker": "KONI",
  "source": "yfinance:KONI.JK",
- "fetched_at": "2026-12-27T12:43:16+00:00",
+ "fetched_at": "2026-12-27T16:05:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 328395718656.0,
+  "net_income_parent": 21475186688.0,
+  "ebitda": 28772794368.0,
+  "cfo": 20235313152.0,
+  "cash": 69806309376.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 597.972,
+  "current_ratio": 65.422
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 312000000.0,
  "statements": [

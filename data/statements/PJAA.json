@@ -1,7 +1,19 @@
 {
  "ticker": "PJAA",
  "source": "yfinance:PJAA.JK",
- "fetched_at": "2026-12-27T12:50:57+00:00",
+ "fetched_at": "2026-12-27T16:11:33+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1104453959680.0,
+  "net_income_parent": 146922995712.0,
+  "ebitda": 443585986560.0,
+  "cfo": 145442996224.0,
+  "cash": 335068004352.0,
+  "total_debt": 757671002112.0,
+  "book_value_per_share": 1140.235,
+  "current_ratio": 1.011
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1599999996.0,
  "statements": [

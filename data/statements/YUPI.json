@@ -1,7 +1,19 @@
 {
  "ticker": "YUPI",
  "source": "yfinance:YUPI.JK",
- "fetched_at": "2026-12-27T12:42:08+00:00",
+ "fetched_at": "2026-12-27T16:04:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 2968730992640.0,
+  "net_income_parent": 621334495232.0,
+  "ebitda": 952072404992.0,
+  "cfo": 629476360192.0,
+  "cash": 880531013632.0,
+  "total_debt": 772130865152.0,
+  "book_value_per_share": 203.648,
+  "current_ratio": 3.192
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 8544488700.0,
  "statements": [

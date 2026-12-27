@@ -1,7 +1,19 @@
 {
  "ticker": "DLTA",
  "source": "yfinance:DLTA.JK",
- "fetched_at": "2026-12-27T12:50:30+00:00",
+ "fetched_at": "2026-12-27T16:11:13+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 754926223360.0,
+  "net_income_parent": 155899527168.0,
+  "ebitda": 204807946240.0,
+  "cfo": 271716597760.0,
+  "cash": 620500221952.0,
+  "total_debt": 3706234880.0,
+  "book_value_per_share": 898.963,
+  "current_ratio": 2.372
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 800659050.0,
  "statements": [

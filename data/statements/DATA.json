@@ -1,7 +1,19 @@
 {
  "ticker": "DATA",
  "source": "yfinance:DATA.JK",
- "fetched_at": "2026-12-27T12:37:26+00:00",
+ "fetched_at": "2026-12-27T16:00:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 489985540096.0,
+  "net_income_parent": 124930113536.0,
+  "ebitda": 255268896768.0,
+  "cfo": 187925889024.0,
+  "cash": 31466166272.0,
+  "total_debt": 726306848768.0,
+  "book_value_per_share": 322.354,
+  "current_ratio": 0.902
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1375000000.0,
  "statements": [

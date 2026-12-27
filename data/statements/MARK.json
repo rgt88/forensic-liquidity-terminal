@@ -1,7 +1,19 @@
 {
  "ticker": "MARK",
  "source": "yfinance:MARK.JK",
- "fetched_at": "2026-12-27T12:30:22+00:00",
+ "fetched_at": "2026-12-27T15:53:51+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1123866640384.0,
+  "net_income_parent": 370098503680.0,
+  "ebitda": 483030990848.0,
+  "cfo": 271238234112.0,
+  "cash": 29134721024.0,
+  "total_debt": 52843282432.0,
+  "book_value_per_share": 242.685,
+  "current_ratio": 3.89
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3800000310.0,
  "statements": [

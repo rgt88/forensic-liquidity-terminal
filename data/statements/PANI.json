@@ -1,7 +1,19 @@
 {
  "ticker": "PANI",
  "source": "yfinance:PANI.JK",
- "fetched_at": "2026-12-27T13:00:43+00:00",
+ "fetched_at": "2026-12-27T15:51:55+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4902584582144.0,
+  "net_income_parent": 2297883787264.0,
+  "ebitda": 2743589666816.0,
+  "cfo": -89956057088.0,
+  "cash": 4485388697600.0,
+  "total_debt": 407268196352.0,
+  "book_value_per_share": 1615.198,
+  "current_ratio": 2.354
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 18189502198.0,
  "statements": [

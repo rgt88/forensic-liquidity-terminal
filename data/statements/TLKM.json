@@ -1,7 +1,19 @@
 {
  "ticker": "TLKM",
  "source": "yfinance:TLKM.JK",
- "fetched_at": "2026-12-27T12:58:33+00:00",
+ "fetched_at": "2026-12-27T15:48:59+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 150627002875904.0,
+  "net_income_parent": 17229000212480.0,
+  "ebitda": 62779000094720.0,
+  "cfo": 62244998086656.0,
+  "cash": 35816998961152.0,
+  "total_debt": 79048998912000.0,
+  "book_value_per_share": 1241.989,
+  "current_ratio": 0.81
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 97951817264.0,
  "statements": [

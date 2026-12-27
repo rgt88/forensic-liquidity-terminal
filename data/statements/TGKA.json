@@ -1,7 +1,19 @@
 {
  "ticker": "TGKA",
  "source": "yfinance:TGKA.JK",
- "fetched_at": "2026-12-27T12:52:56+00:00",
+ "fetched_at": "2026-12-27T16:13:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 14187089625088.0,
+  "net_income_parent": 435818987520.0,
+  "ebitda": 436310999040.0,
+  "cfo": 658910019584.0,
+  "cash": 964967989248.0,
+  "total_debt": 158750998528.0,
+  "book_value_per_share": 2561.253,
+  "current_ratio": 1.979
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 918492750.0,
  "statements": [

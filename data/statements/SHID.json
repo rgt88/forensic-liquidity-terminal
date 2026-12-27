@@ -1,7 +1,19 @@
 {
  "ticker": "SHID",
  "source": "yfinance:SHID.JK",
- "fetched_at": "2026-12-27T12:38:10+00:00",
+ "fetched_at": "2026-12-27T16:01:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 131465199616.0,
+  "net_income_parent": 7726078464.0,
+  "ebitda": 23453812736.0,
+  "cfo": 30816006144.0,
+  "cash": 4233818112.0,
+  "total_debt": 394711760896.0,
+  "book_value_per_share": 623.978,
+  "current_ratio": 2.655
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1119326168.0,
  "statements": [

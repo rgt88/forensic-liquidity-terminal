@@ -1,11 +1,23 @@
 {
  "ticker": "JMAS",
  "source": "yfinance:JMAS.JK",
- "fetched_at": "2026-12-27T12:56:53+00:00",
+ "fetched_at": "2026-12-27T15:47:18+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 65883070464.0,
+  "net_income_parent": -3585640960.0,
+  "ebitda": -3735382016.0,
+  "cfo": 3910318080.0,
+  "cash": 21388683264.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 121.377,
+  "current_ratio": 1.591
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1000000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

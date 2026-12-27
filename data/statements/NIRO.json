@@ -1,7 +1,19 @@
 {
  "ticker": "NIRO",
  "source": "yfinance:NIRO.JK",
- "fetched_at": "2026-12-27T12:53:35+00:00",
+ "fetched_at": "2026-12-27T16:13:49+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 1606164021248.0,
+  "net_income_parent": -209700306944.0,
+  "ebitda": 772775739392.0,
+  "cfo": 89913597952.0,
+  "cash": 1648377200640.0,
+  "total_debt": 8285533503488.0,
+  "book_value_per_share": 72.313,
+  "current_ratio": 0.698
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 22198871804.0,
  "statements": [

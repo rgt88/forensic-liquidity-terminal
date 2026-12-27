@@ -1,7 +1,19 @@
 {
  "ticker": "BESS",
  "source": "yfinance:BESS.JK",
- "fetched_at": "2026-12-27T12:48:28+00:00",
+ "fetched_at": "2026-12-27T16:09:24+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 296913993728.0,
+  "net_income_parent": 4896289792.0,
+  "ebitda": 42032943104.0,
+  "cfo": 18673094656.0,
+  "cash": 137383477248.0,
+  "total_debt": 6838695936.0,
+  "book_value_per_share": 188.414,
+  "current_ratio": 10.598
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3440455528.0,
  "statements": [

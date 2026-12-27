@@ -1,7 +1,19 @@
 {
  "ticker": "PSKT",
  "source": "yfinance:PSKT.JK",
- "fetched_at": "2026-12-27T12:33:46+00:00",
+ "fetched_at": "2026-12-27T15:58:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 52193034240.0,
+  "net_income_parent": -8037091840.0,
+  "ebitda": 3956376576.0,
+  "cfo": 4706436608.0,
+  "cash": 30891235328.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 30.783,
+  "current_ratio": 1.141
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10351231636.0,
  "statements": [

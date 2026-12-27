@@ -1,7 +1,19 @@
 {
  "ticker": "PDPP",
  "source": "yfinance:PDPP.JK",
- "fetched_at": "2026-12-27T12:48:03+00:00",
+ "fetched_at": "2026-12-27T16:09:04+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 704782925824.0,
+  "net_income_parent": 68122234880.0,
+  "ebitda": 133661523968.0,
+  "cfo": 47879340032.0,
+  "cash": 24789989376.0,
+  "total_debt": 179499925504.0,
+  "book_value_per_share": 159.121,
+  "current_ratio": 1.51
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3061341438.0,
  "statements": [

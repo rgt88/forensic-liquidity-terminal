@@ -1,7 +1,19 @@
 {
  "ticker": "APLN",
  "source": "yfinance:APLN.JK",
- "fetched_at": "2026-12-27T12:37:02+00:00",
+ "fetched_at": "2026-12-27T16:00:44+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5308759408640.0,
+  "net_income_parent": 387184230400.0,
+  "ebitda": 1321023569920.0,
+  "cfo": 1245712875520.0,
+  "cash": 1083916419072.0,
+  "total_debt": 5044225703936.0,
+  "book_value_per_share": 518.379,
+  "current_ratio": 2.036
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 22699326779.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "ADMG",
  "source": "yfinance:ADMG.JK",
- "fetched_at": "2026-12-27T12:49:32+00:00",
+ "fetched_at": "2026-12-27T16:10:19+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 179243744.0,
+  "net_income_parent": 719933.0,
+  "ebitda": 3122115.0,
+  "cfo": 7322245.0,
+  "cash": 29728204.0,
+  "total_debt": 162191.0,
+  "book_value_per_share": 0.03,
+  "current_ratio": 1.701
+ },
  "statement_currency": "USD",
  "shares_outstanding": 3889179559.0,
  "statements": [

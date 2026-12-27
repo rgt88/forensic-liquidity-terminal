@@ -1,7 +1,19 @@
 {
  "ticker": "DEPO",
  "source": "yfinance:DEPO.JK",
- "fetched_at": "2026-12-27T12:48:01+00:00",
+ "fetched_at": "2026-12-27T16:09:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2877853532160.0,
+  "net_income_parent": 85300215808.0,
+  "ebitda": 99784548352.0,
+  "cfo": 198742441984.0,
+  "cash": 331995840512.0,
+  "total_debt": 316016721920.0,
+  "book_value_per_share": 207.073,
+  "current_ratio": 1.666
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6790000000.0,
  "statements": [

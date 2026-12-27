@@ -1,7 +1,19 @@
 {
  "ticker": "PRIM",
  "source": "yfinance:PRIM.JK",
- "fetched_at": "2026-12-27T12:46:20+00:00",
+ "fetched_at": "2026-12-27T16:07:49+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 326630735872.0,
+  "net_income_parent": -23679932416.0,
+  "ebitda": 28671498240.0,
+  "cfo": 16642632704.0,
+  "cash": 24315355136.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 275.522,
+  "current_ratio": 2.213
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3378320205.0,
  "statements": [

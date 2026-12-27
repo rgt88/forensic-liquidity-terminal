@@ -1,7 +1,19 @@
 {
  "ticker": "BMSR",
  "source": "yfinance:BMSR.JK",
- "fetched_at": "2026-12-27T12:52:14+00:00",
+ "fetched_at": "2026-12-27T16:12:32+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3492045651968.0,
+  "net_income_parent": 108595494912.0,
+  "ebitda": 104007655424.0,
+  "cfo": 85409308672.0,
+  "cash": 582358794240.0,
+  "total_debt": 384851181568.0,
+  "book_value_per_share": 877.849,
+  "current_ratio": 1.813
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1159200024.0,
  "statements": [

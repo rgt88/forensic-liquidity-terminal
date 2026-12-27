@@ -1,7 +1,19 @@
 {
  "ticker": "SUNI",
  "source": "yfinance:SUNI.JK",
- "fetched_at": "2026-12-27T12:44:11+00:00",
+ "fetched_at": "2026-12-27T16:05:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 796168159232.0,
+  "net_income_parent": 164049092608.0,
+  "ebitda": 218822017024.0,
+  "cfo": 157249323008.0,
+  "cash": 139341316096.0,
+  "total_debt": 160205275136.0,
+  "book_value_per_share": 391.163,
+  "current_ratio": 4.181
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2406400000.0,
  "statements": [

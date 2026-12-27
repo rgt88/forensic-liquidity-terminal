@@ -1,7 +1,19 @@
 {
  "ticker": "UDNG",
  "source": "yfinance:UDNG.JK",
- "fetched_at": "2026-12-27T12:39:44+00:00",
+ "fetched_at": "2026-12-27T16:02:42+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 20569511936.0,
+  "net_income_parent": -7188675584.0,
+  "ebitda": -1329553024.0,
+  "cfo": 1078094336.0,
+  "cash": 5793888256.0,
+  "total_debt": 523666784.0,
+  "book_value_per_share": 27.538,
+  "current_ratio": 1.557
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1750040072.0,
  "statements": [

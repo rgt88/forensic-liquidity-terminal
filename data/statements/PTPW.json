@@ -1,11 +1,23 @@
 {
  "ticker": "PTPW",
  "source": "yfinance:PTPW.JK",
- "fetched_at": "2026-12-27T12:49:04+00:00",
+ "fetched_at": "2026-12-27T15:44:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 286102585344.0,
+  "net_income_parent": 29428152320.0,
+  "ebitda": 85913878528.0,
+  "cfo": 87481933824.0,
+  "cash": 107141111808.0,
+  "total_debt": 30404741120.0,
+  "book_value_per_share": 775.586,
+  "current_ratio": 6.402
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 878187500.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

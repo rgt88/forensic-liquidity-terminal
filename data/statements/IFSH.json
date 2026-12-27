@@ -1,7 +1,19 @@
 {
  "ticker": "IFSH",
  "source": "yfinance:IFSH.JK",
- "fetched_at": "2026-12-27T12:44:41+00:00",
+ "fetched_at": "2026-12-27T16:06:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1304315822080.0,
+  "net_income_parent": 50795397120.0,
+  "ebitda": 460189630464.0,
+  "cfo": 331283333120.0,
+  "cash": 317933879296.0,
+  "total_debt": 44865581056.0,
+  "book_value_per_share": 415.81,
+  "current_ratio": 3.972
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1923297400.0,
  "statements": [

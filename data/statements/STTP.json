@@ -1,7 +1,19 @@
 {
  "ticker": "STTP",
  "source": "yfinance:STTP.JK",
- "fetched_at": "2026-12-27T12:54:16+00:00",
+ "fetched_at": "2026-12-27T16:14:26+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5669834981376.0,
+  "net_income_parent": 1184068272128.0,
+  "ebitda": 1191711735808.0,
+  "cfo": 1347751772160.0,
+  "cash": 5757677338624.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 6248.094,
+  "current_ratio": 10.764
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1310000000.0,
  "statements": [

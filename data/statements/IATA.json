@@ -1,7 +1,19 @@
 {
  "ticker": "IATA",
  "source": "yfinance:IATA.JK",
- "fetched_at": "2026-12-27T12:30:05+00:00",
+ "fetched_at": "2026-12-27T15:52:55+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 79672392.0,
+  "net_income_parent": 1406148.0,
+  "ebitda": 10969648.0,
+  "cfo": 3184436.0,
+  "cash": 1454209.0,
+  "total_debt": 56837064.0,
+  "book_value_per_share": 0.004,
+  "current_ratio": 0.803
+ },
  "statement_currency": "USD",
  "shares_outstanding": 31275829981.0,
  "statements": [

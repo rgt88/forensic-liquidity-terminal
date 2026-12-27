@@ -1,7 +1,16 @@
 {
  "ticker": "BANK",
  "source": "yfinance:BANK.JK",
- "fetched_at": "2026-12-27T12:40:24+00:00",
+ "fetched_at": "2026-12-27T16:03:08+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 603339030528.0,
+  "net_income_parent": 69810003968.0,
+  "cash": 3891424919552.0,
+  "total_debt": 1027119972352.0,
+  "book_value_per_share": 329.193
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 14089731085.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "SLIS",
  "source": "yfinance:SLIS.JK",
- "fetched_at": "2026-12-27T12:40:33+00:00",
+ "fetched_at": "2026-12-27T16:03:13+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 213439217664.0,
+  "net_income_parent": -23422330880.0,
+  "ebitda": -18132361216.0,
+  "cfo": -19454939136.0,
+  "cash": 1540918144.0,
+  "total_debt": 47412359168.0,
+  "book_value_per_share": 128.132,
+  "current_ratio": 6.989
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2463367996.0,
  "statements": [

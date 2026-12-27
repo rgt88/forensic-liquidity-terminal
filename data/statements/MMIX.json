@@ -1,7 +1,19 @@
 {
  "ticker": "MMIX",
  "source": "yfinance:MMIX.JK",
- "fetched_at": "2026-12-27T12:30:24+00:00",
+ "fetched_at": "2026-12-27T15:53:59+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 200592424960.0,
+  "net_income_parent": 5709851136.0,
+  "ebitda": 113182228480.0,
+  "cfo": 2969723904.0,
+  "cash": 9721617408.0,
+  "total_debt": 11466422272.0,
+  "book_value_per_share": 39.292,
+  "current_ratio": 1.582
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4800425380.0,
  "statements": [

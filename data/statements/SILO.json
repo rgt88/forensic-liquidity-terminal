@@ -1,7 +1,19 @@
 {
  "ticker": "SILO",
  "source": "yfinance:SILO.JK",
- "fetched_at": "2026-12-27T13:02:41+00:00",
+ "fetched_at": "2026-12-27T15:58:39+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 13913855885312.0,
+  "net_income_parent": 1280052035584.0,
+  "ebitda": 2545725997056.0,
+  "cfo": 2498217115648.0,
+  "cash": 1582665957376.0,
+  "total_debt": 7605613232128.0,
+  "book_value_per_share": 818.556,
+  "current_ratio": 0.955
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 12989181905.0,
  "statements": [

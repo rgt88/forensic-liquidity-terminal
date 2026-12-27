@@ -1,7 +1,19 @@
 {
  "ticker": "PCAR",
  "source": "yfinance:PCAR.JK",
- "fetched_at": "2026-12-27T12:32:37+00:00",
+ "fetched_at": "2026-12-27T15:56:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 438164914176.0,
+  "net_income_parent": -2197281024.0,
+  "ebitda": -1788936960.0,
+  "cfo": -7688518656.0,
+  "cash": 4768902144.0,
+  "total_debt": 19585785856.0,
+  "book_value_per_share": 63.765,
+  "current_ratio": 3.705
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1166666700.0,
  "statements": [

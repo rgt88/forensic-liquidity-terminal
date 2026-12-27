@@ -1,7 +1,19 @@
 {
  "ticker": "DOID",
  "source": "yfinance:DOID.JK",
- "fetched_at": "2026-12-27T12:29:31+00:00",
+ "fetched_at": "2026-12-27T15:51:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1278618368.0,
+  "net_income_parent": -83699888.0,
+  "ebitda": 52601084.0,
+  "cfo": 114129624.0,
+  "cash": 95052632.0,
+  "total_debt": 978641024.0,
+  "book_value_per_share": 0.002,
+  "current_ratio": 0.952
+ },
  "statement_currency": "USD",
  "shares_outstanding": 7357169432.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "ARTA",
  "source": "yfinance:ARTA.JK",
- "fetched_at": "2026-12-27T12:49:57+00:00",
+ "fetched_at": "2026-12-27T16:10:44+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 70421643264.0,
+  "net_income_parent": -3320081152.0,
+  "ebitda": 6220344320.0,
+  "cfo": 6768627200.0,
+  "cash": 12961117184.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 320.855,
+  "current_ratio": 2.454
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 446674175.0,
  "statements": [

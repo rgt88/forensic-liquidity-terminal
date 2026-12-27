@@ -1,11 +1,23 @@
 {
  "ticker": "SATU",
  "source": "yfinance:SATU.JK",
- "fetched_at": "2026-12-27T12:52:18+00:00",
+ "fetched_at": "2026-12-27T15:45:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 33734242304.0,
+  "net_income_parent": -675439488.0,
+  "ebitda": 9471307776.0,
+  "cfo": 5234507776.0,
+  "cash": 2552784896.0,
+  "total_debt": 131452805120.0,
+  "book_value_per_share": 32.553,
+  "current_ratio": 1.104
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1375000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

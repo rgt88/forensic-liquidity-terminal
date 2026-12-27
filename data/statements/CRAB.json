@@ -1,11 +1,23 @@
 {
  "ticker": "CRAB",
  "source": "yfinance:CRAB.JK",
- "fetched_at": "2026-12-27T12:55:16+00:00",
+ "fetched_at": "2026-12-27T15:46:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 705469153280.0,
+  "net_income_parent": 15181140992.0,
+  "ebitda": 23045902336.0,
+  "cfo": 45374681088.0,
+  "cash": 78595366912.0,
+  "total_debt": -28480071680.0,
+  "book_value_per_share": 125.756,
+  "current_ratio": 3.839
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1950000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "SINI",
  "source": "yfinance:SINI.JK",
- "fetched_at": "2026-12-27T12:29:21+00:00",
+ "fetched_at": "2026-12-27T15:50:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 835241443328.0,
+  "net_income_parent": 666028146688.0,
+  "ebitda": 61822779392.0,
+  "cfo": -703350964224.0,
+  "cash": 858779484160.0,
+  "total_debt": 1355292213248.0,
+  "book_value_per_share": 2918.37,
+  "current_ratio": 1.893
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1202500000.0,
  "statements": [

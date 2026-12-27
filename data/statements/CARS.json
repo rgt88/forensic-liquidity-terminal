@@ -1,7 +1,19 @@
 {
  "ticker": "CARS",
  "source": "yfinance:CARS.JK",
- "fetched_at": "2026-12-27T12:46:40+00:00",
+ "fetched_at": "2026-12-27T16:08:02+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4819156205568.0,
+  "net_income_parent": 163504029696.0,
+  "ebitda": 305566449664.0,
+  "cfo": 176015933440.0,
+  "cash": 343058710528.0,
+  "total_debt": 1084515614720.0,
+  "book_value_per_share": 77.969,
+  "current_ratio": 1.03
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 15000000000.0,
  "statements": [

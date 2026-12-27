@@ -1,7 +1,19 @@
 {
  "ticker": "GOTO",
  "source": "yfinance:GOTO.JK",
- "fetched_at": "2026-12-27T12:58:52+00:00",
+ "fetched_at": "2026-12-27T15:49:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 21575642382336.0,
+  "net_income_parent": 754424020992.0,
+  "ebitda": 930019016704.0,
+  "cfo": 2964088946688.0,
+  "cash": 24534677716992.0,
+  "total_debt": 8403715883008.0,
+  "book_value_per_share": 30.954,
+  "current_ratio": 2.257
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1066561937092.0,
  "statements": [

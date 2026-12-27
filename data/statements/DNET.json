@@ -1,7 +1,19 @@
 {
  "ticker": "DNET",
  "source": "yfinance:DNET.JK",
- "fetched_at": "2026-12-27T12:44:46+00:00",
+ "fetched_at": "2026-12-27T16:06:19+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1810621005824.0,
+  "net_income_parent": 1069778010112.0,
+  "ebitda": 921154027520.0,
+  "cfo": 458848993280.0,
+  "cash": 1297920032768.0,
+  "total_debt": 9268410449920.0,
+  "book_value_per_share": 1118.834,
+  "current_ratio": 0.489
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 14184000000.0,
  "statements": [

@@ -1,7 +1,17 @@
 {
  "ticker": "BBRI",
  "source": "yfinance:BBRI.JK",
- "fetched_at": "2026-12-27T12:58:21+00:00",
+ "fetched_at": "2026-12-27T15:48:46+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 148630900047872.0,
+  "net_income_parent": 63562571579392.0,
+  "cfo": -194060983730176.0,
+  "cash": 140197899534336.0,
+  "total_debt": 234224330211328.0,
+  "book_value_per_share": 2248.957
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 149868025035.0,
  "statements": [

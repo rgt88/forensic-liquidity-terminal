@@ -1,7 +1,19 @@
 {
  "ticker": "ASRM",
  "source": "yfinance:ASRM.JK",
- "fetched_at": "2026-12-27T12:53:17+00:00",
+ "fetched_at": "2026-12-27T16:13:30+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1568427999232.0,
+  "net_income_parent": 12617382912.0,
+  "ebitda": 71249559552.0,
+  "cfo": 47788101632.0,
+  "cash": 323106373632.0,
+  "total_debt": 130426347520.0,
+  "book_value_per_share": 610.456,
+  "current_ratio": 13.542
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1277992036.0,
  "statements": [

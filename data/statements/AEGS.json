@@ -1,11 +1,23 @@
 {
  "ticker": "AEGS",
  "source": "yfinance:AEGS.JK",
- "fetched_at": "2026-12-27T12:39:48+00:00",
+ "fetched_at": "2026-12-27T15:40:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 28180742144.0,
+  "net_income_parent": 539875776.0,
+  "ebitda": 3172461824.0,
+  "cfo": -182386128.0,
+  "cash": 11847562240.0,
+  "total_debt": 288564128.0,
+  "book_value_per_share": 68.956,
+  "current_ratio": 10.005
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1006080721.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "PPRO",
  "source": "yfinance:PPRO.JK",
- "fetched_at": "2026-12-27T12:35:35+00:00",
+ "fetched_at": "2026-12-27T15:59:28+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 343545675776.0,
+  "net_income_parent": -5085882482688.0,
+  "ebitda": -4579146596352.0,
+  "cfo": 68676169728.0,
+  "cash": 89221079040.0,
+  "total_debt": 1056500416512.0,
+  "book_value_per_share": -70.58,
+  "current_ratio": 2.867
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 61675671883.0,
  "statements": [

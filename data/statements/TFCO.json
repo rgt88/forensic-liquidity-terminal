@@ -1,7 +1,19 @@
 {
  "ticker": "TFCO",
  "source": "yfinance:TFCO.JK",
- "fetched_at": "2026-12-27T12:43:36+00:00",
+ "fetched_at": "2026-12-27T16:05:25+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 187822976.0,
+  "net_income_parent": -2902673.0,
+  "ebitda": 3688918.0,
+  "cfo": 1939013.0,
+  "cash": 58365596.0,
+  "total_debt": 1079625.0,
+  "book_value_per_share": 0.065,
+  "current_ratio": 11.468
+ },
  "statement_currency": "USD",
  "shares_outstanding": 4823076400.0,
  "statements": [

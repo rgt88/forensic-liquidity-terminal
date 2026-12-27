@@ -1,11 +1,23 @@
 {
  "ticker": "BABY",
  "source": "yfinance:BABY.JK",
- "fetched_at": "2026-12-27T12:47:26+00:00",
+ "fetched_at": "2026-12-27T15:43:24+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1668977655808.0,
+  "net_income_parent": 28899389440.0,
+  "ebitda": 85264965632.0,
+  "cfo": 142378729472.0,
+  "cash": 37455396864.0,
+  "total_debt": 246711943168.0,
+  "book_value_per_share": 215.155,
+  "current_ratio": 2.846
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2854826582.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

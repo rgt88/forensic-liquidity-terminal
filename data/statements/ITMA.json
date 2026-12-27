@@ -1,7 +1,19 @@
 {
  "ticker": "ITMA",
  "source": "yfinance:ITMA.JK",
- "fetched_at": "2026-12-27T12:51:08+00:00",
+ "fetched_at": "2026-12-27T16:11:39+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2963362.0,
+  "net_income_parent": 2426384.0,
+  "ebitda": 520235.0,
+  "cfo": -3357474.0,
+  "cash": 618336.0,
+  "total_debt": 15318684.0,
+  "book_value_per_share": 0.219,
+  "current_ratio": 0.563
+ },
  "statement_currency": "USD",
  "shares_outstanding": 999053167.0,
  "statements": [

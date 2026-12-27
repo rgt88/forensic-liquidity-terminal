@@ -1,11 +1,23 @@
 {
  "ticker": "SMLE",
  "source": "yfinance:SMLE.JK",
- "fetched_at": "2026-12-27T12:33:41+00:00",
+ "fetched_at": "2026-12-27T15:37:23+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 204251004928.0,
+  "net_income_parent": -5202143232.0,
+  "ebitda": 7350499328.0,
+  "cfo": 6774667776.0,
+  "cash": 43809603584.0,
+  "total_debt": 45828648960.0,
+  "book_value_per_share": 42.768,
+  "current_ratio": 1.678
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2328153048.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

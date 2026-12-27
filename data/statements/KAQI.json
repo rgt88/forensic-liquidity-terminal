@@ -1,11 +1,23 @@
 {
  "ticker": "KAQI",
  "source": "yfinance:KAQI.JK",
- "fetched_at": "2026-12-27T12:39:09+00:00",
+ "fetched_at": "2026-12-27T15:39:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 71653613568.0,
+  "net_income_parent": 14757979136.0,
+  "ebitda": 16127102976.0,
+  "cfo": 26440960000.0,
+  "cash": 24253407232.0,
+  "total_debt": 32096475136.0,
+  "book_value_per_share": 63.358,
+  "current_ratio": 2.797
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2075800000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

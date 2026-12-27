@@ -1,7 +1,19 @@
 {
  "ticker": "STRK",
  "source": "yfinance:STRK.JK",
- "fetched_at": "2026-12-27T12:30:35+00:00",
+ "fetched_at": "2026-12-27T15:54:21+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 21045305344.0,
+  "net_income_parent": -12653945856.0,
+  "ebitda": -13785581568.0,
+  "cfo": -10493531136.0,
+  "cash": 30695813120.0,
+  "total_debt": 3346789888.0,
+  "book_value_per_share": 10.059,
+  "current_ratio": 7.595
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10721835562.0,
  "statements": [

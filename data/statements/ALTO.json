@@ -1,11 +1,23 @@
 {
  "ticker": "ALTO",
  "source": "yfinance:ALTO.JK",
- "fetched_at": "2026-12-27T12:55:40+00:00",
+ "fetched_at": "2026-12-27T15:46:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2024-09-30",
+  "revenue": 113171701760.0,
+  "net_income_parent": -42543235072.0,
+  "ebitda": -19639617536.0,
+  "cfo": -7689824768.0,
+  "cash": 1616827136.0,
+  "total_debt": 570714423296.0,
+  "book_value_per_share": 135.431,
+  "current_ratio": 0.644
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2191870558.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "RLCO",
  "source": "yfinance:RLCO.JK",
- "fetched_at": "2026-12-27T12:38:17+00:00",
+ "fetched_at": "2026-12-27T16:01:32+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 611626582016.0,
+  "net_income_parent": 44794122240.0,
+  "ebitda": 110437826560.0,
+  "cfo": -58420563968.0,
+  "cash": 64152694784.0,
+  "total_debt": 495768174592.0,
+  "book_value_per_share": 105.192,
+  "current_ratio": 1.49
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3125000000.0,
  "statements": [

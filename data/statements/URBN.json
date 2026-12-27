@@ -1,7 +1,19 @@
 {
  "ticker": "URBN",
  "source": "yfinance:URBN.JK",
- "fetched_at": "2026-12-27T12:47:33+00:00",
+ "fetched_at": "2026-12-27T16:08:38+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": -366412352.0,
+  "net_income_parent": -187639496704.0,
+  "ebitda": -176769597440.0,
+  "cfo": -5158246400.0,
+  "cash": 16577938432.0,
+  "total_debt": 824927125504.0,
+  "book_value_per_share": 275.914,
+  "current_ratio": 1.041
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3119598140.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "CEKA",
  "source": "yfinance:CEKA.JK",
- "fetched_at": "2026-12-27T12:49:25+00:00",
+ "fetched_at": "2026-12-27T16:10:17+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 11072970948608.0,
+  "net_income_parent": 278242164736.0,
+  "ebitda": 379791966208.0,
+  "cfo": -177866276864.0,
+  "cash": 28475410432.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 3642.19,
+  "current_ratio": 2.701
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 595000000.0,
  "statements": [

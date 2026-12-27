@@ -1,11 +1,23 @@
 {
  "ticker": "ICON",
  "source": "yfinance:ICON.JK",
- "fetched_at": "2026-12-27T12:35:08+00:00",
+ "fetched_at": "2026-12-27T15:37:59+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 268224364544.0,
+  "net_income_parent": 2256392192.0,
+  "ebitda": 5262780416.0,
+  "cfo": -20071571456.0,
+  "cash": 7842628096.0,
+  "total_debt": 31747829760.0,
+  "book_value_per_share": 140.198,
+  "current_ratio": 0.988
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1089750000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

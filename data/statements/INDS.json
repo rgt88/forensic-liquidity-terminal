@@ -1,7 +1,19 @@
 {
  "ticker": "INDS",
  "source": "yfinance:INDS.JK",
- "fetched_at": "2026-12-27T12:46:33+00:00",
+ "fetched_at": "2026-12-27T16:07:57+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 3576358764544.0,
+  "net_income_parent": 63964696576.0,
+  "ebitda": 282521370624.0,
+  "cfo": 140669222912.0,
+  "cash": 57341501440.0,
+  "total_debt": 250973569024.0,
+  "book_value_per_share": 521.572,
+  "current_ratio": 2.676
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6562497100.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "BSBK",
  "source": "yfinance:BSBK.JK",
- "fetched_at": "2026-12-27T12:41:41+00:00",
+ "fetched_at": "2026-12-27T16:04:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 373341618176.0,
+  "net_income_parent": 73054986240.0,
+  "ebitda": 155439005696.0,
+  "cfo": 109701799936.0,
+  "cash": 25604524032.0,
+  "total_debt": 300270026752.0,
+  "book_value_per_share": 88.402,
+  "current_ratio": 1.518
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 25091882375.0,
  "statements": [

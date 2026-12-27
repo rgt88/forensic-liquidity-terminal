@@ -1,7 +1,19 @@
 {
  "ticker": "DFAM",
  "source": "yfinance:DFAM.JK",
- "fetched_at": "2026-12-27T12:38:21+00:00",
+ "fetched_at": "2026-12-27T16:01:37+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 60685258752.0,
+  "net_income_parent": -13977777152.0,
+  "ebitda": 3273121536.0,
+  "cfo": 3893845504.0,
+  "cash": 3787980800.0,
+  "total_debt": 152103239680.0,
+  "book_value_per_share": 3.275,
+  "current_ratio": 0.306
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1899852850.0,
  "statements": [

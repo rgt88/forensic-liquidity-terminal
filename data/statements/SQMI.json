@@ -1,7 +1,19 @@
 {
  "ticker": "SQMI",
  "source": "yfinance:SQMI.JK",
- "fetched_at": "2026-12-27T12:31:19+00:00",
+ "fetched_at": "2026-12-27T15:55:20+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1277816576.0,
+  "net_income_parent": -1782130432.0,
+  "ebitda": -30139705344.0,
+  "cfo": -24601485312.0,
+  "cash": 2137194496.0,
+  "total_debt": 191829098496.0,
+  "book_value_per_share": 5.779,
+  "current_ratio": 0.021
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 15537591429.0,
  "statements": [

@@ -1,11 +1,23 @@
 {
  "ticker": "ASJT",
  "source": "yfinance:ASJT.JK",
- "fetched_at": "2026-12-27T12:53:10+00:00",
+ "fetched_at": "2026-12-27T15:45:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 255624888320.0,
+  "net_income_parent": -1581033472.0,
+  "ebitda": 8112980992.0,
+  "cfo": 20525873152.0,
+  "cash": 144932143104.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 221.297,
+  "current_ratio": 12.69
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1400000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

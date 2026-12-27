@@ -1,7 +1,17 @@
 {
  "ticker": "NISP",
  "source": "yfinance:NISP.JK",
- "fetched_at": "2026-12-27T13:02:22+00:00",
+ "fetched_at": "2026-12-27T15:56:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 12787389562880.0,
+  "net_income_parent": 5265745772544.0,
+  "cfo": 14230021472256.0,
+  "cash": 10647231266816.0,
+  "total_debt": 31073486503936.0,
+  "book_value_per_share": 2025.171
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 22945296972.0,
  "statements": [

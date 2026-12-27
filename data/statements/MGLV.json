@@ -1,7 +1,19 @@
 {
  "ticker": "MGLV",
  "source": "yfinance:MGLV.JK",
- "fetched_at": "2026-12-27T12:31:17+00:00",
+ "fetched_at": "2026-12-27T15:55:18+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 51261042688.0,
+  "net_income_parent": -32651157504.0,
+  "ebitda": -30500773888.0,
+  "cfo": -13287673856.0,
+  "cash": 1291685120.0,
+  "total_debt": 25001328640.0,
+  "book_value_per_share": 59.456,
+  "current_ratio": 2.497
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2162463821.0,
  "statements": [

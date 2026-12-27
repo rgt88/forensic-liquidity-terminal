@@ -1,7 +1,19 @@
 {
  "ticker": "POLU",
  "source": "yfinance:POLU.JK",
- "fetched_at": "2026-12-27T12:50:21+00:00",
+ "fetched_at": "2026-12-27T16:11:05+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 163044425728.0,
+  "net_income_parent": -20708077568.0,
+  "ebitda": -7368007680.0,
+  "cfo": 20932939776.0,
+  "cash": 105766215680.0,
+  "total_debt": 42339602432.0,
+  "book_value_per_share": 160.688,
+  "current_ratio": 1.277
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 750000000.0,
  "statements": [

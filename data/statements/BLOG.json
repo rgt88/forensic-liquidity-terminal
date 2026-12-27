@@ -1,7 +1,19 @@
 {
  "ticker": "BLOG",
  "source": "yfinance:BLOG.JK",
- "fetched_at": "2026-12-27T12:47:01+00:00",
+ "fetched_at": "2026-12-27T16:08:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1504399327232.0,
+  "net_income_parent": 156341551104.0,
+  "ebitda": 303891382272.0,
+  "cfo": 202495328256.0,
+  "cash": 91270004736.0,
+  "total_debt": 391974354944.0,
+  "book_value_per_share": 198.407,
+  "current_ratio": 1.7
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3379487200.0,
  "statements": [

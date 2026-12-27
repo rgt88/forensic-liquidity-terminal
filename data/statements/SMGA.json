@@ -1,11 +1,23 @@
 {
  "ticker": "SMGA",
  "source": "yfinance:SMGA.JK",
- "fetched_at": "2026-12-27T12:41:47+00:00",
+ "fetched_at": "2026-12-27T15:41:02+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2727486685184.0,
+  "net_income_parent": 50300440576.0,
+  "ebitda": 84866891776.0,
+  "cfo": 127712722944.0,
+  "cash": 96678256640.0,
+  "total_debt": 90735837184.0,
+  "book_value_per_share": 52.428,
+  "current_ratio": 1.449
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 8750000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "SAGE",
  "source": "yfinance:SAGE.JK",
- "fetched_at": "2026-12-27T12:34:44+00:00",
+ "fetched_at": "2026-12-27T15:59:00+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 14290954240.0,
+  "net_income_parent": -412316832.0,
+  "ebitda": 626449088.0,
+  "cfo": 3539869184.0,
+  "cash": 814045184.0,
+  "total_debt": 17781399552.0,
+  "book_value_per_share": 35.416,
+  "current_ratio": 7.463
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 8033527260.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "RMKE",
  "source": "yfinance:RMKE.JK",
- "fetched_at": "2026-12-27T13:02:15+00:00",
+ "fetched_at": "2026-12-27T15:55:30+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3542423437312.0,
+  "net_income_parent": 447954911232.0,
+  "ebitda": 679143997440.0,
+  "cfo": 722705448960.0,
+  "cash": 570354171904.0,
+  "total_debt": 964457725952.0,
+  "book_value_per_share": 96.891,
+  "current_ratio": 3.567
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 21817612000.0,
  "statements": [

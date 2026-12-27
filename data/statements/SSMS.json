@@ -1,7 +1,19 @@
 {
  "ticker": "SSMS",
  "source": "yfinance:SSMS.JK",
- "fetched_at": "2026-12-27T12:31:35+00:00",
+ "fetched_at": "2026-12-27T15:55:45+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 18646220931072.0,
+  "net_income_parent": 1745766973440.0,
+  "ebitda": 3848872132608.0,
+  "cfo": -2673649123328.0,
+  "cash": 904012496896.0,
+  "total_debt": 12029334126592.0,
+  "book_value_per_share": 323.138,
+  "current_ratio": 1.172
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9525000000.0,
  "statements": [

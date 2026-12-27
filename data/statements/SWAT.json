@@ -1,11 +1,23 @@
 {
  "ticker": "SWAT",
  "source": "yfinance:SWAT.JK",
- "fetched_at": "2026-12-27T12:57:56+00:00",
+ "fetched_at": "2026-12-27T15:48:28+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5258108928.0,
+  "net_income_parent": -31485493248.0,
+  "ebitda": -211105955840.0,
+  "cfo": 1707773312.0,
+  "cash": 252474928.0,
+  "total_debt": 373042839552.0,
+  "book_value_per_share": -3.082,
+  "current_ratio": 3.616
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3019200000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

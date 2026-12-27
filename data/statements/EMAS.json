@@ -1,7 +1,19 @@
 {
  "ticker": "EMAS",
  "source": "yfinance:EMAS.JK",
- "fetched_at": "2026-12-27T12:59:25+00:00",
+ "fetched_at": "2026-12-27T15:50:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 70397696.0,
+  "net_income_parent": -24195592.0,
+  "ebitda": 24267528.0,
+  "cfo": -54409724.0,
+  "cash": 124721624.0,
+  "total_debt": 666620928.0,
+  "book_value_per_share": 0.024,
+  "current_ratio": 0.489
+ },
  "statement_currency": "USD",
  "shares_outstanding": 14731366060.0,
  "statements": [

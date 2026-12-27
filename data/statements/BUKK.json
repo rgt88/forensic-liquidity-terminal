@@ -1,7 +1,19 @@
 {
  "ticker": "BUKK",
  "source": "yfinance:BUKK.JK",
- "fetched_at": "2026-12-27T12:51:37+00:00",
+ "fetched_at": "2026-12-27T16:12:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5565583982592.0,
+  "net_income_parent": 94130790400.0,
+  "ebitda": 2434493317120.0,
+  "cfo": 770167930880.0,
+  "cash": 936251686912.0,
+  "total_debt": 15316662878208.0,
+  "book_value_per_share": 2845.758,
+  "current_ratio": 1.507
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2640452000.0,
  "statements": [

@@ -1,11 +1,23 @@
 {
  "ticker": "MUTU",
  "source": "yfinance:MUTU.JK",
- "fetched_at": "2026-12-27T12:33:06+00:00",
+ "fetched_at": "2026-12-27T15:37:16+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 333798703104.0,
+  "net_income_parent": 24447969280.0,
+  "ebitda": 60961341440.0,
+  "cfo": 8657213440.0,
+  "cash": 31714826240.0,
+  "total_debt": 45490020352.0,
+  "book_value_per_share": 78.057,
+  "current_ratio": 5.691
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3452228885.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

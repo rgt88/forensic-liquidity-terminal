@@ -1,7 +1,19 @@
 {
  "ticker": "AALI",
  "source": "yfinance:AALI.JK",
- "fetched_at": "2026-12-27T13:00:58+00:00",
+ "fetched_at": "2026-12-27T15:52:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 30250253680640.0,
+  "net_income_parent": 2306599026688.0,
+  "ebitda": 4628411842560.0,
+  "cfo": 2630040944640.0,
+  "cash": 5792152944640.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 12654.086,
+  "current_ratio": 2.903
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1924688333.0,
  "statements": [

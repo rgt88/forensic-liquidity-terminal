@@ -1,7 +1,19 @@
 {
  "ticker": "BRAM",
  "source": "yfinance:BRAM.JK",
- "fetched_at": "2026-12-27T12:55:05+00:00",
+ "fetched_at": "2026-12-27T16:15:02+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 157183616.0,
+  "net_income_parent": 9794866.0,
+  "ebitda": 17236096.0,
+  "cfo": 34822036.0,
+  "cash": 25559668.0,
+  "total_debt": 2950675.0,
+  "book_value_per_share": 0.48,
+  "current_ratio": 2.139
+ },
  "statement_currency": "USD",
  "shares_outstanding": 450056980.0,
  "statements": [

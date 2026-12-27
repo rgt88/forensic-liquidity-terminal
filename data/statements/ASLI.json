@@ -1,7 +1,19 @@
 {
  "ticker": "ASLI",
  "source": "yfinance:ASLI.JK",
- "fetched_at": "2026-12-27T12:29:46+00:00",
+ "fetched_at": "2026-12-27T15:52:14+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 215924211712.0,
+  "net_income_parent": -79733039104.0,
+  "ebitda": -33938356224.0,
+  "cfo": 81936818176.0,
+  "cash": 38882590720.0,
+  "total_debt": 8201533440.0,
+  "book_value_per_share": 60.995,
+  "current_ratio": 1.396
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6250000000.0,
  "statements": [

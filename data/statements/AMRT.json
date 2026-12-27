@@ -1,7 +1,19 @@
 {
  "ticker": "AMRT",
  "source": "yfinance:AMRT.JK",
- "fetched_at": "2026-12-27T12:59:44+00:00",
+ "fetched_at": "2026-12-27T15:50:33+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 133549499875328.0,
+  "net_income_parent": 3498762043392.0,
+  "ebitda": 6850589753344.0,
+  "cfo": 9109071986688.0,
+  "cash": 3565356056576.0,
+  "total_debt": 1985363968000.0,
+  "book_value_per_share": 442.285,
+  "current_ratio": 1.009
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 41091832700.0,
  "statements": [

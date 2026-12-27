@@ -1,7 +1,18 @@
 {
  "ticker": "WSKT",
  "source": "yfinance:WSKT.JK",
- "fetched_at": "2026-12-27T12:53:40+00:00",
+ "fetched_at": "2026-12-27T16:13:54+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 11656832745472.0,
+  "net_income_parent": -3625812230144.0,
+  "ebitda": 1288551268352.0,
+  "cfo": -347650719744.0,
+  "cash": 1504087900160.0,
+  "total_debt": 59885718863872.0,
+  "current_ratio": 0.514
+ },
  "statement_currency": "IDR",
  "statements": [
   {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2022-12-31", "values": {"revenue": 15302872338467.0}},

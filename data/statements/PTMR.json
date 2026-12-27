@@ -1,11 +1,23 @@
 {
  "ticker": "PTMR",
  "source": "yfinance:PTMR.JK",
- "fetched_at": "2026-12-27T12:57:43+00:00",
+ "fetched_at": "2026-12-27T15:48:07+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 119624908800.0,
+  "net_income_parent": -5822033408.0,
+  "ebitda": 879180992.0,
+  "cfo": 1498296448.0,
+  "cash": 1185369600.0,
+  "total_debt": 8266068480.0,
+  "book_value_per_share": 42.849,
+  "current_ratio": 2.784
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1907000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

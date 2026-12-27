@@ -1,7 +1,19 @@
 {
  "ticker": "TFAS",
  "source": "yfinance:TFAS.JK",
- "fetched_at": "2026-12-27T12:38:27+00:00",
+ "fetched_at": "2026-12-27T16:01:42+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 390132432896.0,
+  "net_income_parent": -25951465472.0,
+  "ebitda": -6253302784.0,
+  "cfo": -9542578176.0,
+  "cash": 2312753664.0,
+  "total_debt": 52954959872.0,
+  "book_value_per_share": 98.421,
+  "current_ratio": 3.534
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1666666500.0,
  "statements": [

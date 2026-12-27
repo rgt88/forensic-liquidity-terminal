@@ -1,7 +1,19 @@
 {
  "ticker": "CNMA",
  "source": "yfinance:CNMA.JK",
- "fetched_at": "2026-12-27T12:33:00+00:00",
+ "fetched_at": "2026-12-27T15:57:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5719464083456.0,
+  "net_income_parent": 627483017216.0,
+  "ebitda": 1623593975808.0,
+  "cfo": 1531028963328.0,
+  "cash": 1582562934784.0,
+  "total_debt": 1627713044480.0,
+  "book_value_per_share": 47.217,
+  "current_ratio": 3.224
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 83279924289.0,
  "statements": [

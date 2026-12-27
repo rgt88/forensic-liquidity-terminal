@@ -1,11 +1,23 @@
 {
  "ticker": "BOAT",
  "source": "yfinance:BOAT.JK",
- "fetched_at": "2026-12-27T12:46:01+00:00",
+ "fetched_at": "2026-12-27T15:42:46+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 16065026.0,
+  "net_income_parent": 1821033.0,
+  "ebitda": 5595632.0,
+  "cfo": 7714657.0,
+  "cash": 569544.0,
+  "total_debt": 8149342.0,
+  "book_value_per_share": 0.007,
+  "current_ratio": 1.119
+ },
  "statement_currency": "USD",
  "shares_outstanding": 3501680000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

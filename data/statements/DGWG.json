@@ -1,7 +1,19 @@
 {
  "ticker": "DGWG",
  "source": "yfinance:DGWG.JK",
- "fetched_at": "2026-12-27T12:36:24+00:00",
+ "fetched_at": "2026-12-27T16:00:04+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5223672184832.0,
+  "net_income_parent": 275417006080.0,
+  "ebitda": 520874000384.0,
+  "cfo": -255885000704.0,
+  "cash": 41039998976.0,
+  "total_debt": 1517507969024.0,
+  "book_value_per_share": 200.028,
+  "current_ratio": 1.123
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5882353000.0,
  "statements": [

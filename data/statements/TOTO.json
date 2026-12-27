@@ -1,7 +1,19 @@
 {
  "ticker": "TOTO",
  "source": "yfinance:TOTO.JK",
- "fetched_at": "2026-12-27T12:45:39+00:00",
+ "fetched_at": "2026-12-27T16:07:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2141917282304.0,
+  "net_income_parent": 245924724736.0,
+  "ebitda": 367229534208.0,
+  "cfo": 164637360128.0,
+  "cash": 266072752128.0,
+  "total_debt": 232131493888.0,
+  "book_value_per_share": 250.63,
+  "current_ratio": 4.608
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10320000000.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "MIRA",
  "source": "yfinance:MIRA.JK",
- "fetched_at": "2026-12-27T12:41:30+00:00",
+ "fetched_at": "2026-12-27T16:03:55+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 63115902976.0,
+  "net_income_parent": 13314505728.0,
+  "ebitda": 5561666560.0,
+  "cfo": -17875941376.0,
+  "cash": 900553152.0,
+  "total_debt": 14339638272.0,
+  "book_value_per_share": 40.737,
+  "current_ratio": 1.413
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3961452039.0,
  "statements": [

@@ -1,11 +1,23 @@
 {
  "ticker": "ALKA",
  "source": "yfinance:ALKA.JK",
- "fetched_at": "2026-12-27T12:39:31+00:00",
+ "fetched_at": "2026-12-27T15:39:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 123403116544.0,
+  "net_income_parent": 18767472640.0,
+  "ebitda": 23533643776.0,
+  "cfo": 10073305088.0,
+  "cash": 29430968320.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 463.199,
+  "current_ratio": 28.594
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 107250000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

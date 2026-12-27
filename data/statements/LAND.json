@@ -1,7 +1,19 @@
 {
  "ticker": "LAND",
  "source": "yfinance:LAND.JK",
- "fetched_at": "2026-12-27T12:42:37+00:00",
+ "fetched_at": "2026-12-27T16:04:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 44501909504.0,
+  "net_income_parent": 2156089088.0,
+  "ebitda": 12946468864.0,
+  "cfo": -101580390400.0,
+  "cash": 10071031808.0,
+  "total_debt": 237932822528.0,
+  "book_value_per_share": 164.51,
+  "current_ratio": 1.075
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2792620000.0,
  "statements": [

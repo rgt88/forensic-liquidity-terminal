@@ -1,11 +1,23 @@
 {
  "ticker": "FOOD",
  "source": "yfinance:FOOD.JK",
- "fetched_at": "2026-12-27T12:56:23+00:00",
+ "fetched_at": "2026-12-27T15:46:42+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 98749382656.0,
+  "net_income_parent": -14144371712.0,
+  "ebitda": -15842307072.0,
+  "cfo": -2638341376.0,
+  "cash": 919489408.0,
+  "total_debt": 20846536704.0,
+  "book_value_per_share": -45.661,
+  "current_ratio": 0.227
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 650000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,11 +1,23 @@
 {
  "ticker": "TRJA",
  "source": "yfinance:TRJA.JK",
- "fetched_at": "2026-12-27T12:46:14+00:00",
+ "fetched_at": "2026-12-27T15:42:51+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 447143542784.0,
+  "net_income_parent": 7808224768.0,
+  "ebitda": 157438246912.0,
+  "cfo": 146441191424.0,
+  "cash": 27725611008.0,
+  "total_debt": 288156876800.0,
+  "book_value_per_share": 263.139,
+  "current_ratio": 0.976
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1510200000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

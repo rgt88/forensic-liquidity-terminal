@@ -1,7 +1,19 @@
 {
  "ticker": "APEX",
  "source": "yfinance:APEX.JK",
- "fetched_at": "2026-12-27T12:40:29+00:00",
+ "fetched_at": "2026-12-27T16:03:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 64232996.0,
+  "net_income_parent": 7634091.0,
+  "ebitda": 16631835.0,
+  "cfo": 28840492.0,
+  "cash": 24659580.0,
+  "total_debt": 117479448.0,
+  "book_value_per_share": 0.021,
+  "current_ratio": 2.365
+ },
  "statement_currency": "USD",
  "shares_outstanding": 3764556978.0,
  "statements": [

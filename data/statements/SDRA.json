@@ -1,7 +1,17 @@
 {
  "ticker": "SDRA",
  "source": "yfinance:SDRA.JK",
- "fetched_at": "2026-12-27T12:43:57+00:00",
+ "fetched_at": "2026-12-27T16:05:37+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 580479025152.0,
+  "net_income_parent": -450851995648.0,
+  "cfo": 6104833064960.0,
+  "cash": 1456339943424.0,
+  "total_debt": 7789842792448.0,
+  "book_value_per_share": 762.083
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 14692189889.0,
  "statements": [

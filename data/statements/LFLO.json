@@ -1,11 +1,23 @@
 {
  "ticker": "LFLO",
  "source": "yfinance:LFLO.JK",
- "fetched_at": "2026-12-27T12:51:26+00:00",
+ "fetched_at": "2026-12-27T15:44:51+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 184725651456.0,
+  "net_income_parent": 21707659264.0,
+  "ebitda": 27388241920.0,
+  "cfo": 28250648576.0,
+  "cash": 19112122368.0,
+  "total_debt": 12942895104.0,
+  "book_value_per_share": 69.064,
+  "current_ratio": 1.886
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1307734937.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

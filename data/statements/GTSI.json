@@ -1,7 +1,19 @@
 {
  "ticker": "GTSI",
  "source": "yfinance:GTSI.JK",
- "fetched_at": "2026-12-27T12:34:38+00:00",
+ "fetched_at": "2026-12-27T15:58:52+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 35298672.0,
+  "net_income_parent": -5027837.0,
+  "ebitda": 4292285.0,
+  "cfo": 6150468.0,
+  "cash": 16772794.0,
+  "total_debt": 47149392.0,
+  "book_value_per_share": 0.003,
+  "current_ratio": 1.102
+ },
  "statement_currency": "USD",
  "shares_outstanding": 15819142767.0,
  "statements": [

@@ -1,11 +1,22 @@
 {
  "ticker": "IBFN",
  "source": "yfinance:IBFN.JK",
- "fetched_at": "2026-12-27T12:56:31+00:00",
+ "fetched_at": "2026-12-27T15:46:59+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 188442705920.0,
+  "net_income_parent": -3613022720.0,
+  "cfo": 75345821696.0,
+  "cash": 22253627392.0,
+  "total_debt": 865579827200.0,
+  "book_value_per_share": -505.214,
+  "current_ratio": 0.685
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1322899281.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "PTMP",
  "source": "yfinance:PTMP.JK",
- "fetched_at": "2026-12-27T12:43:00+00:00",
+ "fetched_at": "2026-12-27T16:04:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 201818112000.0,
+  "net_income_parent": -5438755840.0,
+  "ebitda": 34049497088.0,
+  "cfo": 12341649408.0,
+  "cash": 8737961984.0,
+  "total_debt": 51654082560.0,
+  "book_value_per_share": 54.946,
+  "current_ratio": 2.599
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3169200000.0,
  "statements": [

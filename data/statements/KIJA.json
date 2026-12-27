@@ -1,7 +1,19 @@
 {
  "ticker": "KIJA",
  "source": "yfinance:KIJA.JK",
- "fetched_at": "2026-12-27T13:01:21+00:00",
+ "fetched_at": "2026-12-27T15:53:16+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5729710243840.0,
+  "net_income_parent": 206352007168.0,
+  "ebitda": 1665319043072.0,
+  "cfo": 1275972026368.0,
+  "cash": 3158747906048.0,
+  "total_debt": 4863789891584.0,
+  "book_value_per_share": 302.286,
+  "current_ratio": 6.18
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 711956815.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "CTTH",
  "source": "yfinance:CTTH.JK",
- "fetched_at": "2026-12-27T12:42:28+00:00",
+ "fetched_at": "2026-12-27T16:04:32+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 89631129600.0,
+  "net_income_parent": -29287704576.0,
+  "ebitda": -9904054272.0,
+  "cfo": -12657135616.0,
+  "cash": 3676057088.0,
+  "total_debt": 333968179200.0,
+  "book_value_per_share": 118.204,
+  "current_ratio": 2.529
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1230839821.0,
  "statements": [

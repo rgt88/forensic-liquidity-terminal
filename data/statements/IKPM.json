@@ -1,11 +1,23 @@
 {
  "ticker": "IKPM",
  "source": "yfinance:IKPM.JK",
- "fetched_at": "2026-12-27T12:50:02+00:00",
+ "fetched_at": "2026-12-27T15:44:18+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 413848240128.0,
+  "net_income_parent": 6913497600.0,
+  "ebitda": 13917449216.0,
+  "cfo": 13604470784.0,
+  "cash": 41300926464.0,
+  "total_debt": 170988847104.0,
+  "book_value_per_share": 132.063,
+  "current_ratio": 1.424
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1684662500.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

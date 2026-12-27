@@ -1,7 +1,19 @@
 {
  "ticker": "RANS",
  "source": "yfinance:RANS.JK",
- "fetched_at": "2026-12-27T12:30:09+00:00",
+ "fetched_at": "2026-12-27T15:53:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 365127172096.0,
+  "net_income_parent": 68757848064.0,
+  "ebitda": 89283100672.0,
+  "cfo": 34170648576.0,
+  "cash": 507430666240.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 60.98,
+  "current_ratio": 8.659
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 12609250000.0,
  "statements": [

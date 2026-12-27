@@ -1,7 +1,19 @@
 {
  "ticker": "PIPA",
  "source": "yfinance:PIPA.JK",
- "fetched_at": "2026-12-27T12:30:27+00:00",
+ "fetched_at": "2026-12-27T15:54:02+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 13937733632.0,
+  "net_income_parent": -18959140864.0,
+  "ebitda": -15854901248.0,
+  "cfo": -4462313984.0,
+  "cash": 501165632.0,
+  "total_debt": 19077724160.0,
+  "book_value_per_share": 19.229,
+  "current_ratio": 2.132
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3426097190.0,
  "statements": [

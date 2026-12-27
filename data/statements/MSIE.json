@@ -1,11 +1,23 @@
 {
  "ticker": "MSIE",
  "source": "yfinance:MSIE.JK",
- "fetched_at": "2026-12-27T12:40:31+00:00",
+ "fetched_at": "2026-12-27T15:40:26+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 7298425344.0,
+  "net_income_parent": 1694817536.0,
+  "ebitda": 1500496000.0,
+  "cfo": 725302208.0,
+  "cash": 2642202624.0,
+  "total_debt": 1631998976.0,
+  "book_value_per_share": 78.103,
+  "current_ratio": 2.65
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1460077540.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

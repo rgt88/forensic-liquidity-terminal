@@ -1,7 +1,19 @@
 {
  "ticker": "ARKA",
  "source": "yfinance:ARKA.JK",
- "fetched_at": "2026-12-27T12:55:42+00:00",
+ "fetched_at": "2026-12-27T16:15:33+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2025-09-30",
+  "revenue": 145007656960.0,
+  "net_income_parent": 3554143488.0,
+  "ebitda": 13857155072.0,
+  "cfo": -191046800.0,
+  "cash": 3526059264.0,
+  "total_debt": 206323515392.0,
+  "book_value_per_share": 59.132,
+  "current_ratio": 1.989
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2000000000.0,
  "statements": [

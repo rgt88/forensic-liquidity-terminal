@@ -1,7 +1,19 @@
 {
  "ticker": "TUGU",
  "source": "yfinance:TUGU.JK",
- "fetched_at": "2026-12-27T12:34:40+00:00",
+ "fetched_at": "2026-12-27T15:58:55+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5949918543872.0,
+  "net_income_parent": 784460218368.0,
+  "ebitda": 891737341952.0,
+  "cfo": 1211570454528.0,
+  "cash": 8138972987392.0,
+  "total_debt": 812993216512.0,
+  "book_value_per_share": 2637.76,
+  "current_ratio": 33.806
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3555575600.0,
  "statements": [

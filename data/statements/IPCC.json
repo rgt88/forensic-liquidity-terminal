@@ -1,7 +1,19 @@
 {
  "ticker": "IPCC",
  "source": "yfinance:IPCC.JK",
- "fetched_at": "2026-12-27T12:36:17+00:00",
+ "fetched_at": "2026-12-27T16:00:02+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 915197984768.0,
+  "net_income_parent": 243394625536.0,
+  "ebitda": 252569812992.0,
+  "cfo": 356215422976.0,
+  "cash": 1072918167552.0,
+  "total_debt": 485107597312.0,
+  "book_value_per_share": 758.977,
+  "current_ratio": 6.632
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1818384820.0,
  "statements": [

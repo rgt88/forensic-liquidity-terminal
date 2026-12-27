@@ -1,11 +1,23 @@
 {
  "ticker": "AMIN",
  "source": "yfinance:AMIN.JK",
- "fetched_at": "2026-12-27T12:54:24+00:00",
+ "fetched_at": "2026-12-27T15:45:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-10-31",
+  "revenue": 328251375616.0,
+  "net_income_parent": 32748806144.0,
+  "ebitda": 41068826624.0,
+  "cfo": 14089528320.0,
+  "cash": 16891744256.0,
+  "total_debt": 10332497920.0,
+  "book_value_per_share": 198.455,
+  "current_ratio": 1.995
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1080000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

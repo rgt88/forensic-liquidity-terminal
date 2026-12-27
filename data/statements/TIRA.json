@@ -1,11 +1,23 @@
 {
  "ticker": "TIRA",
  "source": "yfinance:TIRA.JK",
- "fetched_at": "2026-12-27T12:43:13+00:00",
+ "fetched_at": "2026-12-27T15:41:46+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 313922158592.0,
+  "net_income_parent": 6224488448.0,
+  "ebitda": 25698371584.0,
+  "cfo": -31102304256.0,
+  "cash": 11458855936.0,
+  "total_debt": 137859481600.0,
+  "book_value_per_share": 316.767,
+  "current_ratio": 1.153
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 588000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

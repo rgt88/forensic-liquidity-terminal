@@ -1,7 +1,19 @@
 {
  "ticker": "BISI",
  "source": "yfinance:BISI.JK",
- "fetched_at": "2026-12-27T12:49:42+00:00",
+ "fetched_at": "2026-12-27T16:10:32+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1889101938688.0,
+  "net_income_parent": 165651005440.0,
+  "ebitda": 258161000448.0,
+  "cfo": 237064994816.0,
+  "cash": 335085993984.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 1160.723,
+  "current_ratio": 12.54
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3000000000.0,
  "statements": [

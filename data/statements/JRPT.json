@@ -1,7 +1,19 @@
 {
  "ticker": "JRPT",
  "source": "yfinance:JRPT.JK",
- "fetched_at": "2026-12-27T12:35:55+00:00",
+ "fetched_at": "2026-12-27T15:59:44+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3550264164352.0,
+  "net_income_parent": 1409198456832.0,
+  "ebitda": 1633030897664.0,
+  "cfo": 1222105759744.0,
+  "cash": 1670353125376.0,
+  "total_debt": 7350428160.0,
+  "book_value_per_share": 880.246,
+  "current_ratio": 1.355
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 12780244700.0,
  "statements": [

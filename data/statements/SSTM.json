@@ -1,7 +1,19 @@
 {
  "ticker": "SSTM",
  "source": "yfinance:SSTM.JK",
- "fetched_at": "2026-12-27T12:44:59+00:00",
+ "fetched_at": "2026-12-27T16:06:30+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 305038819328.0,
+  "net_income_parent": -8929824768.0,
+  "ebitda": -19009431552.0,
+  "cfo": 3249115904.0,
+  "cash": 3146098432.0,
+  "total_debt": 5463149056.0,
+  "book_value_per_share": 184.039,
+  "current_ratio": 1.665
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1170909181.0,
  "statements": [

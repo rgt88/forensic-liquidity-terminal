@@ -1,7 +1,19 @@
 {
  "ticker": "CLAY",
  "source": "yfinance:CLAY.JK",
- "fetched_at": "2026-12-27T12:49:47+00:00",
+ "fetched_at": "2026-12-27T16:10:37+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 194570584064.0,
+  "net_income_parent": 36864643072.0,
+  "ebitda": 59498799104.0,
+  "cfo": 59525558272.0,
+  "cash": 36789313536.0,
+  "total_debt": 285941104640.0,
+  "book_value_per_share": 17.68,
+  "current_ratio": 0.598
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2570000000.0,
  "statements": [

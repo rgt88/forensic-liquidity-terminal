@@ -1,7 +1,19 @@
 {
  "ticker": "BUAH",
  "source": "yfinance:BUAH.JK",
- "fetched_at": "2026-12-27T12:49:06+00:00",
+ "fetched_at": "2026-12-27T16:09:53+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3706357284864.0,
+  "net_income_parent": 46026166272.0,
+  "ebitda": 66844409856.0,
+  "cfo": 119451344896.0,
+  "cash": 181331542016.0,
+  "total_debt": 1612999808.0,
+  "book_value_per_share": 109.545,
+  "current_ratio": 1.402
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2000000000.0,
  "statements": [

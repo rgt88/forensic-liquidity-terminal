@@ -1,7 +1,19 @@
 {
  "ticker": "AKRA",
  "source": "yfinance:AKRA.JK",
- "fetched_at": "2026-12-27T13:00:07+00:00",
+ "fetched_at": "2026-12-27T15:51:05+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 60154133348352.0,
+  "net_income_parent": 3033679265792.0,
+  "ebitda": 4187413282816.0,
+  "cfo": 3556820647936.0,
+  "cash": 5970606948352.0,
+  "total_debt": 4853886615552.0,
+  "book_value_per_share": 634.615,
+  "current_ratio": 1.309
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 20073474600.0,
  "statements": [

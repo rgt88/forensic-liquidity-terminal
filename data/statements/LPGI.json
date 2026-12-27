@@ -1,7 +1,19 @@
 {
  "ticker": "LPGI",
  "source": "yfinance:LPGI.JK",
- "fetched_at": "2026-12-27T12:55:26+00:00",
+ "fetched_at": "2026-12-27T16:15:18+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4824147427328.0,
+  "net_income_parent": 195846455296.0,
+  "ebitda": 243339509760.0,
+  "cfo": 339753893888.0,
+  "cash": 12382999552.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 388.472,
+  "current_ratio": 1.36
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3000000000.0,
  "statements": [

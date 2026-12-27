@@ -1,7 +1,19 @@
 {
  "ticker": "BSSR",
  "source": "yfinance:BSSR.JK",
- "fetched_at": "2026-12-27T12:30:39+00:00",
+ "fetched_at": "2026-12-27T15:54:26+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 736033024.0,
+  "net_income_parent": 134133672.0,
+  "ebitda": 225004640.0,
+  "cfo": 200582624.0,
+  "cash": 75516248.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 0.097,
+  "current_ratio": 1.896
+ },
  "statement_currency": "USD",
  "shares_outstanding": 2616500000.0,
  "statements": [

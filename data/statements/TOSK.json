@@ -1,11 +1,23 @@
 {
  "ticker": "TOSK",
  "source": "yfinance:TOSK.JK",
- "fetched_at": "2026-12-27T12:35:53+00:00",
+ "fetched_at": "2026-12-27T15:38:20+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1644921749504.0,
+  "net_income_parent": 2825908736.0,
+  "ebitda": 10714728448.0,
+  "cfo": -80880176.0,
+  "cash": 22849468416.0,
+  "total_debt": 30880126976.0,
+  "book_value_per_share": 35.89,
+  "current_ratio": 2.338
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4375277300.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

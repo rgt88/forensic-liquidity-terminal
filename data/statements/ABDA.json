@@ -1,7 +1,19 @@
 {
  "ticker": "ABDA",
  "source": "yfinance:ABDA.JK",
- "fetched_at": "2026-12-27T12:54:46+00:00",
+ "fetched_at": "2026-12-27T16:14:49+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1170577686528.0,
+  "net_income_parent": 122812039168.0,
+  "ebitda": 147211911168.0,
+  "cfo": 98841853952.0,
+  "cash": 2258893275136.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 2988.438,
+  "current_ratio": 2.3
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 35373600.0,
  "statements": [

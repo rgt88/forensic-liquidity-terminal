@@ -1,7 +1,19 @@
 {
  "ticker": "MAHA",
  "source": "yfinance:MAHA.JK",
- "fetched_at": "2026-12-27T12:40:47+00:00",
+ "fetched_at": "2026-12-27T16:03:26+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3228769714176.0,
+  "net_income_parent": 333701677056.0,
+  "ebitda": 616101380096.0,
+  "cfo": 656259481600.0,
+  "cash": 459149934592.0,
+  "total_debt": 532890910720.0,
+  "book_value_per_share": 113.672,
+  "current_ratio": 1.97
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 16394970000.0,
  "statements": [

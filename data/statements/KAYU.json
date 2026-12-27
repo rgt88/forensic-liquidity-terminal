@@ -1,11 +1,12 @@
 {
  "ticker": "KAYU",
  "source": "yfinance:KAYU.JK",
- "fetched_at": "2026-12-27T12:56:58+00:00",
+ "fetched_at": "2026-12-27T15:47:23+00:00",
+ "version": 2,
  "statement_currency": "IDR",
  "shares_outstanding": 665000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Yahoo tidak punya angka keuangan emiten ini."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "BKSL",
  "source": "yfinance:BKSL.JK",
- "fetched_at": "2026-12-27T13:02:26+00:00",
+ "fetched_at": "2026-12-27T15:56:14+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3153572397056.0,
+  "net_income_parent": 884825849856.0,
+  "ebitda": 1240449286144.0,
+  "cfo": -510020190208.0,
+  "cash": 417076445184.0,
+  "total_debt": 3311697395712.0,
+  "book_value_per_share": 91.617,
+  "current_ratio": 2.259
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 357500000.0,
  "statements": [

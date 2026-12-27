@@ -1,11 +1,23 @@
 {
  "ticker": "NELY",
  "source": "yfinance:NELY.JK",
- "fetched_at": "2026-12-27T12:43:47+00:00",
+ "fetched_at": "2026-12-27T15:41:56+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 304195928064.0,
+  "net_income_parent": -17683415040.0,
+  "ebitda": 60744962048.0,
+  "cfo": 110451359744.0,
+  "cash": 141087752192.0,
+  "total_debt": 172026462208.0,
+  "book_value_per_share": 376.53,
+  "current_ratio": 2.914
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2350000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

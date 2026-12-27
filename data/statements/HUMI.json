@@ -1,7 +1,19 @@
 {
  "ticker": "HUMI",
  "source": "yfinance:HUMI.JK",
- "fetched_at": "2026-12-27T12:34:15+00:00",
+ "fetched_at": "2026-12-27T15:58:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 134212168.0,
+  "net_income_parent": -1747074.0,
+  "ebitda": 24488436.0,
+  "cfo": 34988708.0,
+  "cash": 30307480.0,
+  "total_debt": 121687032.0,
+  "book_value_per_share": 0.009,
+  "current_ratio": 1.066
+ },
  "statement_currency": "USD",
  "shares_outstanding": 18063771579.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "ISSP",
  "source": "yfinance:ISSP.JK",
- "fetched_at": "2026-12-27T12:38:48+00:00",
+ "fetched_at": "2026-12-27T16:02:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 6287835791360.0,
+  "net_income_parent": 639698010112.0,
+  "ebitda": 1086854004736.0,
+  "cfo": -1251456057344.0,
+  "cash": 445016997888.0,
+  "total_debt": 4317978034176.0,
+  "book_value_per_share": 853.066,
+  "current_ratio": 1.936
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7033579035.0,
  "statements": [

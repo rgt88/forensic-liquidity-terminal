@@ -1,11 +1,23 @@
 {
  "ticker": "COCO",
  "source": "yfinance:COCO.JK",
- "fetched_at": "2026-12-27T12:30:00+00:00",
+ "fetched_at": "2026-12-27T15:36:20+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 174709932032.0,
+  "net_income_parent": -185292292096.0,
+  "ebitda": -159918817280.0,
+  "cfo": -91348656128.0,
+  "cash": 905778036736.0,
+  "total_debt": 321239744512.0,
+  "book_value_per_share": 94.892,
+  "current_ratio": 10.564
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 14237823696.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

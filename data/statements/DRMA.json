@@ -1,7 +1,19 @@
 {
  "ticker": "DRMA",
  "source": "yfinance:DRMA.JK",
- "fetched_at": "2026-12-27T12:38:23+00:00",
+ "fetched_at": "2026-12-27T16:01:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 6643977814016.0,
+  "net_income_parent": 712199372800.0,
+  "ebitda": 1098419994624.0,
+  "cfo": 809459974144.0,
+  "cash": 716697960448.0,
+  "total_debt": 416628736000.0,
+  "book_value_per_share": 621.74,
+  "current_ratio": 1.849
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4705882300.0,
  "statements": [

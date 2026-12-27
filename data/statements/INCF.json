@@ -1,11 +1,23 @@
 {
  "ticker": "INCF",
  "source": "yfinance:INCF.JK",
- "fetched_at": "2026-12-27T12:56:41+00:00",
+ "fetched_at": "2026-12-27T15:47:04+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2025-12-31",
+  "revenue": 128971931648.0,
+  "net_income_parent": -252688448.0,
+  "ebitda": 22790838272.0,
+  "cfo": 13237958656.0,
+  "cash": 3540174592.0,
+  "total_debt": 253345087488.0,
+  "book_value_per_share": 88.19,
+  "current_ratio": 0.949
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1438370465.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

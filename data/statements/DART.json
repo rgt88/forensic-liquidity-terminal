@@ -1,7 +1,19 @@
 {
  "ticker": "DART",
  "source": "yfinance:DART.JK",
- "fetched_at": "2026-12-27T12:48:51+00:00",
+ "fetched_at": "2026-12-27T16:09:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 521374629888.0,
+  "net_income_parent": -251365310464.0,
+  "ebitda": 164566597632.0,
+  "cfo": 27156068352.0,
+  "cash": 34849251328.0,
+  "total_debt": 3358685659136.0,
+  "book_value_per_share": 338.189,
+  "current_ratio": 0.075
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3141390962.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "VICI",
  "source": "yfinance:VICI.JK",
- "fetched_at": "2026-12-27T12:34:09+00:00",
+ "fetched_at": "2026-12-27T15:58:21+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1503120064512.0,
+  "net_income_parent": 105331458048.0,
+  "ebitda": 169239216128.0,
+  "cfo": 123556085760.0,
+  "cash": 158010228736.0,
+  "total_debt": 170238640128.0,
+  "book_value_per_share": 170.702,
+  "current_ratio": 3.413
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6708000000.0,
  "statements": [

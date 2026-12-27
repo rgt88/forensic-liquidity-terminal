@@ -1,11 +1,23 @@
 {
  "ticker": "ZATA",
  "source": "yfinance:ZATA.JK",
- "fetched_at": "2026-12-27T12:35:39+00:00",
+ "fetched_at": "2026-12-27T15:38:15+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 199537737728.0,
+  "net_income_parent": -77664460800.0,
+  "ebitda": 13296901120.0,
+  "cfo": -2604383488.0,
+  "cash": 4422831104.0,
+  "total_debt": 78128586752.0,
+  "book_value_per_share": 31.507,
+  "current_ratio": 5.485
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 8946000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

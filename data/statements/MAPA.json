@@ -1,7 +1,19 @@
 {
  "ticker": "MAPA",
  "source": "yfinance:MAPA.JK",
- "fetched_at": "2026-12-27T13:01:10+00:00",
+ "fetched_at": "2026-12-27T15:53:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 21768089632768.0,
+  "net_income_parent": 2001418059776.0,
+  "ebitda": 3534105870336.0,
+  "cfo": 3282350899200.0,
+  "cash": 1611949015040.0,
+  "total_debt": 2886042910720.0,
+  "book_value_per_share": 355.509,
+  "current_ratio": 1.902
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 28504000000.0,
  "statements": [

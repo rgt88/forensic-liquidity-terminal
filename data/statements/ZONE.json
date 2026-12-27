@@ -1,11 +1,23 @@
 {
  "ticker": "ZONE",
  "source": "yfinance:ZONE.JK",
- "fetched_at": "2026-12-27T12:54:26+00:00",
+ "fetched_at": "2026-12-27T15:45:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 897492058112.0,
+  "net_income_parent": 36167626752.0,
+  "ebitda": 98825650176.0,
+  "cfo": 89240248320.0,
+  "cash": 3421576960.0,
+  "total_debt": 208975052800.0,
+  "book_value_per_share": 467.607,
+  "current_ratio": 1.869
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 870171478.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

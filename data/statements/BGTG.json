@@ -1,7 +1,17 @@
 {
  "ticker": "BGTG",
  "source": "yfinance:BGTG.JK",
- "fetched_at": "2026-12-27T12:41:50+00:00",
+ "fetched_at": "2026-12-27T16:04:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 545962000384.0,
+  "net_income_parent": 230244007936.0,
+  "cfo": -614532972544.0,
+  "cash": 708906975232.0,
+  "total_debt": 31602999296.0,
+  "book_value_per_share": 159.785
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 23970997103.0,
  "statements": [

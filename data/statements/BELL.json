@@ -1,11 +1,23 @@
 {
  "ticker": "BELL",
  "source": "yfinance:BELL.JK",
- "fetched_at": "2026-12-27T12:35:00+00:00",
+ "fetched_at": "2026-12-27T15:37:51+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 654444855296.0,
+  "net_income_parent": 13709998080.0,
+  "ebitda": 58148691968.0,
+  "cfo": 59810181120.0,
+  "cash": 17176263680.0,
+  "total_debt": 150346694656.0,
+  "book_value_per_share": 33.166,
+  "current_ratio": 1.358
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7228231000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "CENT",
  "source": "yfinance:CENT.JK",
- "fetched_at": "2026-12-27T12:34:33+00:00",
+ "fetched_at": "2026-12-27T15:58:47+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2478535081984.0,
+  "net_income_parent": -2234718879744.0,
+  "ebitda": 1561500057600.0,
+  "cfo": 1547506941952.0,
+  "cash": 247106994176.0,
+  "total_debt": 24110256095232.0,
+  "book_value_per_share": 63.874,
+  "current_ratio": 0.076
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 31183464900.0,
  "statements": [

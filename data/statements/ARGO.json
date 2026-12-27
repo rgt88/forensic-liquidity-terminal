@@ -1,7 +1,19 @@
 {
  "ticker": "ARGO",
  "source": "yfinance:ARGO.JK",
- "fetched_at": "2026-12-27T12:53:51+00:00",
+ "fetched_at": "2026-12-27T16:14:04+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 109555900416.0,
+  "net_income_parent": 26115145728.0,
+  "ebitda": 39994527744.0,
+  "cfo": 94014382080.0,
+  "cash": 72465375232.0,
+  "total_debt": 807754858496.0,
+  "book_value_per_share": 50.26,
+  "current_ratio": 0.517
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3174339029.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "MRAT",
  "source": "yfinance:MRAT.JK",
- "fetched_at": "2026-12-27T12:48:15+00:00",
+ "fetched_at": "2026-12-27T16:09:14+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 600673746944.0,
+  "net_income_parent": 7411234304.0,
+  "ebitda": 20086190080.0,
+  "cfo": 12884490240.0,
+  "cash": 174651752448.0,
+  "total_debt": 124612141056.0,
+  "book_value_per_share": 1358.924,
+  "current_ratio": 2.678
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 428000000.0,
  "statements": [

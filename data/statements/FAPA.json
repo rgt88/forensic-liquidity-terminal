@@ -1,7 +1,19 @@
 {
  "ticker": "FAPA",
  "source": "yfinance:FAPA.JK",
- "fetched_at": "2026-12-27T12:55:14+00:00",
+ "fetched_at": "2026-12-27T16:15:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 8871217201152.0,
+  "net_income_parent": 1345873379328.0,
+  "ebitda": 2911812976640.0,
+  "cfo": 1617647763456.0,
+  "cash": 1092857036800.0,
+  "total_debt": 5044722204672.0,
+  "book_value_per_share": 1283.737,
+  "current_ratio": 0.906
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3484989800.0,
  "statements": [

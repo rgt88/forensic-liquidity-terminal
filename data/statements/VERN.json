@@ -1,11 +1,23 @@
 {
  "ticker": "VERN",
  "source": "yfinance:VERN.JK",
- "fetched_at": "2026-12-27T12:39:33+00:00",
+ "fetched_at": "2026-12-27T15:39:53+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 33023686656.0,
+  "net_income_parent": -2426687488.0,
+  "ebitda": 757962240.0,
+  "cfo": -19143241728.0,
+  "cash": 58956005376.0,
+  "total_debt": 12210380800.0,
+  "book_value_per_share": 111.086,
+  "current_ratio": 14.687
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4765648183.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

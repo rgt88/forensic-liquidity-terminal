@@ -1,7 +1,19 @@
 {
  "ticker": "JECX",
  "source": "yfinance:JECX.JK",
- "fetched_at": "2026-12-27T12:32:15+00:00",
+ "fetched_at": "2026-12-27T15:56:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 942266974208.0,
+  "net_income_parent": 46867001344.0,
+  "ebitda": 218874003456.0,
+  "cfo": 130978996224.0,
+  "cash": 279745986560.0,
+  "total_debt": 88268996608.0,
+  "book_value_per_share": 300.79,
+  "current_ratio": 1.512
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3253222300.0,
  "statements": [

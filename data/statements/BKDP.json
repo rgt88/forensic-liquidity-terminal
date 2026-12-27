@@ -1,7 +1,19 @@
 {
  "ticker": "BKDP",
  "source": "yfinance:BKDP.JK",
- "fetched_at": "2026-12-27T12:37:28+00:00",
+ "fetched_at": "2026-12-27T16:01:00+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 36452671488.0,
+  "net_income_parent": -28099241984.0,
+  "ebitda": -1210446976.0,
+  "cfo": -23226406912.0,
+  "cash": 1780446080.0,
+  "total_debt": 343499210752.0,
+  "book_value_per_share": 38.5,
+  "current_ratio": 0.971
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7513992252.0,
  "statements": [

@@ -1,7 +1,19 @@
 {
  "ticker": "WIRG",
  "source": "yfinance:WIRG.JK",
- "fetched_at": "2026-12-27T13:02:50+00:00",
+ "fetched_at": "2026-12-27T16:00:52+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2452139016192.0,
+  "net_income_parent": 54673076224.0,
+  "ebitda": 120596643840.0,
+  "cfo": 118430646272.0,
+  "cash": 44002172928.0,
+  "total_debt": 137397100544.0,
+  "book_value_per_share": 73.377,
+  "current_ratio": 1.757
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 11938622394.0,
  "statements": [

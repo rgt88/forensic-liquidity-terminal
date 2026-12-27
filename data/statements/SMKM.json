@@ -1,11 +1,23 @@
 {
  "ticker": "SMKM",
  "source": "yfinance:SMKM.JK",
- "fetched_at": "2026-12-27T12:42:39+00:00",
+ "fetched_at": "2026-12-27T15:41:24+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 87934410752.0,
+  "net_income_parent": -6547383296.0,
+  "ebitda": 314654592.0,
+  "cfo": 8018449920.0,
+  "cash": 27020689408.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 160.536,
+  "current_ratio": 9.959
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1253000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

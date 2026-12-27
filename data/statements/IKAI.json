@@ -1,7 +1,19 @@
 {
  "ticker": "IKAI",
  "source": "yfinance:IKAI.JK",
- "fetched_at": "2026-12-27T12:40:43+00:00",
+ "fetched_at": "2026-12-27T16:03:21+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 182047997952.0,
+  "net_income_parent": -38352678912.0,
+  "ebitda": 5425687040.0,
+  "cfo": 41617584128.0,
+  "cash": 15702744064.0,
+  "total_debt": 301687996416.0,
+  "book_value_per_share": 50.838,
+  "current_ratio": 1.045
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 13305799387.0,
  "statements": [

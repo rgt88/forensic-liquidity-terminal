@@ -1,7 +1,19 @@
 {
  "ticker": "UNTD",
  "source": "yfinance:UNTD.JK",
- "fetched_at": "2026-12-27T12:34:22+00:00",
+ "fetched_at": "2026-12-27T15:58:34+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 406556377088.0,
+  "net_income_parent": -98263310336.0,
+  "ebitda": -47491436544.0,
+  "cfo": -13377870848.0,
+  "cash": 141142114304.0,
+  "total_debt": 566276784128.0,
+  "book_value_per_share": 72.919,
+  "current_ratio": 1.524
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6666666700.0,
  "statements": [

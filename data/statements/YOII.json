@@ -1,11 +1,23 @@
 {
  "ticker": "YOII",
  "source": "yfinance:YOII.JK",
- "fetched_at": "2026-12-27T12:44:55+00:00",
+ "fetched_at": "2026-12-27T15:42:28+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 746988240896.0,
+  "net_income_parent": 14434262016.0,
+  "ebitda": 22075203584.0,
+  "cfo": 16156072960.0,
+  "cash": 182248407040.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 69.451,
+  "current_ratio": 1.722
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3926983181.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

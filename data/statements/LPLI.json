@@ -1,7 +1,19 @@
 {
  "ticker": "LPLI",
  "source": "yfinance:LPLI.JK",
- "fetched_at": "2026-12-27T12:53:38+00:00",
+ "fetched_at": "2026-12-27T16:13:51+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 10734999552.0,
+  "net_income_parent": 264807006208.0,
+  "ebitda": -13201000448.0,
+  "cfo": -4200999936.0,
+  "cash": 704689012736.0,
+  "total_debt": 10035999744.0,
+  "book_value_per_share": 1530.665,
+  "current_ratio": 68.326
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 157927368.0,
  "statements": [

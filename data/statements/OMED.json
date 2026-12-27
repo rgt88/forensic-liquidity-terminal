@@ -1,7 +1,19 @@
 {
  "ticker": "OMED",
  "source": "yfinance:OMED.JK",
- "fetched_at": "2026-12-27T12:43:22+00:00",
+ "fetched_at": "2026-12-27T16:05:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2446843183104.0,
+  "net_income_parent": 444617129984.0,
+  "ebitda": 541309763584.0,
+  "cfo": 448249397248.0,
+  "cash": 1436257353728.0,
+  "total_debt": 257784004608.0,
+  "book_value_per_share": 109.053,
+  "current_ratio": 9.474
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 27025119900.0,
  "statements": [

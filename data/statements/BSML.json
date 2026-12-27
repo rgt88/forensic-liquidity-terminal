@@ -1,11 +1,23 @@
 {
  "ticker": "BSML",
  "source": "yfinance:BSML.JK",
- "fetched_at": "2026-12-27T12:31:52+00:00",
+ "fetched_at": "2026-12-27T15:36:55+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 57991090176.0,
+  "net_income_parent": 2386915584.0,
+  "ebitda": 2099381504.0,
+  "cfo": 15172233216.0,
+  "cash": 1317401344.0,
+  "total_debt": 17659265024.0,
+  "book_value_per_share": 72.216,
+  "current_ratio": 1.167
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1850225000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

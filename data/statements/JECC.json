@@ -1,7 +1,19 @@
 {
  "ticker": "JECC",
  "source": "yfinance:JECC.JK",
- "fetched_at": "2026-12-27T12:52:03+00:00",
+ "fetched_at": "2026-12-27T16:12:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4077747961856.0,
+  "net_income_parent": 90252935168.0,
+  "ebitda": 200840937472.0,
+  "cfo": -242580750336.0,
+  "cash": 151247388672.0,
+  "total_debt": 1369528205312.0,
+  "book_value_per_share": 1345.429,
+  "current_ratio": 1.214
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 756000000.0,
  "statements": [

@@ -1,7 +1,17 @@
 {
  "ticker": "SUPA",
  "source": "yfinance:SUPA.JK",
- "fetched_at": "2026-12-27T12:30:52+00:00",
+ "fetched_at": "2026-12-27T15:54:38+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1700032020480.0,
+  "net_income_parent": 339446988800.0,
+  "cfo": -4220620898304.0,
+  "cash": 864239026176.0,
+  "total_debt": 720652009472.0,
+  "book_value_per_share": 248.48
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 33897017650.0,
  "statements": [

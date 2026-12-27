@@ -1,11 +1,23 @@
 {
  "ticker": "ATAP",
  "source": "yfinance:ATAP.JK",
- "fetched_at": "2026-12-27T12:46:24+00:00",
+ "fetched_at": "2026-12-27T15:42:57+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 18685734912.0,
+  "net_income_parent": 764773632.0,
+  "ebitda": 2277267456.0,
+  "cfo": -129368528.0,
+  "cash": 8450032128.0,
+  "total_debt": 8421499904.0,
+  "book_value_per_share": 62.316,
+  "current_ratio": 5.356
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1250000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

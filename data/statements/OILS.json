@@ -1,11 +1,23 @@
 {
  "ticker": "OILS",
  "source": "yfinance:OILS.JK",
- "fetched_at": "2026-12-27T12:41:39+00:00",
+ "fetched_at": "2026-12-27T15:40:57+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1382669352960.0,
+  "net_income_parent": 24774098944.0,
+  "ebitda": 55328878592.0,
+  "cfo": -6175171072.0,
+  "cash": 3910802432.0,
+  "total_debt": 130255380480.0,
+  "book_value_per_share": 264.166,
+  "current_ratio": 1.304
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 454056563.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

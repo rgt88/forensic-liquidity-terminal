@@ -1,7 +1,19 @@
 {
  "ticker": "PICO",
  "source": "yfinance:PICO.JK",
- "fetched_at": "2026-12-27T12:32:28+00:00",
+ "fetched_at": "2026-12-27T15:56:42+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 601521455104.0,
+  "net_income_parent": 5245818368.0,
+  "ebitda": 10576857088.0,
+  "cfo": -94595473408.0,
+  "cash": 6768970752.0,
+  "total_debt": 105773441024.0,
+  "book_value_per_share": 377.845,
+  "current_ratio": 0.886
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 568375000.0,
  "statements": [

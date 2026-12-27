@@ -1,11 +1,23 @@
 {
  "ticker": "HAIS",
  "source": "yfinance:HAIS.JK",
- "fetched_at": "2026-12-27T12:49:51+00:00",
+ "fetched_at": "2026-12-27T15:44:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 812788023296.0,
+  "net_income_parent": 38471847936.0,
+  "ebitda": 153363578880.0,
+  "cfo": 186280460288.0,
+  "cash": 109193527296.0,
+  "total_debt": 662958047232.0,
+  "book_value_per_share": 294.622,
+  "current_ratio": 1.328
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2626250000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

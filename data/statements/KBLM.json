@@ -1,11 +1,23 @@
 {
  "ticker": "KBLM",
  "source": "yfinance:KBLM.JK",
- "fetched_at": "2026-12-27T12:52:01+00:00",
+ "fetched_at": "2026-12-27T15:45:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2619210203136.0,
+  "net_income_parent": 53938167808.0,
+  "ebitda": 92620529664.0,
+  "cfo": 122501775360.0,
+  "cash": 211507970048.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 1312.86,
+  "current_ratio": 1.553
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1120000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

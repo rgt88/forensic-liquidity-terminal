@@ -1,7 +1,19 @@
 {
  "ticker": "TAPG",
  "source": "yfinance:TAPG.JK",
- "fetched_at": "2026-12-27T13:00:56+00:00",
+ "fetched_at": "2026-12-27T15:52:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 12640984236032.0,
+  "net_income_parent": 4528252911616.0,
+  "ebitda": 5278956257280.0,
+  "cfo": 4137033924608.0,
+  "cash": 2540225953792.0,
+  "total_debt": 964499996672.0,
+  "book_value_per_share": 590.176,
+  "current_ratio": 2.309
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 19852540000.0,
  "statements": [

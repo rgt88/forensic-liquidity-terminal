@@ -1,7 +1,19 @@
 {
  "ticker": "DSSA",
  "source": "yfinance:DSSA.JK",
- "fetched_at": "2026-12-27T12:59:40+00:00",
+ "fetched_at": "2026-12-27T15:50:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3625583872.0,
+  "net_income_parent": 280904864.0,
+  "ebitda": 667313984.0,
+  "cfo": 354275008.0,
+  "cash": 810650496.0,
+  "total_debt": 2030912512.0,
+  "book_value_per_share": 0.015,
+  "current_ratio": 1.719
+ },
  "statement_currency": "USD",
  "shares_outstanding": 188785446800.0,
  "statements": [

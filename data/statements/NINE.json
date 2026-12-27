@@ -1,11 +1,23 @@
 {
  "ticker": "NINE",
  "source": "yfinance:NINE.JK",
- "fetched_at": "2026-12-27T12:42:34+00:00",
+ "fetched_at": "2026-12-27T15:41:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2025-12-31",
+  "revenue": 2354131456.0,
+  "net_income_parent": -9945912320.0,
+  "ebitda": -11426383872.0,
+  "cfo": -1565161088.0,
+  "cash": 2099201920.0,
+  "total_debt": 4179878912.0,
+  "book_value_per_share": 11.888,
+  "current_ratio": 2.817
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2157000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,7 +1,19 @@
 {
  "ticker": "APLI",
  "source": "yfinance:APLI.JK",
- "fetched_at": "2026-12-27T12:54:20+00:00",
+ "fetched_at": "2026-12-27T16:14:28+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 327555743744.0,
+  "net_income_parent": 13562774528.0,
+  "ebitda": 29715716096.0,
+  "cfo": 56958300160.0,
+  "cash": 41229217792.0,
+  "total_debt": 67178807296.0,
+  "book_value_per_share": 218.864,
+  "current_ratio": 2.369
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1362671400.0,
  "statements": [

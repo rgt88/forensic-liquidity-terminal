@@ -1,7 +1,19 @@
 {
  "ticker": "CTRA",
  "source": "yfinance:CTRA.JK",
- "fetched_at": "2026-12-27T13:00:20+00:00",
+ "fetched_at": "2026-12-27T15:51:23+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 11710750523392.0,
+  "net_income_parent": 2363042037760.0,
+  "ebitda": 3703580917760.0,
+  "cfo": 1009277009920.0,
+  "cash": 8492223037440.0,
+  "total_debt": 8085185232896.0,
+  "book_value_per_share": 1333.827,
+  "current_ratio": 2.273
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 18535695255.0,
  "statements": [

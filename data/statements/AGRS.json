@@ -1,7 +1,17 @@
 {
  "ticker": "AGRS",
  "source": "yfinance:AGRS.JK",
- "fetched_at": "2026-12-27T12:43:04+00:00",
+ "fetched_at": "2026-12-27T16:04:56+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 702174003200.0,
+  "net_income_parent": 231412006912.0,
+  "cfo": -1201586044928.0,
+  "cash": 1567295012864.0,
+  "total_debt": 6079671959552.0,
+  "book_value_per_share": 125.262
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 47864384874.0,
  "statements": [

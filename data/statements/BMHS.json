@@ -1,7 +1,19 @@
 {
  "ticker": "BMHS",
  "source": "yfinance:BMHS.JK",
- "fetched_at": "2026-12-27T12:41:53+00:00",
+ "fetched_at": "2026-12-27T16:04:08+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1646654783488.0,
+  "net_income_parent": 4838878720.0,
+  "ebitda": 147168296960.0,
+  "cfo": 216156995584.0,
+  "cash": 751065300992.0,
+  "total_debt": 1490064506880.0,
+  "book_value_per_share": 227.19,
+  "current_ratio": 1.64
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 8603416176.0,
  "statements": [

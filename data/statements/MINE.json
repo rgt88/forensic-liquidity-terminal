@@ -1,7 +1,19 @@
 {
  "ticker": "MINE",
  "source": "yfinance:MINE.JK",
- "fetched_at": "2026-12-27T12:47:56+00:00",
+ "fetched_at": "2026-12-27T16:08:56+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2338981937152.0,
+  "net_income_parent": 180712996864.0,
+  "ebitda": 368663003136.0,
+  "cfo": 755252002816.0,
+  "cash": 426434002944.0,
+  "total_debt": 611324985344.0,
+  "book_value_per_share": 238.739,
+  "current_ratio": 1.679
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4084435300.0,
  "statements": [

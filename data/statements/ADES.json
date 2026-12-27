@@ -1,7 +1,19 @@
 {
  "ticker": "ADES",
  "source": "yfinance:ADES.JK",
- "fetched_at": "2026-12-27T12:39:50+00:00",
+ "fetched_at": "2026-12-27T16:02:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4120141889536.0,
+  "net_income_parent": 1064531984384.0,
+  "ebitda": 1372973957120.0,
+  "cfo": 789674000384.0,
+  "cash": 703654002688.0,
+  "total_debt": 127474999296.0,
+  "book_value_per_share": 6462.349,
+  "current_ratio": 2.538
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 589896800.0,
  "statements": [

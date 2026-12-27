@@ -1,7 +1,19 @@
 {
  "ticker": "BUMI",
  "source": "yfinance:BUMI.JK",
- "fetched_at": "2026-12-27T12:58:30+00:00",
+ "fetched_at": "2026-12-27T15:48:57+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1827767936.0,
+  "net_income_parent": 200081568.0,
+  "ebitda": 251279248.0,
+  "cfo": 82579160.0,
+  "cash": 194865616.0,
+  "total_debt": 800040128.0,
+  "book_value_per_share": 0.005,
+  "current_ratio": 1.288
+ },
  "statement_currency": "USD",
  "shares_outstanding": 371335392068.0,
  "statements": [

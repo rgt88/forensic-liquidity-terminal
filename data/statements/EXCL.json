@@ -1,7 +1,19 @@
 {
  "ticker": "EXCL",
  "source": "yfinance:EXCL.JK",
- "fetched_at": "2026-12-27T13:00:09+00:00",
+ "fetched_at": "2026-12-27T15:51:07+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 47635973013504.0,
+  "net_income_parent": -3424399130624.0,
+  "ebitda": 7925680046080.0,
+  "cfo": 23890740903936.0,
+  "cash": 2601259892736.0,
+  "total_debt": 62622653218816.0,
+  "book_value_per_share": 1552.836,
+  "current_ratio": 0.272
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 18199862451.0,
  "statements": [

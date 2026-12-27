@@ -1,7 +1,19 @@
 {
  "ticker": "HRME",
  "source": "yfinance:HRME.JK",
- "fetched_at": "2026-12-27T12:32:48+00:00",
+ "fetched_at": "2026-12-27T15:57:00+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 95928180736.0,
+  "net_income_parent": -16169464832.0,
+  "ebitda": 1641929728.0,
+  "cfo": -28250456064.0,
+  "cash": 50204901376.0,
+  "total_debt": 212471562240.0,
+  "book_value_per_share": 87.974,
+  "current_ratio": 0.34
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5958750000.0,
  "statements": [

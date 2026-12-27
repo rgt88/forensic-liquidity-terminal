@@ -1,7 +1,19 @@
 {
  "ticker": "MICE",
  "source": "yfinance:MICE.JK",
- "fetched_at": "2026-12-27T12:54:50+00:00",
+ "fetched_at": "2026-12-27T16:14:52+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1308760735744.0,
+  "net_income_parent": 37021347840.0,
+  "ebitda": 91540348928.0,
+  "cfo": 2267230208.0,
+  "cash": 66772152320.0,
+  "total_debt": 305900617728.0,
+  "book_value_per_share": 1659.449,
+  "current_ratio": 1.815
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 600000000.0,
  "statements": [

@@ -1,7 +1,18 @@
 {
  "ticker": "WOMF",
  "source": "yfinance:WOMF.JK",
- "fetched_at": "2026-12-27T12:53:12+00:00",
+ "fetched_at": "2026-12-27T16:13:25+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 1167105064960.0,
+  "net_income_parent": 154504003584.0,
+  "cfo": -42433998848.0,
+  "cash": 1588873003008.0,
+  "total_debt": 6030602797056.0,
+  "book_value_per_share": 585.133,
+  "current_ratio": 9.814
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3481481480.0,
  "statements": [

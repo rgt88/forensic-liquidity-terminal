@@ -1,7 +1,19 @@
 {
  "ticker": "EPMT",
  "source": "yfinance:EPMT.JK",
- "fetched_at": "2026-12-27T12:45:05+00:00",
+ "fetched_at": "2026-12-27T16:06:35+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 35630218215424.0,
+  "net_income_parent": 877907673088.0,
+  "ebitda": 1354869506048.0,
+  "cfo": 647242842112.0,
+  "cash": 679064961024.0,
+  "total_debt": 15829449728.0,
+  "book_value_per_share": 3143.844,
+  "current_ratio": 2.233
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2708640000.0,
  "statements": [

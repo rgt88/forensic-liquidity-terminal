@@ -1,7 +1,19 @@
 {
  "ticker": "KKGI",
  "source": "yfinance:KKGI.JK",
- "fetched_at": "2026-12-27T12:33:22+00:00",
+ "fetched_at": "2026-12-27T15:57:34+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 150324752.0,
+  "net_income_parent": 13402070.0,
+  "ebitda": 25826200.0,
+  "cfo": 40549108.0,
+  "cash": 60784012.0,
+  "total_debt": 2329422.0,
+  "book_value_per_share": 0.03,
+  "current_ratio": 3.235
+ },
  "statement_currency": "USD",
  "shares_outstanding": 4873329400.0,
  "statements": [

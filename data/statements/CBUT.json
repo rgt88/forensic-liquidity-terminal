@@ -1,7 +1,19 @@
 {
  "ticker": "CBUT",
  "source": "yfinance:CBUT.JK",
- "fetched_at": "2026-12-27T12:52:27+00:00",
+ "fetched_at": "2026-12-27T16:12:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 17802517807104.0,
+  "net_income_parent": 346641989632.0,
+  "ebitda": 784145973248.0,
+  "cfo": -3036084961280.0,
+  "cash": 462730002432.0,
+  "total_debt": 6075556823040.0,
+  "book_value_per_share": 450.852,
+  "current_ratio": 1.087
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3125000000.0,
  "statements": [

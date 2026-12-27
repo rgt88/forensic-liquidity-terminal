@@ -1,7 +1,19 @@
 {
  "ticker": "BBSS",
  "source": "yfinance:BBSS.JK",
- "fetched_at": "2026-12-27T12:36:46+00:00",
+ "fetched_at": "2026-12-27T16:00:29+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3104267008.0,
+  "net_income_parent": -730646784.0,
+  "ebitda": -714086272.0,
+  "cfo": -866488256.0,
+  "cash": 564864064.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 51.076,
+  "current_ratio": 100.554
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4800016020.0,
  "statements": [

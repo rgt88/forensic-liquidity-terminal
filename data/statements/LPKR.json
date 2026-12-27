@@ -1,7 +1,19 @@
 {
  "ticker": "LPKR",
  "source": "yfinance:LPKR.JK",
- "fetched_at": "2026-12-27T12:33:37+00:00",
+ "fetched_at": "2026-12-27T15:57:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 7734708142080.0,
+  "net_income_parent": 1340130983936.0,
+  "ebitda": 1704654012416.0,
+  "cfo": -735885983744.0,
+  "cash": 1603784015872.0,
+  "total_debt": 8884108394496.0,
+  "book_value_per_share": 437.19,
+  "current_ratio": 3.465
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 70877317769.0,
  "statements": [

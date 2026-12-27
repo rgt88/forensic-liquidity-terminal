@@ -1,11 +1,23 @@
 {
  "ticker": "EKAD",
  "source": "yfinance:EKAD.JK",
- "fetched_at": "2026-12-27T12:39:40+00:00",
+ "fetched_at": "2026-12-27T15:39:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 582982631424.0,
+  "net_income_parent": 78588960768.0,
+  "ebitda": 105529540608.0,
+  "cfo": 92474048512.0,
+  "cash": 539045658624.0,
+  "total_debt": 23419750400.0,
+  "book_value_per_share": 361.518,
+  "current_ratio": 18.678
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3493875000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

@@ -1,11 +1,23 @@
 {
  "ticker": "CSIS",
  "source": "yfinance:CSIS.JK",
- "fetched_at": "2026-12-27T12:41:59+00:00",
+ "fetched_at": "2026-12-27T15:41:07+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 121176301568.0,
+  "net_income_parent": 21910609920.0,
+  "ebitda": 45649842176.0,
+  "cfo": 22330198016.0,
+  "cash": 179215876096.0,
+  "total_debt": 69305368576.0,
+  "book_value_per_share": 192.981,
+  "current_ratio": 5.695
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1829805386.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

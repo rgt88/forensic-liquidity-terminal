@@ -1,7 +1,19 @@
 {
  "ticker": "ADRO",
  "source": "yfinance:ADRO.JK",
- "fetched_at": "2026-12-27T12:58:55+00:00",
+ "fetched_at": "2026-12-27T15:49:25+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2426853888.0,
+  "net_income_parent": 662659008.0,
+  "ebitda": 1091633024.0,
+  "cfo": 592692992.0,
+  "cash": 2024621056.0,
+  "total_debt": 1827590016.0,
+  "book_value_per_share": 0.175,
+  "current_ratio": 3.742
+ },
  "statement_currency": "USD",
  "shares_outstanding": 28800494200.0,
  "statements": [

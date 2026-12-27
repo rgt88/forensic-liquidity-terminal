@@ -1,7 +1,19 @@
 {
  "ticker": "ARKO",
  "source": "yfinance:ARKO.JK",
- "fetched_at": "2026-12-27T12:31:33+00:00",
+ "fetched_at": "2026-12-27T15:55:42+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 340859387904.0,
+  "net_income_parent": 72845729792.0,
+  "ebitda": 31013974016.0,
+  "cfo": -190679744512.0,
+  "cash": 44950441984.0,
+  "total_debt": 1374150197248.0,
+  "book_value_per_share": 191.594,
+  "current_ratio": 2.815
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2928495000.0,
  "statements": [

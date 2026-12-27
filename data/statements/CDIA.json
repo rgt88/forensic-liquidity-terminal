@@ -1,7 +1,19 @@
 {
  "ticker": "CDIA",
  "source": "yfinance:CDIA.JK",
- "fetched_at": "2026-12-27T12:29:29+00:00",
+ "fetched_at": "2026-12-27T15:51:13+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 165218000.0,
+  "net_income_parent": 73709512.0,
+  "ebitda": 36621528.0,
+  "cfo": 10318896.0,
+  "cash": 716237248.0,
+  "total_debt": 894287872.0,
+  "book_value_per_share": 0.008,
+  "current_ratio": 8.925
+ },
  "statement_currency": "USD",
  "shares_outstanding": 124749839100.0,
  "statements": [

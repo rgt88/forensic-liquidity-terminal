@@ -1,11 +1,23 @@
 {
  "ticker": "LRNA",
  "source": "yfinance:LRNA.JK",
- "fetched_at": "2026-12-27T12:55:03+00:00",
+ "fetched_at": "2026-12-27T15:45:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 51199381504.0,
+  "net_income_parent": -26608580608.0,
+  "ebitda": -11299563520.0,
+  "cfo": -9176638464.0,
+  "cash": 527789120.0,
+  "total_debt": 5348949504.0,
+  "book_value_per_share": 716.907,
+  "current_ratio": 0.854
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 350000022.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

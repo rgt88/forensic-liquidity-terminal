@@ -1,7 +1,19 @@
 {
  "ticker": "ALDO",
  "source": "yfinance:ALDO.JK",
- "fetched_at": "2026-12-27T12:48:37+00:00",
+ "fetched_at": "2026-12-27T16:09:34+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2445689225216.0,
+  "net_income_parent": 186585284608.0,
+  "ebitda": 330111811584.0,
+  "cfo": 25471326208.0,
+  "cash": 101401772032.0,
+  "total_debt": 637146824704.0,
+  "book_value_per_share": 452.391,
+  "current_ratio": 1.33
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2695243344.0,
  "statements": [

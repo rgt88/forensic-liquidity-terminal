@@ -1,7 +1,19 @@
 {
  "ticker": "DMMX",
  "source": "yfinance:DMMX.JK",
- "fetched_at": "2026-12-27T12:46:56+00:00",
+ "fetched_at": "2026-12-27T16:08:17+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 384743276544.0,
+  "net_income_parent": 30835965952.0,
+  "ebitda": 77366534144.0,
+  "cfo": -34272079872.0,
+  "cash": 69471649792.0,
+  "total_debt": 64353521664.0,
+  "book_value_per_share": 88.174,
+  "current_ratio": 2.592
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7259435200.0,
  "statements": [

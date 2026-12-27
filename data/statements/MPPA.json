@@ -1,7 +1,19 @@
 {
  "ticker": "MPPA",
  "source": "yfinance:MPPA.JK",
- "fetched_at": "2026-12-27T12:39:01+00:00",
+ "fetched_at": "2026-12-27T16:02:16+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 7429986189312.0,
+  "net_income_parent": -154737999872.0,
+  "ebitda": 98574999552.0,
+  "cfo": 196268998656.0,
+  "cash": 227262005248.0,
+  "total_debt": 1338459947008.0,
+  "book_value_per_share": 27.78,
+  "current_ratio": 0.806
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 33828872408.0,
  "statements": [

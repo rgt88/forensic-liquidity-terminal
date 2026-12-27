@@ -1,7 +1,19 @@
 {
  "ticker": "TEBE",
  "source": "yfinance:TEBE.JK",
- "fetched_at": "2026-12-27T12:29:27+00:00",
+ "fetched_at": "2026-12-27T15:51:02+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 479707496448.0,
+  "net_income_parent": 112996753408.0,
+  "ebitda": 193943109632.0,
+  "cfo": 94824628224.0,
+  "cash": 455304609792.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 836.95,
+  "current_ratio": 12.102
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1285000000.0,
  "statements": [

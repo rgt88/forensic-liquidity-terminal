@@ -1,7 +1,19 @@
 {
  "ticker": "MDKA",
  "source": "yfinance:MDKA.JK",
- "fetched_at": "2026-12-27T12:59:10+00:00",
+ "fetched_at": "2026-12-27T15:49:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2868428544.0,
+  "net_income_parent": 129818040.0,
+  "ebitda": 892688896.0,
+  "cfo": 314676832.0,
+  "cash": 593349888.0,
+  "total_debt": 2923368448.0,
+  "book_value_per_share": 0.036,
+  "current_ratio": 1.09
+ },
  "statement_currency": "USD",
  "shares_outstanding": 24421264171.0,
  "statements": [

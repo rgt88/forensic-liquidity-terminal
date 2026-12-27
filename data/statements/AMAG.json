@@ -1,7 +1,19 @@
 {
  "ticker": "AMAG",
  "source": "yfinance:AMAG.JK",
- "fetched_at": "2026-12-27T12:54:07+00:00",
+ "fetched_at": "2026-12-27T16:14:20+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3238074777600.0,
+  "net_income_parent": 220478472192.0,
+  "ebitda": 231525253120.0,
+  "cfo": 232180269056.0,
+  "cash": 799285903360.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 456.547,
+  "current_ratio": 1.325
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4945746416.0,
  "statements": [

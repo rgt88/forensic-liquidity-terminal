@@ -1,7 +1,19 @@
 {
  "ticker": "ASMI",
  "source": "yfinance:ASMI.JK",
- "fetched_at": "2026-12-27T12:42:06+00:00",
+ "fetched_at": "2026-12-27T16:04:19+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1438782324736.0,
+  "net_income_parent": -67912093696.0,
+  "ebitda": -80975069184.0,
+  "cfo": 44789809152.0,
+  "cash": 300623364096.0,
+  "total_debt": 2815648512.0,
+  "book_value_per_share": 29.924,
+  "current_ratio": 2.826
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 8958380460.0,
  "statements": [

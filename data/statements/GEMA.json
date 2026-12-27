@@ -1,7 +1,19 @@
 {
  "ticker": "GEMA",
  "source": "yfinance:GEMA.JK",
- "fetched_at": "2026-12-27T12:49:55+00:00",
+ "fetched_at": "2026-12-27T16:10:42+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1526741729280.0,
+  "net_income_parent": 2221362432.0,
+  "ebitda": 102390423552.0,
+  "cfo": -1843575168.0,
+  "cash": 63149584384.0,
+  "total_debt": 482077310976.0,
+  "book_value_per_share": 267.911,
+  "current_ratio": 1.095
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1597000000.0,
  "statements": [

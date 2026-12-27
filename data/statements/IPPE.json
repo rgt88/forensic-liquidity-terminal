@@ -1,11 +1,23 @@
 {
  "ticker": "IPPE",
  "source": "yfinance:IPPE.JK",
- "fetched_at": "2026-12-27T12:56:51+00:00",
+ "fetched_at": "2026-12-27T15:47:15+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2024-09-30",
+  "revenue": 27242565632.0,
+  "net_income_parent": 1841346048.0,
+  "ebitda": 6165580800.0,
+  "cfo": 7196931072.0,
+  "cash": 704332032.0,
+  "total_debt": 6015041024.0,
+  "book_value_per_share": 62.427,
+  "current_ratio": 11.404
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4600000000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

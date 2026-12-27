@@ -1,7 +1,19 @@
 {
  "ticker": "TCPI",
  "source": "yfinance:TCPI.JK",
- "fetched_at": "2026-12-27T12:33:57+00:00",
+ "fetched_at": "2026-12-27T15:58:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2119467008000.0,
+  "net_income_parent": 190349000704.0,
+  "ebitda": 522603986944.0,
+  "cfo": 1012052983808.0,
+  "cash": 80785997824.0,
+  "total_debt": 1410371026944.0,
+  "book_value_per_share": 447.039,
+  "current_ratio": 0.958
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 5000000000.0,
  "statements": [

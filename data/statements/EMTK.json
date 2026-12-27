@@ -1,7 +1,19 @@
 {
  "ticker": "EMTK",
  "source": "yfinance:EMTK.JK",
- "fetched_at": "2026-12-27T13:00:33+00:00",
+ "fetched_at": "2026-12-27T15:51:42+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 21290964484096.0,
+  "net_income_parent": 96686997504.0,
+  "ebitda": 2231093952512.0,
+  "cfo": 3499641012224.0,
+  "cash": 25977914654720.0,
+  "total_debt": 3669462876160.0,
+  "book_value_per_share": 618.298,
+  "current_ratio": 5.4
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 61182504933.0,
  "statements": [

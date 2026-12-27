@@ -1,7 +1,19 @@
 {
  "ticker": "IRSX",
  "source": "yfinance:IRSX.JK",
- "fetched_at": "2026-12-27T12:29:33+00:00",
+ "fetched_at": "2026-12-27T15:51:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-03-31",
+  "revenue": 549235818496.0,
+  "net_income_parent": 35890126848.0,
+  "ebitda": 38818324480.0,
+  "cfo": 205487112192.0,
+  "cash": 126987730944.0,
+  "total_debt": 1805768448.0,
+  "book_value_per_share": 55.223,
+  "current_ratio": 2.816
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6195047377.0,
  "statements": [

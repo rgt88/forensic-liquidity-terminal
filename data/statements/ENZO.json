@@ -1,11 +1,23 @@
 {
  "ticker": "ENZO",
  "source": "yfinance:ENZO.JK",
- "fetched_at": "2026-12-27T12:41:05+00:00",
+ "fetched_at": "2026-12-27T15:40:41+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 552874672128.0,
+  "net_income_parent": 16999635968.0,
+  "ebitda": 39508008960.0,
+  "cfo": 49913049088.0,
+  "cash": 2315531264.0,
+  "total_debt": 179651330048.0,
+  "book_value_per_share": 81.164,
+  "current_ratio": 1.32
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2162547122.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

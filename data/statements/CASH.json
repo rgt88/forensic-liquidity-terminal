@@ -1,11 +1,23 @@
 {
  "ticker": "CASH",
  "source": "yfinance:CASH.JK",
- "fetched_at": "2026-12-27T12:49:59+00:00",
+ "fetched_at": "2026-12-27T15:44:15+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 136338440192.0,
+  "net_income_parent": -91699937280.0,
+  "ebitda": -48778846208.0,
+  "cfo": -28756539392.0,
+  "cash": 24208201728.0,
+  "total_debt": 17122279424.0,
+  "book_value_per_share": -35.807,
+  "current_ratio": 1.0
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2427802216.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

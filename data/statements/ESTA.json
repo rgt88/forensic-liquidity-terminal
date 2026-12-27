@@ -1,11 +1,23 @@
 {
  "ticker": "ESTA",
  "source": "yfinance:ESTA.JK",
- "fetched_at": "2026-12-27T12:47:24+00:00",
+ "fetched_at": "2026-12-27T15:43:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 53926510592.0,
+  "net_income_parent": -8044509696.0,
+  "ebitda": 20030392320.0,
+  "cfo": 11592985600.0,
+  "cash": 12028499968.0,
+  "total_debt": 136338243584.0,
+  "book_value_per_share": 71.961,
+  "current_ratio": 0.79
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 2425354179.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

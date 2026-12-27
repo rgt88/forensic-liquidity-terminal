@@ -1,7 +1,17 @@
 {
  "ticker": "BNLI",
  "source": "yfinance:BNLI.JK",
- "fetched_at": "2026-12-27T12:38:58+00:00",
+ "fetched_at": "2026-12-27T16:02:13+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 10562278785024.0,
+  "net_income_parent": 3273357000704.0,
+  "cfo": -18076447801344.0,
+  "cash": 19399234813952.0,
+  "total_debt": 23292658319360.0,
+  "book_value_per_share": 1282.803
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 26880234.0,
  "statements": [

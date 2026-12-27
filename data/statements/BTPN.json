@@ -1,7 +1,17 @@
 {
  "ticker": "BTPN",
  "source": "yfinance:BTPN.JK",
- "fetched_at": "2026-12-27T12:55:59+00:00",
+ "fetched_at": "2026-12-27T16:15:56+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 11047705509888.0,
+  "net_income_parent": 656967008256.0,
+  "cfo": -10725986664448.0,
+  "cash": 13368927715328.0,
+  "total_debt": 45798209355776.0,
+  "book_value_per_share": 4661.014
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10645945748.0,
  "statements": [

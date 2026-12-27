@@ -1,7 +1,19 @@
 {
  "ticker": "JTPE",
  "source": "yfinance:JTPE.JK",
- "fetched_at": "2026-12-27T12:36:04+00:00",
+ "fetched_at": "2026-12-27T15:59:51+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3079261388800.0,
+  "net_income_parent": 398419230720.0,
+  "ebitda": 663375839232.0,
+  "cfo": 537946095616.0,
+  "cash": 648273526784.0,
+  "total_debt": 32696449024.0,
+  "book_value_per_share": 199.274,
+  "current_ratio": 1.597
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6784330000.0,
  "statements": [

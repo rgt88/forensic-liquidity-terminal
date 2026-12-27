@@ -1,7 +1,19 @@
 {
  "ticker": "CITA",
  "source": "yfinance:CITA.JK",
- "fetched_at": "2026-12-27T12:42:23+00:00",
+ "fetched_at": "2026-12-27T16:04:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3719887060992.0,
+  "net_income_parent": 1379924705280.0,
+  "ebitda": 793066078208.0,
+  "cfo": 944518856704.0,
+  "cash": 1139420037120.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 2146.066,
+  "current_ratio": 5.887
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3960361250.0,
  "statements": [

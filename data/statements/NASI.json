@@ -1,11 +1,23 @@
 {
  "ticker": "NASI",
  "source": "yfinance:NASI.JK",
- "fetched_at": "2026-12-27T12:31:11+00:00",
+ "fetched_at": "2026-12-27T15:36:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 42982260736.0,
+  "net_income_parent": -1943987456.0,
+  "ebitda": 383880928.0,
+  "cfo": 2237442304.0,
+  "cash": 813512128.0,
+  "total_debt": 8316206592.0,
+  "book_value_per_share": 68.596,
+  "current_ratio": 4.104
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 807400000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

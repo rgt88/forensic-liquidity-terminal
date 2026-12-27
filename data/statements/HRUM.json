@@ -1,7 +1,19 @@
 {
  "ticker": "HRUM",
  "source": "yfinance:HRUM.JK",
- "fetched_at": "2026-12-27T13:02:13+00:00",
+ "fetched_at": "2026-12-27T15:55:23+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 2139775104.0,
+  "net_income_parent": 70863952.0,
+  "ebitda": 421086304.0,
+  "cfo": 451125568.0,
+  "cash": 200249824.0,
+  "total_debt": 575920256.0,
+  "book_value_per_share": 0.076,
+  "current_ratio": 2.419
+ },
  "statement_currency": "USD",
  "shares_outstanding": 13148556400.0,
  "statements": [

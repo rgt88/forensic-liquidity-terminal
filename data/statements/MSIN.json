@@ -1,7 +1,19 @@
 {
  "ticker": "MSIN",
  "source": "yfinance:MSIN.JK",
- "fetched_at": "2026-12-27T12:33:32+00:00",
+ "fetched_at": "2026-12-27T15:57:53+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3852631015424.0,
+  "net_income_parent": 975064989696.0,
+  "ebitda": 906803019776.0,
+  "cfo": -8759000064.0,
+  "cash": 129505001472.0,
+  "total_debt": 261608996864.0,
+  "book_value_per_share": 112.634,
+  "current_ratio": 2.843
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 60676178205.0,
  "statements": [

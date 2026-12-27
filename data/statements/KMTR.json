@@ -1,7 +1,19 @@
 {
  "ticker": "KMTR",
  "source": "yfinance:KMTR.JK",
- "fetched_at": "2026-12-27T12:51:12+00:00",
+ "fetched_at": "2026-12-27T16:11:44+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 12795485618176.0,
+  "net_income_parent": -11804489728.0,
+  "ebitda": 339950632960.0,
+  "cfo": -521788096512.0,
+  "cash": 514737307648.0,
+  "total_debt": 3123378913280.0,
+  "book_value_per_share": 261.871,
+  "current_ratio": 1.311
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 8215366379.0,
  "statements": [

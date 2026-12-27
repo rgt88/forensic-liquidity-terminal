@@ -1,11 +1,23 @@
 {
  "ticker": "TALF",
  "source": "yfinance:TALF.JK",
- "fetched_at": "2026-12-27T12:43:49+00:00",
+ "fetched_at": "2026-12-27T15:41:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1525046181888.0,
+  "net_income_parent": 74040377344.0,
+  "ebitda": 158297849856.0,
+  "cfo": 109672898560.0,
+  "cash": 33258528768.0,
+  "total_debt": 251595292672.0,
+  "book_value_per_share": 983.364,
+  "current_ratio": 1.994
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1353435000.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

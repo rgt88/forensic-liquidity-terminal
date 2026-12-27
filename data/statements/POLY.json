@@ -1,11 +1,23 @@
 {
  "ticker": "POLY",
  "source": "yfinance:POLY.JK",
- "fetched_at": "2026-12-27T12:57:38+00:00",
+ "fetched_at": "2026-12-27T15:47:57+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 47108276.0,
+  "net_income_parent": -7863864.0,
+  "ebitda": -16063239.0,
+  "cfo": 279895.0,
+  "cash": 4525721.0,
+  "total_debt": 1037236352.0,
+  "book_value_per_share": -0.409,
+  "current_ratio": 0.027
+ },
  "statement_currency": "USD",
  "shares_outstanding": 2495753347.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

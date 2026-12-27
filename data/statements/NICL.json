@@ -1,7 +1,19 @@
 {
  "ticker": "NICL",
  "source": "yfinance:NICL.JK",
- "fetched_at": "2026-12-27T13:02:06+00:00",
+ "fetched_at": "2026-12-27T15:55:01+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 851356876800.0,
+  "net_income_parent": 131991633920.0,
+  "ebitda": 212806352896.0,
+  "cfo": 180668137472.0,
+  "cash": 292378607616.0,
+  "total_debt": 1398883712.0,
+  "book_value_per_share": 84.49,
+  "current_ratio": 3.508
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 10634644907.0,
  "statements": [

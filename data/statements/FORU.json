@@ -1,7 +1,19 @@
 {
  "ticker": "FORU",
  "source": "yfinance:FORU.JK",
- "fetched_at": "2026-12-27T12:31:04+00:00",
+ "fetched_at": "2026-12-27T15:54:54+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 197815795712.0,
+  "net_income_parent": -9066969088.0,
+  "ebitda": 93402357760.0,
+  "cfo": 210289950720.0,
+  "cash": 382661820416.0,
+  "total_debt": 110368972800.0,
+  "book_value_per_share": -1.397,
+  "current_ratio": 0.617
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 170075257380.0,
  "statements": [

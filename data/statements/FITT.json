@@ -1,7 +1,19 @@
 {
  "ticker": "FITT",
  "source": "yfinance:FITT.JK",
- "fetched_at": "2026-12-27T12:46:54+00:00",
+ "fetched_at": "2026-12-27T16:08:14+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 48478625792.0,
+  "net_income_parent": 16444265472.0,
+  "ebitda": 23466764288.0,
+  "cfo": 10738531328.0,
+  "cash": 108664922112.0,
+  "total_debt": 1000000000.0,
+  "book_value_per_share": 71.905,
+  "current_ratio": 1.917
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1304272051.0,
  "statements": [

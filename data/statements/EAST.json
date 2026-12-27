@@ -1,11 +1,23 @@
 {
  "ticker": "EAST",
  "source": "yfinance:EAST.JK",
- "fetched_at": "2026-12-27T12:48:40+00:00",
+ "fetched_at": "2026-12-27T15:43:50+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 92609462272.0,
+  "net_income_parent": 30616119296.0,
+  "ebitda": 45591547904.0,
+  "cfo": 40237256704.0,
+  "cash": 5970579456.0,
+  "total_debt": 6520910336.0,
+  "book_value_per_share": 110.586,
+  "current_ratio": 1.094
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4126405336.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

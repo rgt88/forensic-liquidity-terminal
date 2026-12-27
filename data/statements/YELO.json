@@ -1,11 +1,23 @@
 {
  "ticker": "YELO",
  "source": "yfinance:YELO.JK",
- "fetched_at": "2026-12-27T12:40:10+00:00",
+ "fetched_at": "2026-12-27T15:40:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 41950605312.0,
+  "net_income_parent": -21987622912.0,
+  "ebitda": -21267021824.0,
+  "cfo": 4209667840.0,
+  "cash": 1949968256.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 138.834,
+  "current_ratio": 20.502
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1912774405.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

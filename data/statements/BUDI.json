@@ -1,7 +1,19 @@
 {
  "ticker": "BUDI",
  "source": "yfinance:BUDI.JK",
- "fetched_at": "2026-12-27T12:44:57+00:00",
+ "fetched_at": "2026-12-27T16:06:27+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4296120991744.0,
+  "net_income_parent": 142413004800.0,
+  "ebitda": 528876994560.0,
+  "cfo": 280392007680.0,
+  "cash": 129281998848.0,
+  "total_debt": 1904574988288.0,
+  "book_value_per_share": 370.799,
+  "current_ratio": 1.733
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4491276962.0,
  "statements": [

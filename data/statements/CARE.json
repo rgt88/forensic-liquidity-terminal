@@ -1,7 +1,19 @@
 {
  "ticker": "CARE",
  "source": "yfinance:CARE.JK",
- "fetched_at": "2026-12-27T12:46:07+00:00",
+ "fetched_at": "2026-12-27T16:07:38+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 571053113344.0,
+  "net_income_parent": 6829304320.0,
+  "ebitda": 143253766144.0,
+  "cfo": 29957408768.0,
+  "cash": 961664909312.0,
+  "total_debt": 1551381430272.0,
+  "book_value_per_share": 91.015,
+  "current_ratio": 1.693
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 33250000000.0,
  "statements": [

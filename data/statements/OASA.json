@@ -1,7 +1,19 @@
 {
  "ticker": "OASA",
  "source": "yfinance:OASA.JK",
- "fetched_at": "2026-12-27T12:31:26+00:00",
+ "fetched_at": "2026-12-27T15:55:28+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 10879040512.0,
+  "net_income_parent": -81406672896.0,
+  "ebitda": -64705617920.0,
+  "cfo": 60543660032.0,
+  "cash": 2695590912.0,
+  "total_debt": 64037941248.0,
+  "book_value_per_share": 80.336,
+  "current_ratio": 8.625
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6347220000.0,
  "statements": [

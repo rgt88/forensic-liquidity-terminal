@@ -1,7 +1,19 @@
 {
  "ticker": "BLTA",
  "source": "yfinance:BLTA.JK",
- "fetched_at": "2026-12-27T12:39:20+00:00",
+ "fetched_at": "2026-12-27T16:02:26+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 51924032.0,
+  "net_income_parent": 5462508.0,
+  "ebitda": 11690843.0,
+  "cfo": 21627956.0,
+  "cash": 12203532.0,
+  "total_debt": 66541680.0,
+  "book_value_per_share": 0.003,
+  "current_ratio": 1.254
+ },
  "statement_currency": "USD",
  "shares_outstanding": 23452290427.0,
  "statements": [

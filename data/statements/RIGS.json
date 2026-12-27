@@ -1,7 +1,19 @@
 {
  "ticker": "RIGS",
  "source": "yfinance:RIGS.JK",
- "fetched_at": "2026-12-27T12:53:58+00:00",
+ "fetched_at": "2026-12-27T16:14:10+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 283212546048.0,
+  "net_income_parent": 51283648512.0,
+  "ebitda": 115559301120.0,
+  "cfo": 163787145216.0,
+  "cash": 509655711744.0,
+  "total_debt": 230157600.0,
+  "book_value_per_share": 1512.967,
+  "current_ratio": 29.473
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 609130000.0,
  "statements": [

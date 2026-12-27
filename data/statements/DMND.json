@@ -1,7 +1,19 @@
 {
  "ticker": "DMND",
  "source": "yfinance:DMND.JK",
- "fetched_at": "2026-12-27T12:54:11+00:00",
+ "fetched_at": "2026-12-27T16:14:23+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 12777256124416.0,
+  "net_income_parent": 551948976128.0,
+  "ebitda": 1019536998400.0,
+  "cfo": 424911011840.0,
+  "cash": 532126007296.0,
+  "total_debt": 38307000320.0,
+  "book_value_per_share": 723.835,
+  "current_ratio": 3.515
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9468359000.0,
  "statements": [

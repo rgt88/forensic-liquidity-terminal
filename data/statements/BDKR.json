@@ -1,7 +1,19 @@
 {
  "ticker": "BDKR",
  "source": "yfinance:BDKR.JK",
- "fetched_at": "2026-12-27T12:34:29+00:00",
+ "fetched_at": "2026-12-27T15:58:44+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 384891748352.0,
+  "net_income_parent": 26196541440.0,
+  "ebitda": 80611680256.0,
+  "cfo": 82993512448.0,
+  "cash": 120293228544.0,
+  "total_debt": 131241787392.0,
+  "book_value_per_share": 170.239,
+  "current_ratio": 4.946
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4509522522.0,
  "statements": [

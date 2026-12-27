@@ -1,7 +1,19 @@
 {
  "ticker": "GGRM",
  "source": "yfinance:GGRM.JK",
- "fetched_at": "2026-12-27T13:00:38+00:00",
+ "fetched_at": "2026-12-27T15:51:47+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 83531141218304.0,
+  "net_income_parent": 4971629117440.0,
+  "ebitda": 9877209481216.0,
+  "cfo": 10065267392512.0,
+  "cash": 9394747080704.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 34068.25,
+  "current_ratio": 4.443
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1924088000.0,
  "statements": [

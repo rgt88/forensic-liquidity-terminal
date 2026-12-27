@@ -1,11 +1,23 @@
 {
  "ticker": "SICO",
  "source": "yfinance:SICO.JK",
- "fetched_at": "2026-12-27T12:44:26+00:00",
+ "fetched_at": "2026-12-27T15:42:16+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 147505561600.0,
+  "net_income_parent": 11331103744.0,
+  "ebitda": 22172485632.0,
+  "cfo": 14368228352.0,
+  "cash": 23402631168.0,
+  "total_debt": 38837448704.0,
+  "book_value_per_share": 147.551,
+  "current_ratio": 6.658
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 910077764.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

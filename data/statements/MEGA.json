@@ -1,7 +1,17 @@
 {
  "ticker": "MEGA",
  "source": "yfinance:MEGA.JK",
- "fetched_at": "2026-12-27T12:49:34+00:00",
+ "fetched_at": "2026-12-27T16:10:22+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 6918011092992.0,
+  "net_income_parent": 2993850941440.0,
+  "cfo": 25872409034752.0,
+  "cash": 2153318055936.0,
+  "total_debt": 28844325076992.0,
+  "book_value_per_share": 980.604
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 23481846730.0,
  "statements": [

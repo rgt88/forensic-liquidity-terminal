@@ -1,7 +1,19 @@
 {
  "ticker": "CASA",
  "source": "yfinance:CASA.JK",
- "fetched_at": "2026-12-27T12:45:35+00:00",
+ "fetched_at": "2026-12-27T16:07:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 4013229080576.0,
+  "net_income_parent": 123921997824.0,
+  "ebitda": 1282445017088.0,
+  "cfo": -3675991048192.0,
+  "cash": 13617026039808.0,
+  "total_debt": 4692604092416.0,
+  "book_value_per_share": 152.009,
+  "current_ratio": 1.096
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 54476269803.0,
  "statements": [

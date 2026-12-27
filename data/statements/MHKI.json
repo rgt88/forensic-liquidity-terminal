@@ -1,7 +1,19 @@
 {
  "ticker": "MHKI",
  "source": "yfinance:MHKI.JK",
- "fetched_at": "2026-12-27T12:34:46+00:00",
+ "fetched_at": "2026-12-27T15:59:03+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 196263018496.0,
+  "net_income_parent": 19727728640.0,
+  "ebitda": 32893562880.0,
+  "cfo": 8998238208.0,
+  "cash": 87578296320.0,
+  "total_debt": 5674036224.0,
+  "book_value_per_share": 127.946,
+  "current_ratio": 16.435
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3750000000.0,
  "statements": [

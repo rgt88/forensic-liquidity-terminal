@@ -1,7 +1,19 @@
 {
  "ticker": "JKON",
  "source": "yfinance:JKON.JK",
- "fetched_at": "2026-12-27T12:42:32+00:00",
+ "fetched_at": "2026-12-27T16:04:38+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 5022884560896.0,
+  "net_income_parent": 331157635072.0,
+  "ebitda": 304808394752.0,
+  "cfo": 379564883968.0,
+  "cash": 472914427904.0,
+  "total_debt": 66919219200.0,
+  "book_value_per_share": 208.941,
+  "current_ratio": 2.191
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 16308519860.0,
  "statements": [

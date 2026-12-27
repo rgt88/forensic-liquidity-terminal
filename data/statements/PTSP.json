@@ -1,7 +1,19 @@
 {
  "ticker": "PTSP",
  "source": "yfinance:PTSP.JK",
- "fetched_at": "2026-12-27T12:39:46+00:00",
+ "fetched_at": "2026-12-27T16:02:45+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 725852749824.0,
+  "net_income_parent": 21040402432.0,
+  "ebitda": 50493362176.0,
+  "cfo": 101234778112.0,
+  "cash": 51475476480.0,
+  "total_debt": 73910878208.0,
+  "book_value_per_share": 838.691,
+  "current_ratio": 1.245
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 220808000.0,
  "statements": [

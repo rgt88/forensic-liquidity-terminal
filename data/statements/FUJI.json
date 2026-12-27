@@ -1,7 +1,18 @@
 {
  "ticker": "FUJI",
  "source": "yfinance:FUJI.JK",
- "fetched_at": "2026-12-27T12:31:29+00:00",
+ "fetched_at": "2026-12-27T15:55:33+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 13923729408.0,
+  "net_income_parent": 6872583680.0,
+  "cfo": -18067263488.0,
+  "cash": 83428769792.0,
+  "total_debt": 2050851328.0,
+  "book_value_per_share": 142.978,
+  "current_ratio": 870.23
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1300000000.0,
  "statements": [

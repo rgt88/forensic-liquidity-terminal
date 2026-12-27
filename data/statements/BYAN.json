@@ -1,7 +1,19 @@
 {
  "ticker": "BYAN",
  "source": "yfinance:BYAN.JK",
- "fetched_at": "2026-12-27T13:00:53+00:00",
+ "fetched_at": "2026-12-27T15:52:20+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3421886976.0,
+  "net_income_parent": 835436224.0,
+  "ebitda": 1209768960.0,
+  "cfo": 868763520.0,
+  "cash": 768986112.0,
+  "total_debt": 148575184.0,
+  "book_value_per_share": 0.08,
+  "current_ratio": 2.714
+ },
  "statement_currency": "USD",
  "shares_outstanding": 33333335000.0,
  "statements": [

@@ -1,11 +1,23 @@
 {
  "ticker": "GPSO",
  "source": "yfinance:GPSO.JK",
- "fetched_at": "2026-12-27T12:44:30+00:00",
+ "fetched_at": "2026-12-27T15:42:21+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 11551275008.0,
+  "net_income_parent": -787624896.0,
+  "ebitda": -1801780224.0,
+  "cfo": -6308928000.0,
+  "cash": 1430902016.0,
+  "total_debt": 4520137216.0,
+  "book_value_per_share": 94.634,
+  "current_ratio": 8.371
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 733415103.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

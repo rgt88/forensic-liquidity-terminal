@@ -1,7 +1,19 @@
 {
  "ticker": "ARNA",
  "source": "yfinance:ARNA.JK",
- "fetched_at": "2026-12-27T12:36:26+00:00",
+ "fetched_at": "2026-12-27T16:00:08+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 3252861534208.0,
+  "net_income_parent": 467992903680.0,
+  "ebitda": 774092619776.0,
+  "cfo": 837331845120.0,
+  "cash": 260002349056.0,
+  "total_debt": 2288247296.0,
+  "book_value_per_share": 275.282,
+  "current_ratio": 1.718
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 7029976876.0,
  "statements": [

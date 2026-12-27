@@ -1,11 +1,23 @@
 {
  "ticker": "IPAC",
  "source": "yfinance:IPAC.JK",
- "fetched_at": "2026-12-27T12:56:49+00:00",
+ "fetched_at": "2026-12-27T15:47:12+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 62521159680.0,
+  "net_income_parent": 1593306624.0,
+  "ebitda": 4318850048.0,
+  "cfo": 3002794752.0,
+  "cash": 24573724672.0,
+  "total_debt": 825498816.0,
+  "book_value_per_share": 37.838,
+  "current_ratio": 5.719
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 949868500.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

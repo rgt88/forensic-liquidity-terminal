@@ -1,7 +1,19 @@
 {
  "ticker": "AUTO",
  "source": "yfinance:AUTO.JK",
- "fetched_at": "2026-12-27T13:02:02+00:00",
+ "fetched_at": "2026-12-27T15:54:56+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 22121327624192.0,
+  "net_income_parent": 2436350083072.0,
+  "ebitda": 1809489985536.0,
+  "cfo": 1755188953088.0,
+  "cash": 5087783026688.0,
+  "total_debt": 560530980864.0,
+  "book_value_per_share": 3453.505,
+  "current_ratio": 2.055
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 4819733000.0,
  "statements": [

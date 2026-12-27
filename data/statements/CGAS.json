@@ -1,7 +1,19 @@
 {
  "ticker": "CGAS",
  "source": "yfinance:CGAS.JK",
- "fetched_at": "2026-12-27T12:45:12+00:00",
+ "fetched_at": "2026-12-27T16:06:40+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 770467168256.0,
+  "net_income_parent": 22280802304.0,
+  "ebitda": 57335934976.0,
+  "cfo": 72248786944.0,
+  "cash": 42044985344.0,
+  "total_debt": 82785320960.0,
+  "book_value_per_share": 154.952,
+  "current_ratio": 3.075
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1771525672.0,
  "statements": [

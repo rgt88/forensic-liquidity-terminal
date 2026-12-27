@@ -1,7 +1,19 @@
 {
  "ticker": "PSSI",
  "source": "yfinance:PSSI.JK",
- "fetched_at": "2026-12-27T12:53:29+00:00",
+ "fetched_at": "2026-12-27T16:13:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 47703336.0,
+  "net_income_parent": -2106059.0,
+  "ebitda": 1976195.0,
+  "cfo": 7956343.0,
+  "cash": 63833336.0,
+  "total_debt": 14364101.0,
+  "book_value_per_share": 0.029,
+  "current_ratio": 5.6
+ },
  "statement_currency": "USD",
  "shares_outstanding": 5291895458.0,
  "statements": [

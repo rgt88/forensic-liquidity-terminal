@@ -1,11 +1,23 @@
 {
  "ticker": "BIMA",
  "source": "yfinance:BIMA.JK",
- "fetched_at": "2026-12-27T12:55:55+00:00",
+ "fetched_at": "2026-12-27T15:46:18+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 90704142336.0,
+  "net_income_parent": -27182327808.0,
+  "ebitda": -13229885440.0,
+  "cfo": -3491405824.0,
+  "cash": 824180224.0,
+  "total_debt": 46209515520.0,
+  "book_value_per_share": 33.804,
+  "current_ratio": 0.189
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 608175716.0,
  "notes": [
-  "Yahoo has no financial statements for this company."
+  "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],
  "statements": [
 

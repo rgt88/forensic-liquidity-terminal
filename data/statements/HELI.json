@@ -1,7 +1,19 @@
 {
  "ticker": "HELI",
  "source": "yfinance:HELI.JK",
- "fetched_at": "2026-12-27T12:40:04+00:00",
+ "fetched_at": "2026-12-27T16:02:58+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 152931352576.0,
+  "net_income_parent": 15240344576.0,
+  "ebitda": 26305808384.0,
+  "cfo": 34087522304.0,
+  "cash": 4641750528.0,
+  "total_debt": 76373876736.0,
+  "book_value_per_share": 111.771,
+  "current_ratio": 0.754
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 832862387.0,
  "statements": [
