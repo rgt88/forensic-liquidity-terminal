@@ -1,0 +1,11 @@
+{
+  "ticker": "SYN-USDR",
+  "governance": {
+    "source": "Synthetic fixture, no real filing",
+    "reviewed_by": "fixture generator",
+    "reviewed_on": "2026-12-23",
+    "auditor_opinion": "unqualified",
+    "free_float_pct": 12.8,
+    "controller_pledge_pct": 9
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "ticker": "BRIS",
+  "statements": [
+    {
+      "period_end": "2022-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0242
+      },
+      "source": "BSI Annual Report 2024 (bank basis) https://ir.bankbsi.co.id/newsroom/AnnualReport2024-BRIS-att3.pdf",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": "NPF, the Islamic banking equivalent of NPL"
+    },
+    {
+      "period_end": "2023-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0208
+      },
+      "source": "BSI Annual Report 2024 (bank basis) https://ir.bankbsi.co.id/newsroom/AnnualReport2024-BRIS-att3.pdf",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": "NPF, the Islamic banking equivalent of NPL"
+    },
+    {
+      "period_end": "2024-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.019
+      },
+      "source": "BSI Annual Report 2024 (bank basis) https://ir.bankbsi.co.id/newsroom/AnnualReport2024-BRIS-att3.pdf",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": "NPF, the Islamic banking equivalent of NPL"
+    },
+    {
+      "period_end": "2025-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0181
+      },
+      "source": "BSI news, FY2025 results (bank basis) https://www.bankbsi.co.id/news-update/berita/naik-tertinggi-bris-ungguli-saham-bank-lain-dan-layak-dikoleksi",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": "NPF, the Islamic banking equivalent of NPL"
+    },
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.018
+      },
+      "source": "IDX Channel on BSI 9M26 results (bank basis) https://www.idxchannel.com/market-news/tetap-masuk-daftar-efek-syariah-bsi-bris-kejar-free-float-naik-hingga-20-persen",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": "NPF, the Islamic banking equivalent of NPL"
+    },
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "car": 0.2084,
+        "ldr": 0.9004
+      },
+      "source": "Bisnis.com, 24 Nov 2026 (CAR) https://finansial.bisnis.com/read/20261124/90/2023946/bsi-bris-cetak-laba-rp613-triliun-hingga-kuartal-iii2026-tumbuh-10 and detikFinance (FDR) https://finance.detik.com/bursa-dan-valas/d-8767599/bsi-cetak-laba-rp-6-13-t",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": "FDR used as LDR"
+    }
+  ]
+}

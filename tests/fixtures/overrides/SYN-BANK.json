@@ -1,0 +1,28 @@
+{
+  "ticker": "SYN-BANK",
+  "statements": [
+    {
+      "source": "Synthetic fixture, no real filing",
+      "reviewed_by": "fixture generator",
+      "reviewed_on": "2026-12-23",
+      "period_end": "2025-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "unit": 1000000,
+      "audited": true,
+      "values": {
+        "deposits": 479000000,
+        "npl_gross": 0.027,
+        "car": 0.221
+      }
+    }
+  ],
+  "governance": {
+    "source": "Synthetic fixture, no real filing",
+    "reviewed_by": "fixture generator",
+    "reviewed_on": "2026-12-23",
+    "auditor_opinion": "unqualified",
+    "free_float_pct": 44
+  }
+}

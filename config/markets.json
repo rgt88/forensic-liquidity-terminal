@@ -1,0 +1,28 @@
+{
+  "IDX": {
+    "yahoo_suffix": ".JK",
+    "currency": "IDR",
+    "usd_fx_symbol": "IDR=X",
+    "lot_size": 100,
+    "min_price": 1,
+    "tick_table": [[200, 1], [500, 2], [2000, 5], [5000, 10], [null, 25]],
+    "free_float_min_pct": 15.0,
+    "standard_tickets": [5000000000, 25000000000, 100000000000],
+    "default_ticket": 25000000000,
+    "ticket_range": [1000000000, 500000000000],
+    "notes": "Rp1 minimum price from 28 Sep 2026 (Kep-00136/BEI/09-2026); 15% continuing free float (Regulation I-A, 31 Mar 2026) with transition deadlines from 31 Mar 2027 to 31 Mar 2029."
+  },
+  "US": {
+    "yahoo_suffix": "",
+    "currency": "USD",
+    "usd_fx_symbol": null,
+    "lot_size": 1,
+    "min_price": 0.01,
+    "tick_table": [[1, 0.0001], [null, 0.01]],
+    "free_float_min_pct": null,
+    "standard_tickets": [300000, 1500000, 6000000],
+    "default_ticket": 1500000,
+    "ticket_range": [50000, 50000000],
+    "notes": "Example global adapter. Copy this block for another exchange."
+  }
+}

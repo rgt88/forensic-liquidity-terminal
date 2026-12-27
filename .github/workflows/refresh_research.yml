@@ -1,0 +1,132 @@
+name: Refresh research
+
+on:
+  schedule:
+    - cron: "43 10 * * 1-5" # 17:43 WIB, after the IDX close
+  workflow_dispatch:
+    inputs:
+      budget:
+        description: Minutes to spend on financial statements
+        default: "40"
+      offline:
+        description: Rebuild from saved data, without calling Yahoo
+        type: boolean
+        default: false
+  push: # an edit is published in minutes from saved data
+    branches: [main]
+    paths: ["src/**", "config/**", "data/overrides/**", "data/*.json", "docs/index.html", "docs/assets/**", ".github/workflows/refresh_research.yml", "requirements.txt"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refresh-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    outputs:
+      prices_ok: ${{ steps.fetch.outputs.prices_ok }}
+      statements_ok: ${{ steps.fetch.outputs.statements_ok }}
+      statements_left: ${{ steps.fetch.outputs.statements_left }}
+    env:
+      PYTHONPATH: src
+      OFFLINE: ${{ (github.event_name == 'push' || inputs.offline) && '--offline' || '' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.ref || github.ref_name }} # newest commit, even after waiting in the queue
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Validate config and overrides
+        run: python -m research validate
+
+      - name: Test
+        run: python -m pytest -q
+
+      - name: Dry run on synthetic companies
+        run: python -m research demo --out "$RUNNER_TEMP/demo"
+
+      # Prices change for every company every day. They live in a one-commit branch, so main stays small.
+      - name: Restore saved prices
+        if: github.event_name != 'pull_request'
+        run: |
+          mkdir -p data/prices
+          if git fetch -q --depth 1 origin prices; then git archive FETCH_HEAD | tar -x -C data/prices; fi
+          ls data/prices | wc -l
+
+      - name: Fetch, score and export
+        id: fetch
+        if: github.event_name != 'pull_request'
+        env:
+          BUDGET: ${{ inputs.budget || '40' }}
+        run: python -m research refresh $OFFLINE --budget "$BUDGET"
+
+      - name: Save statements and prices
+        if: github.event_name != 'pull_request' && env.OFFLINE == ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/statements
+          if ! git diff --cached --quiet; then
+            git commit -qm "data: statements $(date -u +%F)"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break || sleep 5; done
+          fi
+          if [ "${{ steps.fetch.outputs.prices_ok }}" != "0" ]; then
+            tree=$(GIT_INDEX_FILE="$RUNNER_TEMP/prices.index" sh -c 'git --work-tree=data/prices add -Af . && git write-tree')
+            git push -qf origin "$(git commit-tree "$tree" -m "prices $(date -u +%F)"):refs/heads/prices"
+          fi
+
+      - name: Upload site
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+  # Statements for the whole market do not fit in one run. Start the next one until every company has them.
+  # It stops by itself: nothing left, or a run that fetched nothing.
+  continue:
+    if: github.event_name != 'pull_request' && !inputs.offline && needs.build.outputs.statements_left != '0' && (github.event_name == 'push' || needs.build.outputs.statements_ok != '0')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - run: gh workflow run refresh_research.yml --repo "$GITHUB_REPOSITORY" --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+  report:
+    if: github.event_name != 'pull_request' && github.event_name != 'push' && !inputs.offline && needs.build.outputs.prices_ok == '0'
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::Yahoo returned no prices. The site shows the last saved ones."
+          exit 1

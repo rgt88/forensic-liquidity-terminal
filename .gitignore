@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+# built by every run and deployed as a Pages artifact, never committed
+docs/data/
+docs/data.tmp/
+# kept in the one-commit branch "prices"
+data/prices/

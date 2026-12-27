@@ -1,0 +1,54 @@
+{
+  "forensic": {
+    "cash_conversion_floor": 0.7,
+    "cash_conversion_min_periods": 2,
+    "cash_conversion_window": 3,
+    "accrual_warn": 0.10,
+    "accrual_fail": 0.20,
+    "operating_accrual_benign": 0.02,
+    "wc_gap_warn": 0.10,
+    "wc_gap_fail": 0.25,
+    "st_cover_warn": 1.0,
+    "st_cover_fail": 2.0,
+    "interest_cover_warn": 1.5,
+    "bank_npl_fail": 0.05,
+    "bank_ldr_warn": 1.0,
+    "weights_corporate": {"cash_conversion": 30, "accruals": 25, "working_capital": 15, "fcf_quality": 15, "leverage": 15},
+    "weights_bank": {"bank_capital": 25, "bank_asset_quality": 30, "bank_funding": 20, "bank_provisioning": 25},
+    "weights_financial": {"fin_capital": 40, "fin_profit": 35, "fin_leverage": 25},
+    "missing_penalty": 0.5,
+    "min_completeness": 0.5
+  },
+  "governance": {
+    "free_float_kill_pct": 7.5,
+    "pledge_warn_pct": 25,
+    "pledge_kill_pct": 50,
+    "related_party_receivables_warn_pct": 25,
+    "related_party_receivables_kill_pct": 50
+  },
+  "market": {
+    "participation_warn": 0.10,
+    "participation_kill": 0.25,
+    "max_daily_participation": 0.20,
+    "impact_coefficient": 1.0,
+    "ticket_curve": [[0.02, 1.0], [0.10, 0.6], [0.25, 0.1], [0.50, 0.0]],
+    "stability_curve": [[2, 1.0], [5, 0.3], [8, 0.0]],
+    "extension_curve": [[2, 1.0], [4, 0.4], [6, 0.0]],
+    "continuity_curve": [[0.0, 1.0], [0.10, 0.4], [0.25, 0.0]],
+    "regime_scores": {"Uptrend": 1.0, "Mixed": 0.6, "Downtrend": 0.3},
+    "weights": {"ticket": 40, "stability": 20, "extension": 15, "continuity": 15, "regime": 10},
+    "pump": {"return_60d": 1.0, "adtv_ratio": 5.0, "extension_atr": 4.0, "rvol": 3.0, "min_signals": 3, "score_cap": 40},
+    "volume_profile_bins": 24,
+    "volume_profile_days": 120
+  },
+  "rating": {
+    "forensic_weight": 0.6,
+    "market_weight": 0.4,
+    "overweight_score": 70,
+    "overweight_upside": 0.15,
+    "underweight_score": 45,
+    "underweight_downside": -0.15,
+    "block_at_kill_switches": 2
+  },
+  "freshness": {"price_days": 7, "statement_days": 550}
+}

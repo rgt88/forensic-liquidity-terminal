@@ -1,0 +1,84 @@
+{
+  "ticker": "BMRI",
+  "statements": [
+    {
+      "period_end": "2022-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0192
+      },
+      "source": "Bank Mandiri 4Q24 results presentation (consolidated basis) https://www.bankmandiri.co.id/documents/38265486/0/4Q24+-+Analyst+Meeting+Long+Form++2.pdf/1acd8fc9-4ff2-c014-12f4-31979bc8c266?t=1738724016537",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": ""
+    },
+    {
+      "period_end": "2023-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0119
+      },
+      "source": "Bank Mandiri 4Q24 results presentation (consolidated basis) https://www.bankmandiri.co.id/documents/38265486/0/4Q24+-+Analyst+Meeting+Long+Form++2.pdf/1acd8fc9-4ff2-c014-12f4-31979bc8c266?t=1738724016537",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": ""
+    },
+    {
+      "period_end": "2024-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0112
+      },
+      "source": "Bank Mandiri 4Q24 results presentation (consolidated basis) https://www.bankmandiri.co.id/documents/38265486/0/4Q24+-+Analyst+Meeting+Long+Form++2.pdf/1acd8fc9-4ff2-c014-12f4-31979bc8c266?t=1738724016537",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": ""
+    },
+    {
+      "period_end": "2025-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0113
+      },
+      "source": "Bank Mandiri Annual Report 2025 (consolidated basis) https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/0912246485_0f9d037908.pdf",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": ""
+    },
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0102
+      },
+      "source": "Mirae Asset report on Bank Mandiri 3Q26 (consolidated basis) https://cdn.miraeasset.co.id/prd-strapi-v2/261026_Mirae_Asset_Sekuritas_Indonesia_BMRI_3_Q26_c78cf1cea2.pdf",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": ""
+    },
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "car": 0.184,
+        "ldr": 0.91
+      },
+      "source": "Bisnis.com, 23 Oct 2026 (LDR) https://finansial.bisnis.com/read/20261023/90/2015150/laba-bank-mandiri-bmri-tumbuh-207-jadi-rp455-triliun-hingga-september-2026 and Fortune Indonesia (CAR) https://www.fortuneidn.com/finance/laba-bersih-konsolidasi-bank-mandiri-tembus-rp45-5-triliun-pada-kuartal-iii-2026-00-ccw2k-ltqqlr",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": "Bank only. LDR at month end; the daily average was 94.8%"
+    }
+  ]
+}

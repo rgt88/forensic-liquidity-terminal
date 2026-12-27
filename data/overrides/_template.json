@@ -1,0 +1,33 @@
+{
+  "ticker": "TICKER",
+  "statements": [
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "unit": 1000000,
+      "audited": false,
+      "values": {"net_income": 1, "cfo": 1, "current_lease": 1},
+      "source": "Replace: document name, page number, link",
+      "reviewed_by": "Replace: your name",
+      "reviewed_on": "2026-01-01",
+      "note": "All numbers here are placeholders."
+    }
+  ],
+  "governance": {
+    "auditor_opinion": "unqualified",
+    "auditor_changed": false,
+    "auditor_change_explained": null,
+    "related_party_receivables_pct": null,
+    "free_float_pct": null,
+    "controller_pledge_pct": null,
+    "exchange_flags": [],
+    "force_kill_switch": false,
+    "force_reason": "",
+    "source": "Replace: document name, page number, link",
+    "reviewed_by": "Replace: your name",
+    "reviewed_on": "2026-01-01"
+  },
+  "valuation": null
+}

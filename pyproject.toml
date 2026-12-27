@@ -1,0 +1,9 @@
+[project]
+name = "research"
+version = "1.0.0"
+description = "Forensic and liquidity screen for listed equities, published as static files"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]

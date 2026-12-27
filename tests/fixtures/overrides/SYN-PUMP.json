@@ -1,0 +1,15 @@
+{
+  "ticker": "SYN-PUMP",
+  "governance": {
+    "source": "Synthetic fixture, no real filing",
+    "reviewed_by": "fixture generator",
+    "reviewed_on": "2026-12-23",
+    "auditor_opinion": "unqualified",
+    "auditor_changed": false,
+    "free_float_pct": 5.2,
+    "controller_pledge_pct": 12,
+    "exchange_flags": [
+      "UMA"
+    ]
+  }
+}

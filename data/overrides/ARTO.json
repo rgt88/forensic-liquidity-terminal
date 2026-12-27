@@ -1,0 +1,70 @@
+{
+  "ticker": "ARTO",
+  "statements": [
+    {
+      "period_end": "2022-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0182
+      },
+      "source": "Bank Jago Annual Report 2025 (bank basis) https://assets.jago.com/web-assets/public/ARJAGO2025.pdf",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": ""
+    },
+    {
+      "period_end": "2023-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0084
+      },
+      "source": "Bank Jago Annual Report 2025 (bank basis) https://assets.jago.com/web-assets/public/ARJAGO2025.pdf",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": ""
+    },
+    {
+      "period_end": "2024-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0016
+      },
+      "source": "Bank Jago Annual Report 2025 (bank basis) https://assets.jago.com/web-assets/public/ARJAGO2025.pdf",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": ""
+    },
+    {
+      "period_end": "2025-12-31",
+      "months": 12,
+      "basis": "annual",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0061
+      },
+      "source": "Bank Jago Annual Report 2025 (bank basis) https://assets.jago.com/web-assets/public/ARJAGO2025.pdf",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": ""
+    },
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.009
+      },
+      "source": "Kontan on Bank Jago 3Q26 results (bank basis) https://keuangan.kontan.co.id/news/dpk-bank-jago-tumbuh-21-jadi-rp-289-triliun-pada-kuartal-iii-2026",
+      "reviewed_by": "rgt88/nilai-wajar manual_data.json",
+      "reviewed_on": "2026-12-23",
+      "note": ""
+    }
+  ]
+}

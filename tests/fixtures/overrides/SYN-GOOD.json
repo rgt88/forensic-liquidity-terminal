@@ -1,0 +1,13 @@
+{
+  "ticker": "SYN-GOOD",
+  "governance": {
+    "source": "Synthetic fixture, no real filing",
+    "reviewed_by": "fixture generator",
+    "reviewed_on": "2026-12-23",
+    "auditor_opinion": "unqualified",
+    "auditor_changed": false,
+    "related_party_receivables_pct": 14,
+    "free_float_pct": 38,
+    "controller_pledge_pct": 0
+  }
+}

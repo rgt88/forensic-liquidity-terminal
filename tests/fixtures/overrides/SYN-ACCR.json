@@ -1,0 +1,14 @@
+{
+  "ticker": "SYN-ACCR",
+  "governance": {
+    "source": "Synthetic fixture, no real filing",
+    "reviewed_by": "fixture generator",
+    "reviewed_on": "2026-12-23",
+    "auditor_opinion": "unqualified",
+    "auditor_changed": true,
+    "auditor_change_explained": false,
+    "related_party_receivables_pct": 62,
+    "free_float_pct": 31,
+    "controller_pledge_pct": 28
+  }
+}
