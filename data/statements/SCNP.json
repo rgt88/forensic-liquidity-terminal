@@ -1,0 +1,13 @@
+{
+ "ticker": "SCNP",
+ "source": "yfinance:SCNP.JK",
+ "fetched_at": "2026-12-27T12:02:36+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 2307665100.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

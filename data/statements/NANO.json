@@ -1,0 +1,13 @@
+{
+ "ticker": "NANO",
+ "source": "yfinance:NANO.JK",
+ "fetched_at": "2026-12-27T11:50:19+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 4285233928.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

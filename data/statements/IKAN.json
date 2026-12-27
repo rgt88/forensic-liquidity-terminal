@@ -1,0 +1,13 @@
+{
+ "ticker": "IKAN",
+ "source": "yfinance:IKAN.JK",
+ "fetched_at": "2026-12-27T11:56:25+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 833333000.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

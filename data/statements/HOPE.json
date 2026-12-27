@@ -1,0 +1,13 @@
+{
+ "ticker": "HOPE",
+ "source": "yfinance:HOPE.JK",
+ "fetched_at": "2026-12-27T11:47:11+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 2130360203.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "ticker": "KLAS",
+ "source": "yfinance:KLAS.JK",
+ "fetched_at": "2026-12-27T11:57:38+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 3644415975.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

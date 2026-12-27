@@ -1,0 +1,13 @@
+{
+ "ticker": "KKES",
+ "source": "yfinance:KKES.JK",
+ "fetched_at": "2026-12-27T11:55:19+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 1500000000.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

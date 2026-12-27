@@ -1,0 +1,13 @@
+{
+ "ticker": "ZATA",
+ "source": "yfinance:ZATA.JK",
+ "fetched_at": "2026-12-27T11:50:32+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 8946000000.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

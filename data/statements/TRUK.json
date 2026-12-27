@@ -1,0 +1,18 @@
+{
+ "ticker": "TRUK",
+ "source": "yfinance:TRUK.JK",
+ "fetched_at": "2026-12-27T11:47:30+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 435000000.0,
+ "statements": [
+  {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2022-12-31", "values": {"revenue": 38815826593.0}},
+  {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2023-12-31", "values": {"revenue": 43374041037.0}},
+  {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2024-12-31", "values": {"revenue": 50871938032.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2025-09-30", "values": {"revenue": 11013568605.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2025-12-31", "values": {"revenue": 11784382218.0}},
+  {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2025-12-31", "values": {"revenue": 42413948571.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2026-03-31", "values": {"revenue": 9796208282.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2026-06-30", "values": {"revenue": 9446336575.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2026-09-30", "values": {"revenue": 12499977031.0}}
+ ]
+}

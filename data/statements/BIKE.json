@@ -1,0 +1,18 @@
+{
+ "ticker": "BIKE",
+ "source": "yfinance:BIKE.JK",
+ "fetched_at": "2026-12-27T11:45:46+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 1293916404.0,
+ "statements": [
+  {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2022-12-31", "values": {"revenue": 225819967231.0}},
+  {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2023-12-31", "values": {"revenue": 430280094321.0}},
+  {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2024-12-31", "values": {"revenue": 386347822590.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2025-09-30", "values": {"revenue": 104662957429.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2025-12-31", "values": {"revenue": 69552521152.0}},
+  {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2025-12-31", "values": {"revenue": 347975944493.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2026-03-31", "values": {"revenue": 59833773016.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2026-06-30", "values": {"revenue": 61330722259.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2026-09-30", "values": {"revenue": 18152963310.0}}
+ ]
+}

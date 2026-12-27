@@ -1,0 +1,13 @@
+{
+ "ticker": "POLY",
+ "source": "yfinance:POLY.JK",
+ "fetched_at": "2026-12-27T12:12:52+00:00",
+ "statement_currency": "USD",
+ "shares_outstanding": 2495753347.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

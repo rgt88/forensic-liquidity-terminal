@@ -1,0 +1,13 @@
+{
+ "ticker": "HALO",
+ "source": "yfinance:HALO.JK",
+ "fetched_at": "2026-12-27T12:03:41+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 6078729117.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

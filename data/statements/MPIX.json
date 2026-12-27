@@ -1,0 +1,13 @@
+{
+ "ticker": "MPIX",
+ "source": "yfinance:MPIX.JK",
+ "fetched_at": "2026-12-27T11:52:26+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 1562574308.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

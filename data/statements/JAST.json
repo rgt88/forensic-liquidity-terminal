@@ -1,0 +1,13 @@
+{
+ "ticker": "JAST",
+ "source": "yfinance:JAST.JK",
+ "fetched_at": "2026-12-27T11:55:13+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 1082575738.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

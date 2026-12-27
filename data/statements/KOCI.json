@@ -1,0 +1,13 @@
+{
+ "ticker": "KOCI",
+ "source": "yfinance:KOCI.JK",
+ "fetched_at": "2026-12-27T11:51:04+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 4470679376.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

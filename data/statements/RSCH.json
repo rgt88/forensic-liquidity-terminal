@@ -1,0 +1,13 @@
+{
+ "ticker": "RSCH",
+ "source": "yfinance:RSCH.JK",
+ "fetched_at": "2026-12-27T11:46:39+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 2650000000.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

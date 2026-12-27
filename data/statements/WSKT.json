@@ -1,0 +1,17 @@
+{
+ "ticker": "WSKT",
+ "source": "yfinance:WSKT.JK",
+ "fetched_at": "2026-12-27T12:08:28+00:00",
+ "statement_currency": "IDR",
+ "statements": [
+  {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2022-12-31", "values": {"revenue": 15302872338467.0}},
+  {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2023-12-31", "values": {"revenue": 10954693035464.0}},
+  {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2024-12-31", "values": {"revenue": 10705154901932.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2025-09-30", "values": {"revenue": 2183450487395.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2025-12-31", "values": {"revenue": 3531443098370.0}},
+  {"audited": false, "basis": "annual", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 12, "period_end": "2025-12-31", "values": {"revenue": 8816826701623.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2026-03-31", "values": {"revenue": 2097751533910.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2026-06-30", "values": {"revenue": 2818654843329.0}},
+  {"audited": false, "basis": "discrete", "lineage": {"revenue": "yahoo:TotalRevenue"}, "months": 3, "period_end": "2026-09-30", "values": {"revenue": 3208983224102.0}}
+ ]
+}

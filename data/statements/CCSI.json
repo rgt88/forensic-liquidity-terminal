@@ -1,0 +1,13 @@
+{
+ "ticker": "CCSI",
+ "source": "yfinance:CCSI.JK",
+ "fetched_at": "2026-12-27T11:56:35+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 1333333331.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

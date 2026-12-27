@@ -1,0 +1,13 @@
+{
+ "ticker": "WINR",
+ "source": "yfinance:WINR.JK",
+ "fetched_at": "2026-12-27T11:50:57+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 5235316030.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}

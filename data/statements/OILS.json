@@ -1,0 +1,13 @@
+{
+ "ticker": "OILS",
+ "source": "yfinance:OILS.JK",
+ "fetched_at": "2026-12-27T11:56:29+00:00",
+ "statement_currency": "IDR",
+ "shares_outstanding": 454056563.0,
+ "notes": [
+  "Yahoo has no financial statements for this company."
+ ],
+ "statements": [
+
+ ]
+}
