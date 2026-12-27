@@ -7,7 +7,7 @@ import logging
 import os
 import sys
 import time
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from .connectors import (
@@ -71,9 +71,13 @@ def fill_statements(live: YahooConnector, universe: list[dict], folder: Path, tu
     unknown: list[dict] = []
     before = sum(old_format(c) for c in have.values())
     stop = time.monotonic() + budget_min * 60
+    fresh = (datetime.now(timezone.utc) - timedelta(hours=18)).isoformat(timespec="seconds")
     for e in sorted(universe, key=rank):
         if time.monotonic() > stop:
             break
+        c = have[e["ticker"]]
+        if not old_format(c) and c.fetched_at > fresh:
+            break  # sorted by age, so everything after this one is just as new
         try:
             c = live.company(e)
             old = have[e["ticker"]]

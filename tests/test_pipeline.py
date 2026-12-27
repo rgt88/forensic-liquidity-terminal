@@ -104,7 +104,7 @@ def test_company_unknown_to_yahoo_is_asked_once_and_the_chain_ends(repo, monkeyp
     assert "statements_new=1" in (tmp_path / "out").read_text() and "statements_left=0" in (tmp_path / "out").read_text()
     again = Live(unknown=["SYN-PUMP"])
     refresh(repo, live=again)
-    assert again.asked[0] != "SYN-PUMP"
+    assert "SYN-PUMP" not in again.asked, "answered minutes ago"
 
 
 def test_unknown_is_not_believed_while_yahoo_gives_nothing(repo):
