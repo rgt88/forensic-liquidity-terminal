@@ -1,7 +1,7 @@
 {
  "ticker": "NICK",
  "source": "yfinance:NICK.JK",
- "fetched_at": "2026-12-27T12:08:41+00:00",
+ "fetched_at": "2026-12-27T12:53:53+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 651150000.0,
  "notes": [

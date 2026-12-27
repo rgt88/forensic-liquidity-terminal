@@ -1,7 +1,7 @@
 {
  "ticker": "RAFI",
  "source": "yfinance:RAFI.JK",
- "fetched_at": "2026-12-27T12:13:07+00:00",
+ "fetched_at": "2026-12-27T12:57:47+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 3128140475.0,
  "notes": [

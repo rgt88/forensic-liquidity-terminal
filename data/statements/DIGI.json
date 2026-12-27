@@ -1,7 +1,7 @@
 {
  "ticker": "DIGI",
  "source": "yfinance:DIGI.JK",
- "fetched_at": "2026-12-27T12:11:06+00:00",
+ "fetched_at": "2026-12-27T12:56:12+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1625000000.0,
  "notes": [

@@ -1,7 +1,7 @@
 {
  "ticker": "LPIN",
  "source": "yfinance:LPIN.JK",
- "fetched_at": "2026-12-27T11:50:53+00:00",
+ "fetched_at": "2026-12-27T12:36:02+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 425000000.0,
  "notes": [

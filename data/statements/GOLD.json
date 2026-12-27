@@ -1,7 +1,7 @@
 {
  "ticker": "GOLD",
  "source": "yfinance:GOLD.JK",
- "fetched_at": "2026-12-27T12:01:58+00:00",
+ "fetched_at": "2026-12-27T12:47:10+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1277276000.0,
  "notes": [

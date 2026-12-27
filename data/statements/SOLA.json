@@ -1,7 +1,7 @@
 {
  "ticker": "SOLA",
  "source": "yfinance:SOLA.JK",
- "fetched_at": "2026-12-27T11:53:05+00:00",
+ "fetched_at": "2026-12-27T12:38:15+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 3287375000.0,
  "notes": [

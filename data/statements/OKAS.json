@@ -1,7 +1,7 @@
 {
  "ticker": "OKAS",
  "source": "yfinance:OKAS.JK",
- "fetched_at": "2026-12-27T11:50:00+00:00",
+ "fetched_at": "2026-12-27T12:35:06+00:00",
  "statement_currency": "USD",
  "shares_outstanding": 2373449165.0,
  "notes": [

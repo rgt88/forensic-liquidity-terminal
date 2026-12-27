@@ -1,7 +1,7 @@
 {
  "ticker": "ASJT",
  "source": "yfinance:ASJT.JK",
- "fetched_at": "2026-12-27T12:07:59+00:00",
+ "fetched_at": "2026-12-27T12:53:10+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1400000000.0,
  "notes": [

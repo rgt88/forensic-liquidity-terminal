@@ -1,7 +1,7 @@
 {
  "ticker": "SMLE",
  "source": "yfinance:SMLE.JK",
- "fetched_at": "2026-12-27T11:48:37+00:00",
+ "fetched_at": "2026-12-27T12:33:41+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 2328153048.0,
  "notes": [

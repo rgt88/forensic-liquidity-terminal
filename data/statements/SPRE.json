@@ -1,7 +1,7 @@
 {
  "ticker": "SPRE",
  "source": "yfinance:SPRE.JK",
- "fetched_at": "2026-12-27T11:54:29+00:00",
+ "fetched_at": "2026-12-27T12:39:38+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 800000000.0,
  "notes": [

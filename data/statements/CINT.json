@@ -1,7 +1,7 @@
 {
  "ticker": "CINT",
  "source": "yfinance:CINT.JK",
- "fetched_at": "2026-12-27T12:03:28+00:00",
+ "fetched_at": "2026-12-27T12:48:42+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1000000000.0,
  "notes": [

@@ -1,7 +1,7 @@
 {
  "ticker": "LOPI",
  "source": "yfinance:LOPI.JK",
- "fetched_at": "2026-12-27T11:51:19+00:00",
+ "fetched_at": "2026-12-27T12:36:28+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1100011289.0,
  "notes": [

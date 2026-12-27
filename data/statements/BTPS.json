@@ -1,7 +1,7 @@
 {
  "ticker": "BTPS",
  "source": "yfinance:BTPS.JK",
- "fetched_at": "2026-12-27T12:17:44+00:00",
+ "fetched_at": "2026-12-27T13:02:11+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 7703700000.0,
  "statements": [

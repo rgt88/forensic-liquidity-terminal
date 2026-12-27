@@ -1,7 +1,7 @@
 {
  "ticker": "MTWI",
  "source": "yfinance:MTWI.JK",
- "fetched_at": "2026-12-27T12:09:42+00:00",
+ "fetched_at": "2026-12-27T12:54:57+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 2924486639.0,
  "notes": [

@@ -1,7 +1,7 @@
 {
  "ticker": "PANR",
  "source": "yfinance:PANR.JK",
- "fetched_at": "2026-12-27T12:09:47+00:00",
+ "fetched_at": "2026-12-27T12:55:01+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1387500000.0,
  "notes": [

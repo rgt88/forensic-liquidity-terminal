@@ -1,7 +1,7 @@
 {
  "ticker": "ERTX",
  "source": "yfinance:ERTX.JK",
- "fetched_at": "2026-12-27T12:02:56+00:00",
+ "fetched_at": "2026-12-27T12:48:09+00:00",
  "statement_currency": "USD",
  "shares_outstanding": 1286539792.0,
  "notes": [

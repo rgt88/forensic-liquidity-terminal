@@ -1,7 +1,7 @@
 {
  "ticker": "NAYZ",
  "source": "yfinance:NAYZ.JK",
- "fetched_at": "2026-12-27T11:46:22+00:00",
+ "fetched_at": "2026-12-27T12:31:21+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 2550011472.0,
  "notes": [

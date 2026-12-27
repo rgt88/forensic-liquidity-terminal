@@ -1,7 +1,7 @@
 {
  "ticker": "ESIP",
  "source": "yfinance:ESIP.JK",
- "fetched_at": "2026-12-27T11:49:43+00:00",
+ "fetched_at": "2026-12-27T12:34:49+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1109953847.0,
  "notes": [

@@ -1,7 +1,7 @@
 {
  "ticker": "MSIE",
  "source": "yfinance:MSIE.JK",
- "fetched_at": "2026-12-27T11:55:24+00:00",
+ "fetched_at": "2026-12-27T12:40:31+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1460077540.0,
  "notes": [

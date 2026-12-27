@@ -1,7 +1,7 @@
 {
  "ticker": "TRUK",
  "source": "yfinance:TRUK.JK",
- "fetched_at": "2026-12-27T11:47:30+00:00",
+ "fetched_at": "2026-12-27T12:32:33+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 435000000.0,
  "statements": [

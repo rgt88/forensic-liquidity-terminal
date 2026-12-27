@@ -1,7 +1,7 @@
 {
  "ticker": "TRUS",
  "source": "yfinance:TRUS.JK",
- "fetched_at": "2026-12-27T12:09:00+00:00",
+ "fetched_at": "2026-12-27T12:54:13+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 800000000.0,
  "notes": [

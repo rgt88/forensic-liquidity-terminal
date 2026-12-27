@@ -1,7 +1,7 @@
 {
  "ticker": "AHAP",
  "source": "yfinance:AHAP.JK",
- "fetched_at": "2026-12-27T11:56:08+00:00",
+ "fetched_at": "2026-12-27T12:41:16+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 7730150865.0,
  "notes": [

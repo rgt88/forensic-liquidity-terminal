@@ -1,7 +1,7 @@
 {
  "ticker": "LRNA",
  "source": "yfinance:LRNA.JK",
- "fetched_at": "2026-12-27T12:09:49+00:00",
+ "fetched_at": "2026-12-27T12:55:03+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 350000022.0,
  "notes": [

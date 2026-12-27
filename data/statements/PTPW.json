@@ -1,7 +1,7 @@
 {
  "ticker": "PTPW",
  "source": "yfinance:PTPW.JK",
- "fetched_at": "2026-12-27T12:03:50+00:00",
+ "fetched_at": "2026-12-27T12:49:04+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 878187500.0,
  "notes": [

@@ -1,7 +1,7 @@
 {
  "ticker": "WIDI",
  "source": "yfinance:WIDI.JK",
- "fetched_at": "2026-12-27T11:49:51+00:00",
+ "fetched_at": "2026-12-27T12:34:57+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1600031683.0,
  "notes": [

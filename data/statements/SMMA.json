@@ -1,7 +1,7 @@
 {
  "ticker": "SMMA",
  "source": "yfinance:SMMA.JK",
- "fetched_at": "2026-12-27T12:09:40+00:00",
+ "fetched_at": "2026-12-27T12:54:54+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 142474368.0,
  "statements": [

@@ -1,7 +1,7 @@
 {
  "ticker": "MPXL",
  "source": "yfinance:MPXL.JK",
- "fetched_at": "2026-12-27T11:48:48+00:00",
+ "fetched_at": "2026-12-27T12:33:53+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 2000014667.0,
  "notes": [

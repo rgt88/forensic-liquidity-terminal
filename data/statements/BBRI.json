@@ -1,7 +1,7 @@
 {
  "ticker": "BBRI",
  "source": "yfinance:BBRI.JK",
- "fetched_at": "2026-12-27T12:13:54+00:00",
+ "fetched_at": "2026-12-27T12:58:21+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 149868025035.0,
  "statements": [

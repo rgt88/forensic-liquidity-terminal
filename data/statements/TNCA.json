@@ -1,7 +1,7 @@
 {
  "ticker": "TNCA",
  "source": "yfinance:TNCA.JK",
- "fetched_at": "2026-12-27T11:53:16+00:00",
+ "fetched_at": "2026-12-27T12:38:25+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 421640000.0,
  "notes": [

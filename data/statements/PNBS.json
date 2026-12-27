@@ -1,7 +1,7 @@
 {
  "ticker": "PNBS",
  "source": "yfinance:PNBS.JK",
- "fetched_at": "2026-12-27T12:04:05+00:00",
+ "fetched_at": "2026-12-27T12:49:18+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 38813641319.0,
  "statements": [

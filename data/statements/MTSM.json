@@ -1,7 +1,7 @@
 {
  "ticker": "MTSM",
  "source": "yfinance:MTSM.JK",
- "fetched_at": "2026-12-27T12:12:37+00:00",
+ "fetched_at": "2026-12-27T12:57:27+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 232848000.0,
  "notes": [

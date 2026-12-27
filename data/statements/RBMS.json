@@ -1,7 +1,7 @@
 {
  "ticker": "RBMS",
  "source": "yfinance:RBMS.JK",
- "fetched_at": "2026-12-27T11:53:53+00:00",
+ "fetched_at": "2026-12-27T12:39:03+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 260000000.0,
  "notes": [

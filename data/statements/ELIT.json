@@ -1,9 +1,9 @@
 {
  "ticker": "ELIT",
  "source": "yfinance:ELIT.JK",
- "fetched_at": "2026-12-27T11:52:22+00:00",
+ "fetched_at": "2026-12-27T12:37:32+00:00",
  "statement_currency": "IDR",
- "shares_outstanding": 2019960457.0,
+ "shares_outstanding": 2023971757.0,
  "notes": [
   "Yahoo has no financial statements for this company."
  ],

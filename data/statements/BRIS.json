@@ -1,7 +1,7 @@
 {
  "ticker": "BRIS",
  "source": "yfinance:BRIS.JK",
- "fetched_at": "2026-12-27T12:14:55+00:00",
+ "fetched_at": "2026-12-27T12:59:23+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 46129260138.0,
  "statements": [

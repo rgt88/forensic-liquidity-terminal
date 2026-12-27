@@ -1,7 +1,7 @@
 {
  "ticker": "ASPR",
  "source": "yfinance:ASPR.JK",
- "fetched_at": "2026-12-27T11:45:12+00:00",
+ "fetched_at": "2026-12-27T12:30:14+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 2712000000.0,
  "notes": [

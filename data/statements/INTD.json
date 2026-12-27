@@ -1,7 +1,7 @@
 {
  "ticker": "INTD",
  "source": "yfinance:INTD.JK",
- "fetched_at": "2026-12-27T12:06:29+00:00",
+ "fetched_at": "2026-12-27T12:51:39+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 591828000.0,
  "notes": [

@@ -1,7 +1,7 @@
 {
  "ticker": "KBAG",
  "source": "yfinance:KBAG.JK",
- "fetched_at": "2026-12-27T11:58:49+00:00",
+ "fetched_at": "2026-12-27T12:44:04+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 7150002603.0,
  "notes": [

@@ -1,7 +1,7 @@
 {
  "ticker": "MEGA",
  "source": "yfinance:MEGA.JK",
- "fetched_at": "2026-12-27T12:04:20+00:00",
+ "fetched_at": "2026-12-27T12:49:34+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 23481846730.0,
  "statements": [

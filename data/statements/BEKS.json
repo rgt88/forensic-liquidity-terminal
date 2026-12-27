@@ -1,7 +1,7 @@
 {
  "ticker": "BEKS",
  "source": "yfinance:BEKS.JK",
- "fetched_at": "2026-12-27T11:48:16+00:00",
+ "fetched_at": "2026-12-27T12:33:19+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1075511715.0,
  "statements": [

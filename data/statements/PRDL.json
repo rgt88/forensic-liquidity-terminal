@@ -1,7 +1,7 @@
 {
  "ticker": "PRDL",
  "source": "yfinance:PRDL.JK",
- "fetched_at": "2026-12-27T11:47:32+00:00",
+ "fetched_at": "2026-12-27T12:32:35+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1742900000.0,
  "notes": [

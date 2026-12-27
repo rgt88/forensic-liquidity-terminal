@@ -1,7 +1,7 @@
 {
  "ticker": "ENZO",
  "source": "yfinance:ENZO.JK",
- "fetched_at": "2026-12-27T11:55:56+00:00",
+ "fetched_at": "2026-12-27T12:41:05+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 2162547122.0,
  "notes": [

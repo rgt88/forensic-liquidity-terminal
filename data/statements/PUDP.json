@@ -1,7 +1,7 @@
 {
  "ticker": "PUDP",
  "source": "yfinance:PUDP.JK",
- "fetched_at": "2026-12-27T12:09:25+00:00",
+ "fetched_at": "2026-12-27T12:54:39+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 659120000.0,
  "notes": [

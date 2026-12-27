@@ -1,7 +1,7 @@
 {
  "ticker": "REAL",
  "source": "yfinance:REAL.JK",
- "fetched_at": "2026-12-27T11:51:38+00:00",
+ "fetched_at": "2026-12-27T12:36:49+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 6633610151.0,
  "notes": [

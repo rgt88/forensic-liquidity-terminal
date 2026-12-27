@@ -1,7 +1,7 @@
 {
  "ticker": "BAPI",
  "source": "yfinance:BAPI.JK",
- "fetched_at": "2026-12-27T11:58:16+00:00",
+ "fetched_at": "2026-12-27T12:43:32+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 5591980103.0,
  "notes": [

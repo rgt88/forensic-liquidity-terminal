@@ -1,7 +1,7 @@
 {
  "ticker": "BJTM",
  "source": "yfinance:BJTM.JK",
- "fetched_at": "2026-12-27T12:18:10+00:00",
+ "fetched_at": "2026-12-27T13:02:37+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 3081350100.0,
  "statements": [

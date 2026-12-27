@@ -1,7 +1,7 @@
 {
  "ticker": "BNII",
  "source": "yfinance:BNII.JK",
- "fetched_at": "2026-12-27T12:01:56+00:00",
+ "fetched_at": "2026-12-27T12:47:08+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 388146231.0,
  "statements": [

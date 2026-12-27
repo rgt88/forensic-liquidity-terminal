@@ -1,7 +1,7 @@
 {
  "ticker": "BVIC",
  "source": "yfinance:BVIC.JK",
- "fetched_at": "2026-12-27T11:59:52+00:00",
+ "fetched_at": "2026-12-27T12:45:09+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 18419418828.0,
  "statements": [

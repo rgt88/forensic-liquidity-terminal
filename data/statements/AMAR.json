@@ -1,7 +1,7 @@
 {
  "ticker": "AMAR",
  "source": "yfinance:AMAR.JK",
- "fetched_at": "2026-12-27T12:00:55+00:00",
+ "fetched_at": "2026-12-27T12:46:05+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 18013673305.0,
  "statements": [

@@ -1,7 +1,7 @@
 {
  "ticker": "MFMI",
  "source": "yfinance:MFMI.JK",
- "fetched_at": "2026-12-27T12:12:27+00:00",
+ "fetched_at": "2026-12-27T12:57:16+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 757581000.0,
  "notes": [

@@ -1,7 +1,7 @@
 {
  "ticker": "GRPM",
  "source": "yfinance:GRPM.JK",
- "fetched_at": "2026-12-27T11:53:33+00:00",
+ "fetched_at": "2026-12-27T12:38:43+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1571666469.0,
  "notes": [

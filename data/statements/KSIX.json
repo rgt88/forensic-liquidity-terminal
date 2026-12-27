@@ -1,7 +1,7 @@
 {
  "ticker": "KSIX",
  "source": "yfinance:KSIX.JK",
- "fetched_at": "2026-12-27T12:06:31+00:00",
+ "fetched_at": "2026-12-27T12:51:41+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 2137831800.0,
  "notes": [

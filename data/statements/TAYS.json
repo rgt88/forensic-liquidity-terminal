@@ -1,7 +1,7 @@
 {
  "ticker": "TAYS",
  "source": "yfinance:TAYS.JK",
- "fetched_at": "2026-12-27T12:13:26+00:00",
+ "fetched_at": "2026-12-27T12:57:59+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1098920000.0,
  "notes": [

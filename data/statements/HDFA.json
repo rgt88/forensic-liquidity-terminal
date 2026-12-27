@@ -1,7 +1,7 @@
 {
  "ticker": "HDFA",
  "source": "yfinance:HDFA.JK",
- "fetched_at": "2026-12-27T11:59:22+00:00",
+ "fetched_at": "2026-12-27T12:44:39+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 6542445783.0,
  "statements": [

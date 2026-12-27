@@ -1,7 +1,7 @@
 {
  "ticker": "SICO",
  "source": "yfinance:SICO.JK",
- "fetched_at": "2026-12-27T11:59:10+00:00",
+ "fetched_at": "2026-12-27T12:44:26+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 910077764.0,
  "notes": [

@@ -1,7 +1,7 @@
 {
  "ticker": "APII",
  "source": "yfinance:APII.JK",
- "fetched_at": "2026-12-27T12:06:04+00:00",
+ "fetched_at": "2026-12-27T12:51:14+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1075760000.0,
  "notes": [

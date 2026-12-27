@@ -1,7 +1,7 @@
 {
  "ticker": "DADA",
  "source": "yfinance:DADA.JK",
- "fetched_at": "2026-12-27T11:52:59+00:00",
+ "fetched_at": "2026-12-27T12:38:08+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 7431530800.0,
  "notes": [

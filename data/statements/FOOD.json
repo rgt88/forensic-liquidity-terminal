@@ -1,7 +1,7 @@
 {
  "ticker": "FOOD",
  "source": "yfinance:FOOD.JK",
- "fetched_at": "2026-12-27T12:11:17+00:00",
+ "fetched_at": "2026-12-27T12:56:23+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 650000000.0,
  "notes": [

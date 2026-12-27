@@ -1,7 +1,7 @@
 {
  "ticker": "BBMD",
  "source": "yfinance:BBMD.JK",
- "fetched_at": "2026-12-27T12:10:15+00:00",
+ "fetched_at": "2026-12-27T12:55:29+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 4029124600.0,
  "statements": [

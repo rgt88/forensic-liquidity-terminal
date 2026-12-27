@@ -1,9 +1,9 @@
 {
  "ticker": "HAJJ",
  "source": "yfinance:HAJJ.JK",
- "fetched_at": "2026-12-27T11:57:32+00:00",
+ "fetched_at": "2026-12-27T12:42:46+00:00",
  "statement_currency": "IDR",
- "shares_outstanding": 2468527572.0,
+ "shares_outstanding": 2468496061.0,
  "notes": [
   "Yahoo has no financial statements for this company."
  ],

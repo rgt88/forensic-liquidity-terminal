@@ -1,7 +1,7 @@
 {
  "ticker": "FIMP",
  "source": "yfinance:FIMP.JK",
- "fetched_at": "2026-12-27T12:11:14+00:00",
+ "fetched_at": "2026-12-27T12:56:20+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 400000975.0,
  "notes": [

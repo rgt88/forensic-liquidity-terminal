@@ -1,7 +1,7 @@
 {
  "ticker": "MEJA",
  "source": "yfinance:MEJA.JK",
- "fetched_at": "2026-12-27T11:49:08+00:00",
+ "fetched_at": "2026-12-27T12:34:13+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 2608081058.0,
  "notes": [

@@ -1,7 +1,7 @@
 {
  "ticker": "IDEA",
  "source": "yfinance:IDEA.JK",
- "fetched_at": "2026-12-27T11:45:43+00:00",
+ "fetched_at": "2026-12-27T12:30:43+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1062437500.0,
  "notes": [

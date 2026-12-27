@@ -1,7 +1,7 @@
 {
  "ticker": "INPC",
  "source": "yfinance:INPC.JK",
- "fetched_at": "2026-12-27T11:50:49+00:00",
+ "fetched_at": "2026-12-27T12:35:57+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 20223412907.0,
  "statements": [

@@ -1,7 +1,7 @@
 {
  "ticker": "RGAS",
  "source": "yfinance:RGAS.JK",
- "fetched_at": "2026-12-27T11:52:07+00:00",
+ "fetched_at": "2026-12-27T12:37:17+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1459234110.0,
  "notes": [

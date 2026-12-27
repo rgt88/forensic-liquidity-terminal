@@ -1,7 +1,7 @@
 {
  "ticker": "SMKL",
  "source": "yfinance:SMKL.JK",
- "fetched_at": "2026-12-27T12:05:25+00:00",
+ "fetched_at": "2026-12-27T12:50:35+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 3418085290.0,
  "notes": [

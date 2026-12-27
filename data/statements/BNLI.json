@@ -1,7 +1,7 @@
 {
  "ticker": "BNLI",
  "source": "yfinance:BNLI.JK",
- "fetched_at": "2026-12-27T11:53:48+00:00",
+ "fetched_at": "2026-12-27T12:38:58+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 26880234.0,
  "statements": [

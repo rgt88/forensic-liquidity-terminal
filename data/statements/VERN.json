@@ -1,7 +1,7 @@
 {
  "ticker": "VERN",
  "source": "yfinance:VERN.JK",
- "fetched_at": "2026-12-27T11:54:25+00:00",
+ "fetched_at": "2026-12-27T12:39:33+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 4765648183.0,
  "notes": [

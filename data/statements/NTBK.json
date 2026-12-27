@@ -1,7 +1,7 @@
 {
  "ticker": "NTBK",
  "source": "yfinance:NTBK.JK",
- "fetched_at": "2026-12-27T11:50:11+00:00",
+ "fetched_at": "2026-12-27T12:35:17+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 2700064877.0,
  "notes": [

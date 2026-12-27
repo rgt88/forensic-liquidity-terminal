@@ -1,7 +1,7 @@
 {
  "ticker": "TRJA",
  "source": "yfinance:TRJA.JK",
- "fetched_at": "2026-12-27T12:01:04+00:00",
+ "fetched_at": "2026-12-27T12:46:14+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1510200000.0,
  "notes": [

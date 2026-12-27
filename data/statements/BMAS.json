@@ -1,7 +1,7 @@
 {
  "ticker": "BMAS",
  "source": "yfinance:BMAS.JK",
- "fetched_at": "2026-12-27T12:05:04+00:00",
+ "fetched_at": "2026-12-27T12:50:14+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 20767208367.0,
  "statements": [

@@ -1,7 +1,7 @@
 {
  "ticker": "BDMN",
  "source": "yfinance:BDMN.JK",
- "fetched_at": "2026-12-27T12:17:15+00:00",
+ "fetched_at": "2026-12-27T13:01:43+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 22400000.0,
  "statements": [

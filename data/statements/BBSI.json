@@ -1,7 +1,7 @@
 {
  "ticker": "BBSI",
  "source": "yfinance:BBSI.JK",
- "fetched_at": "2026-12-27T11:58:11+00:00",
+ "fetched_at": "2026-12-27T12:43:27+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 3674723301.0,
  "statements": [

@@ -1,7 +1,7 @@
 {
  "ticker": "BAIK",
  "source": "yfinance:BAIK.JK",
- "fetched_at": "2026-12-27T11:50:04+00:00",
+ "fetched_at": "2026-12-27T12:35:10+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1127497572.0,
  "notes": [

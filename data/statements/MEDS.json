@@ -1,7 +1,7 @@
 {
  "ticker": "MEDS",
  "source": "yfinance:MEDS.JK",
- "fetched_at": "2026-12-27T11:52:09+00:00",
+ "fetched_at": "2026-12-27T12:37:19+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1562500000.0,
  "notes": [

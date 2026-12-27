@@ -1,7 +1,7 @@
 {
  "ticker": "KUAS",
  "source": "yfinance:KUAS.JK",
- "fetched_at": "2026-12-27T11:56:27+00:00",
+ "fetched_at": "2026-12-27T12:41:36+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1292808150.0,
  "notes": [

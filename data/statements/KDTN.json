@@ -1,7 +1,7 @@
 {
  "ticker": "KDTN",
  "source": "yfinance:KDTN.JK",
- "fetched_at": "2026-12-27T11:46:41+00:00",
+ "fetched_at": "2026-12-27T12:31:41+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1250023298.0,
  "notes": [

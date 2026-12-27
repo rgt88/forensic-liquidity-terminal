@@ -1,7 +1,7 @@
 {
  "ticker": "CRSN",
  "source": "yfinance:CRSN.JK",
- "fetched_at": "2026-12-27T12:04:16+00:00",
+ "fetched_at": "2026-12-27T12:49:29+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 2892000000.0,
  "notes": [

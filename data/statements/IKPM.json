@@ -1,7 +1,7 @@
 {
  "ticker": "IKPM",
  "source": "yfinance:IKPM.JK",
- "fetched_at": "2026-12-27T12:04:52+00:00",
+ "fetched_at": "2026-12-27T12:50:02+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 1684662500.0,
  "notes": [

@@ -1,7 +1,7 @@
 {
  "ticker": "BANK",
  "source": "yfinance:BANK.JK",
- "fetched_at": "2026-12-27T11:55:17+00:00",
+ "fetched_at": "2026-12-27T12:40:24+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 14089731085.0,
  "statements": [

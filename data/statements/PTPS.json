@@ -1,7 +1,7 @@
 {
  "ticker": "PTPS",
  "source": "yfinance:PTPS.JK",
- "fetched_at": "2026-12-27T12:02:24+00:00",
+ "fetched_at": "2026-12-27T12:47:37+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 2167514856.0,
  "notes": [

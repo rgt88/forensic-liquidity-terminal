@@ -1,7 +1,7 @@
 {
  "ticker": "AKSI",
  "source": "yfinance:AKSI.JK",
- "fetched_at": "2026-12-27T12:02:30+00:00",
+ "fetched_at": "2026-12-27T12:47:43+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 720000000.0,
  "notes": [

@@ -1,7 +1,7 @@
 {
  "ticker": "POLA",
  "source": "yfinance:POLA.JK",
- "fetched_at": "2026-12-27T11:45:14+00:00",
+ "fetched_at": "2026-12-27T12:30:16+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 3351075600.0,
  "statements": [

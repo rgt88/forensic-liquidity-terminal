@@ -1,7 +1,7 @@
 {
  "ticker": "BABP",
  "source": "yfinance:BABP.JK",
- "fetched_at": "2026-12-27T12:00:08+00:00",
+ "fetched_at": "2026-12-27T12:45:24+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 44458997354.0,
  "statements": [

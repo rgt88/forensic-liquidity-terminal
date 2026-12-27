@@ -1,7 +1,7 @@
 {
  "ticker": "MCOR",
  "source": "yfinance:MCOR.JK",
- "fetched_at": "2026-12-27T11:58:45+00:00",
+ "fetched_at": "2026-12-27T12:43:59+00:00",
  "statement_currency": "IDR",
  "shares_outstanding": 37919730514.0,
  "statements": [
