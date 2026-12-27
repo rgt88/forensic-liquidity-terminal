@@ -1,7 +1,19 @@
 {
  "ticker": "KARW",
  "source": "yfinance:KARW.JK",
- "fetched_at": "2026-12-27T12:56:56+00:00",
+ "fetched_at": "2026-12-27T16:35:48+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 6862911.0,
+  "net_income_parent": 1100709.0,
+  "ebitda": 3580486.0,
+  "cfo": 1236072.0,
+  "cash": 3146955.0,
+  "total_debt": 23845.0,
+  "book_value_per_share": -0.054,
+  "current_ratio": 0.155
+ },
  "statement_currency": "USD",
  "shares_outstanding": 587152700.0,
  "statements": [

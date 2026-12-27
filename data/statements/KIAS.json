@@ -1,7 +1,19 @@
 {
  "ticker": "KIAS",
  "source": "yfinance:KIAS.JK",
- "fetched_at": "2026-12-27T12:57:00+00:00",
+ "fetched_at": "2026-12-27T16:35:49+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 632624971776.0,
+  "net_income_parent": -7237000192.0,
+  "ebitda": 23388000256.0,
+  "cfo": 3712999936.0,
+  "cash": 39727001600.0,
+  "total_debt": 48258998272.0,
+  "book_value_per_share": 47.409,
+  "current_ratio": 1.684
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 425000000.0,
  "statements": [

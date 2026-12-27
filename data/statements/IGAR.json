@@ -1,7 +1,19 @@
 {
  "ticker": "IGAR",
  "source": "yfinance:IGAR.JK",
- "fetched_at": "2026-12-27T12:56:36+00:00",
+ "fetched_at": "2026-12-27T16:35:41+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1020417081344.0,
+  "net_income_parent": 79264980992.0,
+  "ebitda": 151610245120.0,
+  "cfo": 83707404288.0,
+  "cash": 453745311744.0,
+  "total_debt": 1476903168.0,
+  "book_value_per_share": 800.479,
+  "current_ratio": 7.004
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 927780600.0,
  "statements": [

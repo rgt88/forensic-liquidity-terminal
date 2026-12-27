@@ -1,7 +1,19 @@
 {
  "ticker": "PTPP",
  "source": "yfinance:PTPP.JK",
- "fetched_at": "2026-12-27T12:57:45+00:00",
+ "fetched_at": "2026-12-27T16:36:11+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 14908108308480.0,
+  "net_income_parent": -5820851945472.0,
+  "ebitda": -8149994045440.0,
+  "cfo": -1048395841536.0,
+  "cash": 1785425690624.0,
+  "total_debt": 23327888375808.0,
+  "book_value_per_share": 556.193,
+  "current_ratio": 0.806
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 6153721976.0,
  "statements": [

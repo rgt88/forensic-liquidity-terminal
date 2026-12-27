@@ -1,7 +1,19 @@
 {
  "ticker": "INAF",
  "source": "yfinance:INAF.JK",
- "fetched_at": "2026-12-27T12:56:39+00:00",
+ "fetched_at": "2026-12-27T16:35:43+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 151850614784.0,
+  "net_income_parent": 21545981952.0,
+  "ebitda": -82768076800.0,
+  "cfo": -17845528576.0,
+  "cash": 11346071552.0,
+  "total_debt": 731926167552.0,
+  "book_value_per_share": -243.779,
+  "current_ratio": 0.106
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3099267500.0,
  "statements": [

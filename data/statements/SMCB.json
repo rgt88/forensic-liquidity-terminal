@@ -1,7 +1,19 @@
 {
  "ticker": "SMCB",
  "source": "yfinance:SMCB.JK",
- "fetched_at": "2026-12-27T12:57:50+00:00",
+ "fetched_at": "2026-12-27T16:36:13+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 11339063885824.0,
+  "net_income_parent": 660905984000.0,
+  "ebitda": 1710534950912.0,
+  "cfo": 1779052969984.0,
+  "cash": 171207000064.0,
+  "total_debt": 917870018560.0,
+  "book_value_per_share": 1481.266,
+  "current_ratio": 1.021
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 9019381973.0,
  "statements": [

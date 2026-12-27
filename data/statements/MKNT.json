@@ -1,7 +1,19 @@
 {
  "ticker": "MKNT",
  "source": "yfinance:MKNT.JK",
- "fetched_at": "2026-12-27T12:57:18+00:00",
+ "fetched_at": "2026-12-27T16:35:55+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 312699125760.0,
+  "net_income_parent": 10937005056.0,
+  "ebitda": 30671515648.0,
+  "cfo": -43591380992.0,
+  "cash": 23763804160.0,
+  "total_debt": 374034857984.0,
+  "book_value_per_share": 1.029,
+  "current_ratio": 0.611
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1029990000000.0,
  "statements": [

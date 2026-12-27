@@ -1,7 +1,19 @@
 {
  "ticker": "PLIN",
  "source": "yfinance:PLIN.JK",
- "fetched_at": "2026-12-27T12:57:32+00:00",
+ "fetched_at": "2026-12-27T16:36:06+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1458607882240.0,
+  "net_income_parent": 662584950784.0,
+  "ebitda": 730789052416.0,
+  "cfo": 777993584640.0,
+  "cash": 955938701312.0,
+  "total_debt": 532017446912.0,
+  "book_value_per_share": 3258.545,
+  "current_ratio": 1.803
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 3535753730.0,
  "statements": [

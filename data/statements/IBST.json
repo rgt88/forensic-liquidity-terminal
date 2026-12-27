@@ -1,7 +1,19 @@
 {
  "ticker": "IBST",
  "source": "yfinance:IBST.JK",
- "fetched_at": "2026-12-27T12:56:34+00:00",
+ "fetched_at": "2026-12-27T16:35:39+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 786145017856.0,
+  "net_income_parent": 350660001792.0,
+  "ebitda": 652349014016.0,
+  "cfo": 1363181043712.0,
+  "cash": 133997002752.0,
+  "total_debt": 321812987904.0,
+  "book_value_per_share": 2062.415,
+  "current_ratio": 0.898
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1350904927.0,
  "statements": [

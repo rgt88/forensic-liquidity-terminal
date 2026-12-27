@@ -1,7 +1,19 @@
 {
  "ticker": "HITS",
  "source": "yfinance:HITS.JK",
- "fetched_at": "2026-12-27T12:56:30+00:00",
+ "fetched_at": "2026-12-27T16:35:37+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 138778448.0,
+  "net_income_parent": -9033751.0,
+  "ebitda": 22336940.0,
+  "cfo": 34303768.0,
+  "cash": 31041664.0,
+  "total_debt": 122047728.0,
+  "book_value_per_share": 0.008,
+  "current_ratio": 0.999
+ },
  "statement_currency": "USD",
  "shares_outstanding": 7101084801.0,
  "statements": [

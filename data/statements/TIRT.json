@@ -1,7 +1,19 @@
 {
  "ticker": "TIRT",
  "source": "yfinance:TIRT.JK",
- "fetched_at": "2026-12-27T12:58:04+00:00",
+ "fetched_at": "2026-12-27T16:36:19+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 98956263424.0,
+  "net_income_parent": 11290422272.0,
+  "ebitda": 38609821696.0,
+  "cfo": 25924696064.0,
+  "cash": 57368027136.0,
+  "total_debt": 984074485760.0,
+  "book_value_per_share": -584.541,
+  "current_ratio": 21.044
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1011774750.0,
  "statements": [

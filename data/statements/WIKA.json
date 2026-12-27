@@ -1,7 +1,19 @@
 {
  "ticker": "WIKA",
  "source": "yfinance:WIKA.JK",
- "fetched_at": "2026-12-27T12:58:10+00:00",
+ "fetched_at": "2026-12-27T16:36:24+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 13271414341632.0,
+  "net_income_parent": -8031238619136.0,
+  "ebitda": -3523290071040.0,
+  "cfo": 6291295232.0,
+  "cash": 1820481421312.0,
+  "total_debt": 32708579295232.0,
+  "book_value_per_share": -60.663,
+  "current_ratio": 1.525
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 39871963858.0,
  "statements": [

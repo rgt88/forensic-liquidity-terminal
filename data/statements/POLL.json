@@ -1,7 +1,19 @@
 {
  "ticker": "POLL",
  "source": "yfinance:POLL.JK",
- "fetched_at": "2026-12-27T12:57:36+00:00",
+ "fetched_at": "2026-12-27T16:36:09+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 216391172096.0,
+  "net_income_parent": 19806685184.0,
+  "ebitda": 83435479040.0,
+  "cfo": 24379248640.0,
+  "cash": 12172938240.0,
+  "total_debt": 507869986816.0,
+  "book_value_per_share": 194.847,
+  "current_ratio": 1.43
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 8318823600.0,
  "statements": [

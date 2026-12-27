@@ -1,7 +1,19 @@
 {
  "ticker": "HILL",
  "source": "yfinance:HILL.JK",
- "fetched_at": "2026-12-27T12:56:27+00:00",
+ "fetched_at": "2026-12-27T16:35:34+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1085065003008.0,
+  "net_income_parent": -1589661007872.0,
+  "ebitda": -1266609029120.0,
+  "cfo": 126870003712.0,
+  "cash": 20544999424.0,
+  "total_debt": 2662039027712.0,
+  "book_value_per_share": -16.326,
+  "current_ratio": 0.121
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 14741500000.0,
  "statements": [

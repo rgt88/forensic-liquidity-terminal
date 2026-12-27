@@ -1,7 +1,19 @@
 {
  "ticker": "MREI",
  "source": "yfinance:MREI.JK",
- "fetched_at": "2026-12-27T12:57:20+00:00",
+ "fetched_at": "2026-12-27T16:35:57+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-06-30",
+  "revenue": 2345228304384.0,
+  "net_income_parent": 92098977792.0,
+  "ebitda": 84138885120.0,
+  "cfo": -29968613376.0,
+  "cash": 39997001728.0,
+  "total_debt": 0.0,
+  "book_value_per_share": 2806.538,
+  "current_ratio": 0.452
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 517791681.0,
  "statements": [

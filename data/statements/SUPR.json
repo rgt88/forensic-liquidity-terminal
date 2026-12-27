@@ -1,7 +1,19 @@
 {
  "ticker": "SUPR",
  "source": "yfinance:SUPR.JK",
- "fetched_at": "2026-12-27T12:57:54+00:00",
+ "fetched_at": "2026-12-27T16:36:15+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1931211964416.0,
+  "net_income_parent": 1133854982144.0,
+  "ebitda": 1541511970816.0,
+  "cfo": 1560326045696.0,
+  "cash": 151851008000.0,
+  "total_debt": 925954998272.0,
+  "book_value_per_share": 7713.64,
+  "current_ratio": 0.345
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 1137579698.0,
  "statements": [

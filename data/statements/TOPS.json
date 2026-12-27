@@ -1,7 +1,19 @@
 {
  "ticker": "TOPS",
  "source": "yfinance:TOPS.JK",
- "fetched_at": "2026-12-27T12:58:06+00:00",
+ "fetched_at": "2026-12-27T16:36:21+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2024-09-30",
+  "revenue": 109355950080.0,
+  "net_income_parent": -284972220416.0,
+  "ebitda": -623962816.0,
+  "cfo": -11393457152.0,
+  "cash": 3443778560.0,
+  "total_debt": 419516579840.0,
+  "book_value_per_share": 12.469,
+  "current_ratio": 2.324
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 33330000000.0,
  "statements": [

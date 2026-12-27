@@ -1,7 +1,19 @@
 {
  "ticker": "WSBP",
  "source": "yfinance:WSBP.JK",
- "fetched_at": "2026-12-27T12:58:13+00:00",
+ "fetched_at": "2026-12-27T16:36:26+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 1479002423296.0,
+  "net_income_parent": -623924150272.0,
+  "ebitda": -178449006592.0,
+  "cfo": -16265726976.0,
+  "cash": 28149739520.0,
+  "total_debt": 3688909242368.0,
+  "book_value_per_share": -42.981,
+  "current_ratio": 0.387
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 57013458811.0,
  "statements": [

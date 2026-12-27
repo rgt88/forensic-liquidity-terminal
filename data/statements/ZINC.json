@@ -1,7 +1,19 @@
 {
  "ticker": "ZINC",
  "source": "yfinance:ZINC.JK",
- "fetched_at": "2026-12-27T12:58:17+00:00",
+ "fetched_at": "2026-12-27T16:36:30+00:00",
+ "version": 2,
+ "summary": {
+  "period_end": "2026-09-30",
+  "revenue": 106014769152.0,
+  "net_income_parent": -276966408192.0,
+  "ebitda": -10707635200.0,
+  "cfo": -67998605312.0,
+  "cash": 6568360960.0,
+  "total_debt": 1477153914880.0,
+  "book_value_per_share": 7.432,
+  "current_ratio": 0.11
+ },
  "statement_currency": "IDR",
  "shares_outstanding": 25250000000.0,
  "statements": [
