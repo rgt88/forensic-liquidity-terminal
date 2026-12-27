@@ -1,0 +1,20 @@
+{
+  "ticker": "NISP",
+  "statements": [
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.02,
+        "car": 0.237,
+        "ldr": 0.775
+      },
+      "source": "Bisnis Indonesia, 31 Oct 2026 https://market.bisnis.com/read/20261031/192/2017186/laba-bersih-ocbc-nisp-tumbuh-5-jadi-rp403-triliun-hingga-september-2026",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": "NPL is given as about 2%"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "ticker": "SUPA",
+  "statements": [
+    {
+      "period_end": "2026-06-30",
+      "months": 6,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.016
+      },
+      "source": "Fortune Indonesia, 1H 2026 https://www.fortuneidn.com/finance/superbank-kantongi-laba-rp182-6-m-di-paruh-pertama-2026-melonjak-790-00-5mjpg-0xj0by/amp",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": "September figure not found"
+    },
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "car": 0.7326,
+        "ldr": 0.784
+      },
+      "source": "Kontan, 28 Oct 2026 https://keuangan.kontan.co.id/news/laba-sebelum-pajak-superbank-melonjak-376-jadi-rp-385-miliar-hingga-september-2026",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": "LDR is loans divided by deposits, calculated from the two totals in the article (Rp13.8 T / Rp17.6 T)"
+    }
+  ]
+}

@@ -7,9 +7,9 @@
     "min_price": 1,
     "tick_table": [[200, 1], [500, 2], [2000, 5], [5000, 10], [null, 25]],
     "free_float_min_pct": 15.0,
-    "standard_tickets": [5000000000, 25000000000, 100000000000],
-    "default_ticket": 25000000000,
-    "ticket_range": [1000000000, 500000000000],
+    "standard_tickets": [10000000, 100000000, 1000000000, 25000000000],
+    "default_ticket": 100000000,
+    "ticket_range": [10000000, 100000000000],
     "notes": "Rp1 minimum price from 28 Sep 2026 (Kep-00136/BEI/09-2026); 15% continuing free float (Regulation I-A, 31 Mar 2026) with transition deadlines from 31 Mar 2027 to 31 Mar 2029."
   },
   "US": {

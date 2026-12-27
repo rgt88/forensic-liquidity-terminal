@@ -1,38 +1,39 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Forensic and Liquidity Terminal</title>
-<meta name="description" content="Accounting-quality and liquidity screen for Indonesian equities, built from static files.">
+<title>Terminal Forensik dan Likuiditas</title>
+<meta name="description" content="Menyaring semua emiten BEI menurut mutu laporan keuangan dan kemudahan jual, dari data gratis.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='2' width='18' height='28' rx='4' fill='%2312212b'/%3E%3Crect x='11' y='16' width='10' height='10' rx='2' fill='%23dc3c3d'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/app.css">
+<link rel="stylesheet" href="assets/app.css?v=2">
 </head>
 <body>
-<a class="skip" href="#view">Skip to content</a>
+<a class="skip" href="#view">Langsung ke isi</a>
 <header class="panel">
   <div class="panel-top">
-    <a class="brand" href="#/screener">Forensic and Liquidity Terminal</a>
-    <nav aria-label="Views">
-      <a href="#/screener" data-nav="screener">Screener</a>
-      <a href="#/sheet" data-nav="sheet">Tear sheet</a>
-      <a href="#/compare" data-nav="compare">Compare</a>
-      <a href="#/memo" data-nav="memo">IC memo</a>
+    <a class="brand" href="#/saring">Terminal Forensik dan Likuiditas</a>
+    <nav aria-label="Halaman">
+      <a href="#/saring" data-nav="saring">Saring</a>
+      <a href="#/emiten" data-nav="emiten">Emiten</a>
+      <a href="#/banding" data-nav="banding">Bandingkan</a>
+      <a href="#/memo" data-nav="memo">Memo</a>
+      <a href="#/panduan" data-nav="panduan">Cara baca</a>
     </nav>
-    <button id="theme" type="button" aria-label="Switch between light and dark">Theme</button>
+    <button id="theme" type="button" aria-label="Ganti tampilan terang atau gelap">Tema</button>
   </div>
   <div class="ticket" id="ticket" hidden>
-    <label for="slider">Ticket to sell</label>
+    <label for="slider">Nilai yang mau dijual</label>
     <output id="ticket-out" for="slider"></output>
-    <input id="slider" type="range" min="0" max="1000" step="1">
+    <input id="slider" type="range" min="0" max="1000" step="1" aria-label="Nilai yang mau dijual">
     <div class="presets" id="presets"></div>
   </div>
 </header>
 <div id="banner" role="status"></div>
-<main id="view" tabindex="-1"><p class="loading">Loading data</p></main>
+<main id="view" tabindex="-1"><p class="loading">Memuat data</p></main>
 <footer id="foot"></footer>
-<script src="assets/model.js"></script>
-<script src="assets/charts.js"></script>
-<script src="assets/app.js"></script>
+<script src="assets/model.js?v=2"></script>
+<script src="assets/charts.js?v=2"></script>
+<script src="assets/app.js?v=2"></script>
 </body>
 </html>

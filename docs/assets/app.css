@@ -76,7 +76,15 @@ thead button{all:unset;cursor:pointer}thead button:hover{color:var(--ink)}thead 
 .empty{padding:36px 20px;color:var(--ink2)}
 .up{color:var(--good)}.dn{color:var(--trip)}
 
+.trust{white-space:nowrap}.trust i{display:inline-block;width:6px;height:12px;margin-right:2px;border:1px solid var(--ink2);vertical-align:-1px}
+.trust.tinggi i,.trust.sedang i:nth-child(-n+2),.trust.rendah i:first-child{background:var(--ink)}
+.ticket output .lead{margin:0 4px 0 0;font-size:14px}
 /* tear sheet */
+.verdict.first{border-top:1px solid var(--line);margin-bottom:16px;grid-template-columns:minmax(250px,1fr) 2fr}
+.verdict.first>div>p{margin-top:4px}
+.plainly{margin:0;padding:6px 20px;border-left:1px solid var(--line)}
+.plainly>div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.plainly>div:last-child{border:0}
+.plainly dt{color:var(--ink2)}.plainly dd{margin:0;max-width:70ch}
 .bar-row{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:18px}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;align-items:end;margin-bottom:18px}
 .head .price{text-align:right}.head .price b{font-size:26px;font-weight:650;font-stretch:90%}
@@ -136,15 +144,17 @@ details summary{cursor:pointer;padding:6px 0;color:var(--accent)}
   .panel-top{display:grid;grid-template-columns:1fr auto;gap:4px 10px}.panel nav{grid-column:1/-1;grid-row:2;overflow-x:auto;margin-inline:-6px;gap:0}
   .panel nav a{padding:5px 9px;white-space:nowrap}.brand{font-size:16px}
   .ticket{grid-template-columns:1fr auto;gap:2px 10px;margin-top:4px;padding-top:7px}.ticket label{display:none}
-  .ticket output{font-size:16px}.ticket output small{margin-left:5px;font-size:12px}.ticket input{grid-column:1/-1;grid-row:2}.presets{gap:4px}.presets button{padding:4px 7px;font-size:13px}
+  .ticket output{font-size:16px}.ticket output small{margin-left:5px;font-size:12px}.ticket input{grid-column:1/-1;grid-row:2}.presets{gap:4px}.presets button{padding:4px 8px;font-size:13px}
   .filters{display:grid;grid-template-columns:1fr 1fr}.filters select,.filters input{width:100%}.filters label{min-width:0}.filters label:first-child{grid-column:1/-1}
   .radar thead{display:none}.radar,.radar tbody{display:block}
   .radar tr{display:grid;grid-template-columns:1fr auto;gap:8px 14px;padding:14px;border-bottom:1px solid var(--line)}
   .radar td{border:0;padding:0}.radar .opt{display:none}.radar .rate{text-align:right}
   .radar .m{display:flex;gap:8px;align-items:baseline;text-align:left}.radar .m::before{content:attr(data-l);color:var(--ink2);font-size:13px}
-  .radar .imp{grid-column:1}.radar .trio-cell{grid-row:2;grid-column:2;grid-row-end:span 3;align-self:center;justify-self:end}
+  .radar .imp{grid-column:1}.radar td.m:last-child{grid-column:1/-1}.radar .trio-cell{grid-row:2;grid-column:2;grid-row-end:span 3;align-self:center;justify-self:end}
   .board{grid-template-columns:1fr}.board>div{border-left:0;border-top:1px solid var(--line);padding:14px}.board>div:first-child{border-top:0}
-  .verdict,.two{grid-template-columns:minmax(0,1fr)}.verdict>div+div{border-left:0;border-top:1px solid var(--line)}
+  .verdict,.verdict.first,.two{grid-template-columns:minmax(0,1fr)}
+  #sim .meter{width:90px}#sim th,#sim td{padding-inline:7px}#sim td:first-child,#sim td:nth-child(3){white-space:nowrap}.verdict>div+div{border-left:0;border-top:1px solid var(--line)}
+  .plainly{border-left:0;border-top:1px solid var(--line);padding:4px 14px}.plainly>div{grid-template-columns:84px 1fr}
   .head .price{text-align:left}.body{padding:14px 12px}th,td{padding:8px 10px}
   .stack tr{display:grid;grid-template-columns:1fr auto;padding:10px 12px;gap:2px 10px;border-bottom:1px solid var(--line)}.stack thead{display:none}
   .stack td,.stack th{border:0;padding:0}.stack td:last-child{grid-column:1/-1;color:var(--ink2);font-size:14px}

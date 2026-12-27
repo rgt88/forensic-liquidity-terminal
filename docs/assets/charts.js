@@ -18,7 +18,7 @@
     return out;
   }
 
-  const LINES = [["close", "Close", "--ink"], ["ema20", "EMA 20", "--s1"], ["ema50", "EMA 50", "--s2"], ["ema200", "EMA 200", "--s3"], ["avwap", "Anchored VWAP", "--s4"]];
+  const LINES = [["close", "Harga", "--ink"], ["ema20", "EMA 20", "--s1"], ["ema50", "EMA 50", "--s2"], ["ema200", "EMA 200", "--s3"], ["avwap", "VWAP", "--s4"]];
 
   function price(el, chart, opt) {
     const n = Math.min(opt.days, chart.date.length), cut = (a) => a.slice(-n);
@@ -47,7 +47,7 @@
       const vT = T + ph + 16, vm = Math.max(...vol) || 1, bw = Math.max(1, pw / n - 1);
       vol.forEach((v, i) => { const h = (v / vm) * volH; g += `<rect class="vol" x="${x(i) - bw / 2}" y="${vT + volH - h}" width="${bw}" height="${h}"/>`; });
       LINES.slice().reverse().forEach(([k, , c]) => { g += `<path d="${path(s[k])}" fill="none" stroke="var(${c})" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`; });
-      if (vp.poc >= lo && vp.poc <= hi) g += `<text class="tick strong halo" x="${L + 2}" y="${y(vp.poc) - 5}">Most traded price ${opt.fmt(vp.poc)}</text>`;
+      if (vp.poc >= lo && vp.poc <= hi) g += `<text class="tick strong halo" x="${L + 2}" y="${y(vp.poc) - 5}">Paling banyak transaksi ${opt.fmt(vp.poc)}</text>`;
       const m = Math.max(2, Math.floor(pw / 90));
       for (let i = 0; i <= m; i++) { const k = Math.round((i / m) * (n - 1)); g += `<text class="tick" x="${x(k)}" y="${H - 6}" text-anchor="${i === 0 ? "start" : i === m ? "end" : "middle"}">${opt.day(date[k])}</text>`; }
       el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" tabindex="0" role="img" aria-label="${esc(opt.label)}">${g}<line class="cross" y1="${T}" y2="${vT + volH}" visibility="hidden"/></svg><div class="tip" hidden></div>`;
@@ -71,7 +71,7 @@
   /* Grouped columns. series: [{name, color, values}], all on one axis. */
   function columns(el, labels, series, opt) {
     responsive(el, (W) => {
-      const H = 230, L = 58, T = 22, B = 26, pw = W - L - 4, ph = H - T - B;
+      const H = 230, L = 58, T = 22, B = 26, pw = W - L - (series.length > 1 ? 30 : 4), ph = H - T - B;
       const vals = series.flatMap((s) => s.values).filter((v) => v != null).concat(0, opt.refs ? opt.refs.map((r) => r[0]) : []);
       let lo = Math.min(...vals), hi = Math.max(...vals);
       if (hi === lo) hi = lo + 1;
@@ -84,10 +84,10 @@
         const cx = L + band * (i + 0.5), full = bw * series.length + 2 * (series.length - 1);
         series.forEach((s, j) => {
           const v = s.values[i], x0 = cx - full / 2 + j * (bw + 2);
-          if (v == null) { g += `<text class="tick" x="${x0 + bw / 2}" y="${y(0) - 5}" text-anchor="middle">n/a</text>`; return; }
+          if (v == null) { g += `<text class="tick" x="${x0 + bw / 2}" y="${y(0) - 5}" text-anchor="middle">–</text>`; return; }
           const y0 = y(0), y1 = y(v), r = Math.min(4, Math.abs(y1 - y0)), k = v >= 0 ? 1 : -1;
           g += `<path fill="var(${s.color})" d="M${x0} ${y0}V${y1 + k * r}Q${x0} ${y1} ${x0 + r} ${y1}H${x0 + bw - r}Q${x0 + bw} ${y1} ${x0 + bw} ${y1 + k * r}V${y0}Z"/>`;
-          if (i === labels.length - 1) g += `<text class="tick strong" x="${series.length === 1 ? x0 + bw / 2 : j ? x0 : x0 + bw}" y="${v >= 0 ? y1 - 5 : y1 + 13}" text-anchor="${series.length === 1 ? "middle" : j ? "start" : "end"}">${opt.fmt(v)}</text>`;
+          if (i === labels.length - 1) g += `<text class="tick strong halo" x="${series.length === 1 ? x0 + bw / 2 : j ? x0 : x0 + bw}" y="${v >= 0 ? y1 - 5 : y1 + 13}" text-anchor="${series.length === 1 ? "middle" : j ? "start" : "end"}">${opt.fmt(v)}</text>`;
         });
         g += `<text class="tick" x="${cx}" y="${H - 6}" text-anchor="middle">${esc(lab)}</text><rect class="hit" data-i="${i}" x="${L + band * i}" y="${T}" width="${band}" height="${ph}"/>`;
       });
@@ -97,7 +97,7 @@
       el.querySelectorAll(".hit").forEach((r) => {
         r.onpointerenter = r.onpointerdown = () => {
           const i = +r.dataset.i; tip.hidden = false;
-          tip.innerHTML = `<b>${esc(labels[i])}</b>` + series.map((s) => `<div><i style="background:var(${s.color})"></i>${esc(s.name)}<span>${s.values[i] == null ? "n/a" : opt.fmt(s.values[i])}</span></div>`).join("");
+          tip.innerHTML = `<b>${esc(labels[i])}</b>` + series.map((s) => `<div><i style="background:var(${s.color})"></i>${esc(s.name)}<span>${s.values[i] == null ? "–" : opt.fmt(s.values[i])}</span></div>`).join("");
           const cx = L + band * (i + 0.5);
           tip.style.left = Math.max(0, Math.min(W - tip.offsetWidth, cx - tip.offsetWidth / 2)) + "px";
         };
@@ -107,9 +107,9 @@
   }
 
   /* Bear / base / bull against today's price, on one line. */
-  function range(el, v, price, fmt) {
+  function range(el, v, price, fmt, names) {
     responsive(el, (W) => {
-      const pts = [["Bear", v.bear.value], ["Base", v.base.value], ["Bull", v.bull.value]];
+      const pts = ["bear", "base", "bull"].map((k) => [names[k], v[k].value]);
       const lo = Math.min(price, v.bear.value) * 0.94, hi = Math.max(price, v.bull.value) * 1.04, P = 34;
       const x = (n) => P + ((n - lo) / (hi - lo)) * (W - 2 * P), Y = 56;
       let g = `<line class="rail" x1="${x(lo)}" x2="${x(hi)}" y1="${Y}" y2="${Y}"/><line class="span" x1="${x(v.bear.value)}" x2="${x(v.bull.value)}" y1="${Y}" y2="${Y}"/>`;
@@ -120,8 +120,8 @@
         g += `<circle class="dot" cx="${cx}" cy="${Y}" r="6"/>` + (tight ? "" : `<text class="tick strong" x="${cx}" y="${Y + 24}" text-anchor="middle">${fmt(val)}</text><text class="tick" x="${cx}" y="${Y + 40}" text-anchor="middle">${n}</text>`);
       });
       const cx = x(price), a = cx < 70 ? "start" : cx > W - 70 ? "end" : "middle";
-      g += `<path class="now" d="M${cx} ${Y - 9}l-6 -10h12z"/><text class="tick strong" x="${cx}" y="${Y - 26}" text-anchor="${a}">Price ${fmt(price)}</text>`;
-      el.innerHTML = `<svg width="${W}" height="100" role="img" aria-label="Bear ${fmt(pts[0][1])}, base ${fmt(pts[1][1])}, bull ${fmt(pts[2][1])}, price ${fmt(price)}">${g}</svg>`;
+      g += `<path class="now" d="M${cx} ${Y - 9}l-6 -10h12z"/><text class="tick strong" x="${cx}" y="${Y - 26}" text-anchor="${a}">Harga ${fmt(price)}</text>`;
+      el.innerHTML = `<svg width="${W}" height="100" role="img" aria-label="${pts.map(([n, x]) => `${n} ${fmt(x)}`).join(", ")}, harga ${fmt(price)}">${g}</svg>`;
     });
   }
 

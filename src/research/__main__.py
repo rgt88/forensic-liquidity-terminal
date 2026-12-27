@@ -11,7 +11,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 from .connectors import (
-    DataUnavailable, NotOnYahoo, YahooConnector, apply_override, build_snapshot, load_company, load_override, load_price_csv, load_prices,
+    COMPANY_VERSION, DataUnavailable, NotOnYahoo, YahooConnector, apply_override, build_snapshot, load_company, load_override, load_price_csv, load_prices,
     load_snapshot, read_json, save_company, save_prices,
 )
 from .exporter import analyse, export
@@ -61,14 +61,15 @@ def update_fx(live: YahooConnector, path: Path, markets: dict, needed: set[tuple
 def fill_statements(live: YahooConnector, universe: list[dict], folder: Path, turnover: dict[str, float], budget_min: float) -> dict:
     """Fetch in order: never fetched (most traded first), then imported seeds, then the oldest."""
     have = {e["ticker"]: load_company(e["ticker"], folder) for e in universe}
+    old_format = lambda c: c is None or c.seed or c.version < COMPANY_VERSION  # noqa: E731
 
     def rank(e):
         c = have[e["ticker"]]
-        return (0 if c is None else 1 if c.seed else 2, c.fetched_at if c and not c.seed else "", -turnover.get(e["ticker"], 0))
+        return (0 if c is None or not c.statements and old_format(c) else 1 if old_format(c) else 2, c.fetched_at if not old_format(c) else "", -turnover.get(e["ticker"], 0))
 
     ok = streak = 0
     unknown: list[dict] = []
-    before = sum(c is None or c.seed for c in have.values())
+    before = sum(old_format(c) for c in have.values())
     stop = time.monotonic() + budget_min * 60
     for e in sorted(universe, key=rank):
         if time.monotonic() > stop:
@@ -78,7 +79,7 @@ def fill_statements(live: YahooConnector, universe: list[dict], folder: Path, tu
             old = have[e["ticker"]]
             if not c.statements and old and old.statements:
                 c.statements, c.statement_currency = old.statements, c.statement_currency or old.statement_currency
-                c.notes = [f"Yahoo returned no statements this time. Showing those fetched on {old.fetched_at[:10]}."]
+                c.notes = [f"Laporan lengkap tidak terambil kali ini. Yang dipakai hasil {old.fetched_at[:10]}."]
             save_company(c, folder)
             have[e["ticker"]] = c
             ok, streak = ok + 1, 0
@@ -99,12 +100,12 @@ def fill_statements(live: YahooConnector, universe: list[dict], folder: Path, tu
         for e in unknown:
             old = have[e["ticker"]]
             c = (old or CompanyFile(ticker=e["ticker"], source="none", fetched_at="")).model_copy(update={
-                "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "seed": False,
-                "notes": ["Yahoo does not cover this company. Statements can only come from data/overrides."]})
+                "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "seed": False, "version": COMPANY_VERSION,
+                "notes": ["Yahoo tidak memuat emiten ini."]})
             save_company(c, folder)
             have[e["ticker"]] = c
     log.info("statements: %d fetched, %d not on Yahoo", ok, len(unknown))
-    return {"statements_ok": ok, "statements_new": before - sum(c is None or c.seed for c in have.values())}
+    return {"statements_ok": ok, "statements_new": before - sum(old_format(c) for c in have.values())}
 
 
 def refresh(root: Path = ROOT, offline: bool = False, budget_min: float = 40, only: list[str] | None = None, out: Path | None = None,
@@ -132,7 +133,7 @@ def refresh(root: Path = ROOT, offline: bool = False, budget_min: float = 40, on
         status |= fill_statements(live, universe, company_dir, turnover, budget_min)
 
     companies = {e["ticker"]: load_company(e["ticker"], company_dir) for e in universe}
-    status["statements_left"] = sum(c is None or c.seed for c in companies.values())
+    status["statements_left"] = sum(c is None or c.seed or c.version < COMPANY_VERSION for c in companies.values())
     if live:
         needed = {(e["market"], c.statement_currency) for e in universe if (c := companies[e["ticker"]]) and c.statement_currency}
         needed |= {(e["market"], "USD") for e in universe}

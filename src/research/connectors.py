@@ -60,6 +60,9 @@ YAHOO_CASHFLOW = {
 }
 
 
+COMPANY_VERSION = 2  # raise when a field is added: every company is then fetched once more
+
+
 class DataUnavailable(RuntimeError):
     pass
 
@@ -126,6 +129,30 @@ def statements_from_frames(income, balance, cashflow, basis: Basis) -> list[Stat
         Statement(period_end=d, months=months, basis=basis, values=s["v"], lineage=s["l"])
         for d, s in by_period.items() if s["v"]
     ]
+
+
+SUMMARY = {"revenue": "totalRevenue", "net_income_parent": "netIncomeToCommon", "ebitda": "ebitda", "cfo": "operatingCashflow",
+           "cash": "totalCash", "total_debt": "totalDebt", "book_value_per_share": "bookValue", "current_ratio": "currentRatio"}
+
+
+def read_summary(info: dict) -> Optional[dict]:
+    """The twelve-month totals on Yahoo's profile page. They exist for hundreds of small companies whose
+    full statements Yahoo does not serve, and give a second opinion on the rest."""
+    out = {ours: v for ours, theirs in SUMMARY.items() if (v := _num(info.get(theirs))) is not None}
+    end = _num(info.get("mostRecentQuarter"))
+    if end is None or "revenue" not in out:
+        return None
+    return {"period_end": datetime.fromtimestamp(end, timezone.utc).date().isoformat(), **out}
+
+
+def summary_statement(summary: dict, shares: Optional[float]) -> Statement:
+    v = {k: x for k, x in summary.items() if k not in ("period_end", "book_value_per_share")}
+    if "net_income_parent" in v:
+        v["net_income"] = v["net_income_parent"]
+    if shares and summary.get("book_value_per_share"):
+        v["equity_parent"] = summary["book_value_per_share"] * shares
+    return Statement(period_end=summary["period_end"], months=12, basis=Basis.TTM, values=v,
+                     lineage={k: "ringkasan 12 bulan Yahoo" for k in v})
 
 
 def bars_from_frame(frame) -> list[PriceBar]:
@@ -227,14 +254,15 @@ class YahooConnector:
         time.sleep(self.pause)
         if not statements and notes:
             raise DataUnavailable(f"{entry['ticker']}: Yahoo returned nothing")
+        summary = read_summary(info)
         if not statements and not info.get("quoteType"):
             raise NotOnYahoo(f"{entry['ticker']}: not on Yahoo")
         if not statements:
-            notes.append("Yahoo has no financial statements for this company.")
+            notes.append("Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya." if summary else "Yahoo tidak punya angka keuangan emiten ini.")
         return CompanyFile(
             ticker=entry["ticker"], source=f"yfinance:{self.symbol(entry)}",
             fetched_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            statement_currency=info.get("financialCurrency"), shares_outstanding=_num(info.get("sharesOutstanding")),
+            version=COMPANY_VERSION, summary=summary, statement_currency=info.get("financialCurrency"), shares_outstanding=_num(info.get("sharesOutstanding")),
             statements=sorted(statements, key=lambda s: (s.period_end, s.months)), notes=notes)
 
 
@@ -270,10 +298,10 @@ def build_snapshot(entry: dict, market: dict, company: Optional[CompanyFile], ba
     """Join the stored pieces. `fx` holds units of the price currency per unit of each foreign currency."""
     price_ccy = market["currency"]
     ccy = entry.get("statement_currency") or (company.statement_currency if company else None)
-    notes = list(company.notes) if company else ["Financial statements not fetched yet. They arrive in a later run."]
-    if company and company.statements and not ccy:
+    notes = list(company.notes) if company else ["Laporan keuangan belum diambil. Akan masuk di pembaruan berikutnya."]
+    if company and (company.statements or company.summary) and not ccy:
         # Guessing here would misprice USD reporters by four orders of magnitude.
-        notes.append("Reporting currency unknown, so no valuation. Set statement_currency in config/universe.json.")
+        notes.append("Mata uang laporan tidak diketahui, jadi nilai wajar tidak dihitung.")
     shares, listed_shares = company.shares_outstanding if company else None, None
     if listed:
         listed_shares = listed["shares"]
@@ -281,18 +309,19 @@ def build_snapshot(entry: dict, market: dict, company: Optional[CompanyFile], ba
         then = next((b.c for b in bars if b.d.isoformat() == listed["date"]), None)
         if then and abs(listed["close"] / then - 1) > 0.15:
             listed_shares *= listed["close"] / then
-            notes.append(f"Stock split since {listed['date']}: official share count scaled by {listed['close'] / then:.2f}.")
+            notes.append(f"Ada stock split sejak {listed['date']}. Jumlah saham resmi dikali {listed['close'] / then:.2f}.")
     if listed_shares and (shares is None or abs(shares / listed_shares - 1) > 0.15):
         # Yahoo often counts one share class only. BBNI came out 100 times too small.
         if shares is not None:
-            notes.append(f"Yahoo's share count ({shares:,.0f}) disagrees with the exchange. Using {listed_shares:,.0f} listed shares.")
+            notes.append(f"Jumlah saham di Yahoo ({shares / 1e9:.2f} miliar) beda dari BEI. Yang dipakai angka BEI, {listed_shares / 1e9:.2f} miliar.")
         shares = listed_shares
     hit = (concentration or {}).get("holders_pct", {}).get(entry["ticker"])
     return Snapshot(
         ticker=entry["ticker"], market=entry["market"], name=entry["name"], sector=entry["sector"], model=entry["model"],
-        source=company.source if company else "prices only", fetched_at=company.fetched_at if company else "",
+        source=company.source if company else "harga saja", fetched_at=company.fetched_at if company else "",
         price_currency=price_ccy, statement_currency=ccy or "UNKNOWN", fx_statement_to_price=fx.get(ccy) if ccy else None,
         fx_price_per_usd=fx.get("USD"), shares_outstanding=shares,
+        summary=company.summary if company else None,
         statements=company.statements if company else [], prices=bars, notes=notes,
         concentration_pct=hit, concentration_source=concentration["source"] if hit is not None else "")
 

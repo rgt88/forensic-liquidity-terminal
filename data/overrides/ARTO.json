@@ -65,6 +65,32 @@
       "reviewed_by": "rgt88/nilai-wajar manual_data.json",
       "reviewed_on": "2026-12-23",
       "note": ""
+    },
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "car": 0.275
+      },
+      "source": "Katadata, 28 Oct 2026 https://katadata.co.id/finansial/bursa/6ae1746df04bd/bank-jago-arto-cetak-laba-rp-298-m-kredit-dan-dana-nasabah-tumbuh-2-digit",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": ""
+    },
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "ldr": 0.965
+      },
+      "source": "Kontan, 28 Oct 2026 https://keuangan.kontan.co.id/news/dpk-bank-jago-tumbuh-21-jadi-rp-289-triliun-pada-kuartal-iii-2026",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": "LDR is loans divided by deposits, calculated from the two totals in the article (Rp27.9 T / Rp28.9 T)"
     }
   ]
 }

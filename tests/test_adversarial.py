@@ -25,12 +25,12 @@ def test_manipulated_earnings_are_caught(records):
 
 def test_pump_is_caught_although_adtv_looks_fine(records):
     r = records["SYN-PUMP"]
-    d = r["default"]
+    d = next(t for t in r["tickets"] if t["ticket"] == 25e9)
     # The plain 25% rule is fooled: the pump inflated the very average it relies on.
     assert d["participation"] < 0.25
     assert d["participation_stressed"] > 10
     assert r["market_data"]["is_pump"]
-    assert switches(r)["KS_LIQUIDITY_TRAP"] == "tripped"
+    assert d["liquidity"]["state"] == "tripped" and r["default"]["liquidity"]["state"] == "clear", "a retail amount can still get out"
     assert switches(r)["KS_GOVERNANCE_OVERRIDE"] == "tripped"
     assert r["forensic"]["score"] > 80, "clean books alone must not rescue it"
     assert d["market_score"] <= 40 and d["rating"] != "OVERWEIGHT"
@@ -61,7 +61,7 @@ def test_loss_maker_gets_runway_and_gaps_not_a_silent_pass(records):
     r = records["SYN-LOSS"]
     assert checks(r)["cash_conversion"]["unit"] == "years"
     assert r["forensic"]["completeness"] < 1 and r["forensic"]["score"] < r["forensic"]["raw"]
-    assert "short_term_debt" in r["lineage"]["gaps"]
+    assert "utang jangka pendek" in r["lineage"]["gaps"]
     assert switches(r)["KS_GOVERNANCE_OVERRIDE"] == "not_assessed"
     assert r["valuation"]["scenarios"] is None and r["valuation"]["reason"]
 
@@ -81,4 +81,4 @@ def test_non_bank_financials_are_not_accused_by_cash_tests(records, thresholds, 
     c = checks(r)
     assert switches(r)["KS_CASH_DIVERGENCE"] == "not_assessed" and c["accruals"]["status"] == "not_applicable"
     assert c["fin_profit"]["status"] == "pass" and r["forensic"]["score"] is not None
-    assert "96.5%" in r["governance_warnings"][0]
+    assert "96,5%" in r["governance_warnings"][0]

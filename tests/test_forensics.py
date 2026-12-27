@@ -37,7 +37,7 @@ def test_accrual_excess_from_capex_is_softened(t):
     a = st(date(2024, 12, 31), total_assets=1000)
     b = st(date(2025, 12, 31), net_income=100, cfo=150, cfi_core=-500, total_assets=1000)
     c = accrual_ratio([Period(b, a)], t, 25)
-    assert c.value == pytest.approx(0.45) and c.status == Status.WARN and "investment spending" in c.detail
+    assert c.value == pytest.approx(0.45) and c.status == Status.WARN and "belanja modal" in c.detail
 
 
 def test_missing_input_is_missing_not_zero(t):
@@ -90,7 +90,7 @@ def test_working_capital_uses_the_newest_balance_when_last_year_is_missing(t):
     s = snap(st(date(2024, 12, 31), revenue=100, receivables=10), st(date(2025, 12, 31), revenue=100, receivables=10),
              *[st(e, "discrete", 3, revenue=25, receivables=30) for e in ends])
     c = working_capital(s.statements, analysis_periods(s), t, 15)
-    assert c.detail.startswith("TTM Sep 2026 against FY2025") and c.status == Status.FAIL
+    assert c.detail.startswith("12 bln s.d. Sep 2026 dibanding FY2025") and c.status == Status.FAIL
 
 
 def test_balance_and_profit_stay_current_without_quarterly_cash_flow(t):

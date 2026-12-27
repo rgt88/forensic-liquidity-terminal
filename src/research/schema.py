@@ -20,9 +20,9 @@ STOCK_FIELDS = (
     "receivables", "inventory", "payables", "total_assets", "equity_parent",
     "minority_interest", "cash", "short_term_investments", "short_term_debt",
     "current_lease", "long_term_debt", "long_term_lease", "total_debt", "shares_outstanding",
-    "net_loans", "deposits", "npl_gross", "car", "ldr",
+    "net_loans", "deposits", "npl_gross", "car", "ldr", "current_ratio",
 )
-RATIO_FIELDS = ("npl_gross", "car", "ldr")  # never scaled by an override's `unit`
+RATIO_FIELDS = ("npl_gross", "car", "ldr", "current_ratio")  # never scaled by an override's `unit`
 UNSCALED_FIELDS = RATIO_FIELDS + ("shares_outstanding",)
 ALL_FIELDS = FLOW_FIELDS + STOCK_FIELDS
 
@@ -36,6 +36,10 @@ class Basis(str, Enum):
     DISCRETE = "discrete"  # one stand-alone quarter
     YTD = "ytd"            # cumulative 3M / 6M / 9M, as IDX interim reports show
     TTM = "ttm"            # derived by this package
+
+
+def _month(d: date) -> str:
+    return f"{('Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des')[d.month - 1]} {d.year}"
 
 
 class Statement(Strict):
@@ -71,10 +75,10 @@ class Statement(Strict):
         if self.basis == Basis.ANNUAL:
             return f"FY{self.period_end:%Y}"
         if self.basis == Basis.TTM:
-            return f"TTM {self.period_end:%b %Y}"
+            return f"12 bln s.d. {_month(self.period_end)}"
         if self.basis == Basis.YTD:
             return f"{self.months}M{self.period_end:%Y}"
-        return f"Q {self.period_end:%b %Y}"
+        return f"Kuartal {_month(self.period_end)}"
 
 
 class PriceBar(Strict):
@@ -162,6 +166,8 @@ class CompanyFile(Strict):
     ticker: str
     source: str
     fetched_at: str
+    version: int = 1
+    summary: Optional[dict[str, float | str]] = None  # Yahoo's own twelve-month totals, see connectors.read_summary
     seed: bool = False  # imported from another project; fetched again as soon as there is time
     statement_currency: Optional[str] = None
     shares_outstanding: Optional[float] = Field(None, gt=0)
@@ -184,6 +190,7 @@ class Snapshot(Strict):
     fx_statement_to_price: Optional[float] = Field(None, gt=0)
     fx_price_per_usd: Optional[float] = Field(None, gt=0)
     shares_outstanding: Optional[float] = Field(None, gt=0)
+    summary: Optional[dict[str, float | str]] = None
     statements: list[Statement] = Field(default_factory=list)
     prices: list[PriceBar] = Field(default_factory=list)
     stale: bool = False

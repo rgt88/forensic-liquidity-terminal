@@ -1,0 +1,20 @@
+{
+  "ticker": "BNII",
+  "statements": [
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.021,
+        "car": 0.24,
+        "ldr": 0.884
+      },
+      "source": "Investortrust, 30 Oct 2026 https://www.investortrust.id/financial/121059/kredit-maybank-indonesia-bnii-tumbuh-6-8-jadi-rp-128-39-triliun-di-kuartal-iii",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": "LDR is bank-only"
+    }
+  ]
+}

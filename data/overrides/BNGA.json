@@ -1,0 +1,32 @@
+{
+  "ticker": "BNGA",
+  "statements": [
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0181
+      },
+      "source": "Kontan, 28 Oct 2026 https://keuangan.kontan.co.id/news/cimb-niaga-catat-laba-bersih-rp-451-triliun-pada-september-2026",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": ""
+    },
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "car": 0.237,
+        "ldr": 0.877
+      },
+      "source": "Bisnis Indonesia, 28 Oct 2026 https://finansial.bisnis.com/read/20261028/90/2016481/kredit-cimb-niaga-bnga-tumbuh-jadi-rp-2426-triliun-per-september-2026",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": ""
+    }
+  ]
+}

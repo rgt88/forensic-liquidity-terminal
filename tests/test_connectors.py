@@ -93,12 +93,12 @@ def test_blocked_is_not_the_same_as_no_statements(markets):
     with pytest.raises(c.NotOnYahoo):
         yahoo(markets, fail=True).company(ENTRY)
     f = yahoo(markets, empty=True).company(ENTRY)
-    assert f.statements == [] and "no financial statements" in f.notes[0]
+    assert f.statements == [] and "tidak punya angka keuangan" in f.notes[0]
 
 
 def test_unknown_reporting_currency_blocks_valuation_only(markets):
     s = c.build_snapshot(ENTRY, markets["IDX"], yahoo(markets, currency=None).company(ENTRY), [], {"USD": 16000})
-    assert s.fx_statement_to_price is None and any("currency unknown" in n for n in s.notes)
+    assert s.fx_statement_to_price is None and any("Mata uang laporan" in n for n in s.notes)
     s = c.build_snapshot(ENTRY, markets["IDX"], yahoo(markets).company(ENTRY), [], {"USD": 16000})
     assert s.fx_statement_to_price == s.fx_price_per_usd == 16000
 
@@ -106,7 +106,7 @@ def test_unknown_reporting_currency_blocks_valuation_only(markets):
 def test_exchange_share_count_beats_a_single_share_class(markets):
     f = yahoo(markets).company(ENTRY)
     get = lambda n: c.build_snapshot(ENTRY, markets["IDX"], f, [], {}, None, {"date": "2026-01-01", "shares": n, "close": 1})  # noqa: E731
-    assert get(100_000).shares_outstanding == 100_000 and "disagrees" in get(100_000).notes[-1]
+    assert get(100_000).shares_outstanding == 100_000 and "beda dari BEI" in get(100_000).notes[-1]
     assert get(1050).shares_outstanding == 1000, "small gaps are treasury shares"
 
 

@@ -61,4 +61,4 @@ def test_volume_waking_from_zero_counts_as_a_signal(markets, thresholds):
     for x in b[-10:]:
         x.v = 1e7
     m = run_microstructure(b, markets["IDX"], thresholds["market"])
-    assert m.metrics["adtv_baseline"] == 0 and any("Hardly any trading" in s for s in m.pump_signals)
+    assert m.metrics["adtv_baseline"] == 0 and any("Hampir tidak ada transaksi" in s for s in m.pump_signals)

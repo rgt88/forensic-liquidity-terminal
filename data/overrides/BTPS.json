@@ -1,0 +1,18 @@
+{
+  "ticker": "BTPS",
+  "statements": [
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "car": 0.59
+      },
+      "source": "Kontan, 25 Oct 2026 https://keuangan.kontan.co.id/news/btpn-syariah-kantongi-laba-rp-101-triliun-hingga-kuartal-iii-2026",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": "NPF and FDR not in the article"
+    }
+  ]
+}

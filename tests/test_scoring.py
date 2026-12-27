@@ -47,11 +47,46 @@ def test_cap_works_end_to_end(good, thresholds, markets):
     assert r["capped"] and r["rating"] == "NEUTRAL"
 
 
-def test_bank_without_npl_is_not_rated(markets, thresholds):
+def test_bank_without_npl_gets_a_short_rating_that_cannot_recommend(markets, thresholds):
     from conftest import FIXTURES
     r = run(load_snapshot(FIXTURES / "SYN-BANK.json"), thresholds, markets)  # no override applied
-    assert "npl_gross" in r["lineage"]["gaps"]
-    assert r["forensic"]["completeness"] < 0.5 and r["default"]["rating"] == "NOT RATED"
+    assert "NPL" in r["lineage"]["gaps"] and r["tier"] == "basic" and r["trust"]["level"] == "sedang"
+    assert r["default"]["rating"] == "NEUTRAL" and r["default"]["limited"]
+
+
+def test_summary_only_company_is_rated_with_care(good, thresholds, markets):
+    good.is_synthetic, good.statements = False, []
+    good.summary = {"period_end": "2026-09-30", "revenue": 30e12, "net_income_parent": 7e12, "cfo": 8e12, "cash": 6e12, "total_debt": 9e12,
+                    "book_value_per_share": 1200.0, "current_ratio": 1.4, "ebitda": 12e12}
+    r = run(good, thresholds, markets)
+    assert r["tier"] == "basic" and r["period"]["label"] == "12 bln s.d. Sep 2026"
+    assert r["forensic"]["score"] > 70 and r["valuation"]["scenarios"] and r["default"]["rating"] == "NEUTRAL"
+
+
+def test_contradicting_totals_lower_trust_and_block_a_recommendation(good, thresholds, markets):
+    from research.schema import Statement
+    good.is_synthetic = False
+    ends = ("2025-12-31", "2026-03-31", "2026-06-30", "2026-09-30")
+    fy = good.statements[-1].values
+    good.statements += [Statement(period_end=e, months=3, basis="discrete", values={k: v if k in ("total_assets", "cash", "equity_parent") else v / 4 for k, v in fy.items()}) for e in ends]
+    totals = {"period_end": "2026-09-30", "revenue": fy["revenue"], "net_income_parent": fy["net_income"], "cfo": fy["cfo"]}
+    good.summary = totals
+    ok = run(good, thresholds, markets)
+    assert ok["trust"]["level"] == "tinggi" and ok["default"]["rating"] == "OVERWEIGHT"
+    good.statements = [s for s in good.statements if s.basis != "ttm"]
+    good.summary = {**totals, "net_income_parent": fy["net_income"] / 3}
+    bad = run(good, thresholds, markets)
+    assert bad["trust"]["level"] == "rendah" and "laba" in bad["trust"]["why"] and bad["default"]["rating"] == "NEUTRAL"
+
+
+def test_peer_book_value_stands_in_but_does_not_rate(good, thresholds, markets):
+    f = run_forensics(good, thresholds)
+    good.statements[-1].values["ebitda"] = -1.0
+    for s in good.statements:
+        s.values["ebitda"] = -1.0
+    c = {**cfg("valuation"), "peer_pb": {"default": {"bear": 1.0, "base": 2.0, "bull": 3.0, "n": 50}}}
+    v = valuation(good, f, 1000, c, False)
+    assert v["fallback"] and v["scenarios"]["base"]["value"] == pytest.approx(2.0 / v["implied"]["pb"] * 1000)
 
 
 @pytest.mark.parametrize("kw,state,warnings", [

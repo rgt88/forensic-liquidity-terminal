@@ -16,6 +16,7 @@
     "weights_corporate": {"cash_conversion": 30, "accruals": 25, "working_capital": 15, "fcf_quality": 15, "leverage": 15},
     "weights_bank": {"bank_capital": 25, "bank_asset_quality": 30, "bank_funding": 20, "bank_provisioning": 25},
     "weights_financial": {"fin_capital": 40, "fin_profit": 35, "fin_leverage": 25},
+    "weights_basic": {"basic_profit": 35, "basic_cash": 35, "basic_debt": 30},
     "missing_penalty": 0.5,
     "min_completeness": 0.5
   },

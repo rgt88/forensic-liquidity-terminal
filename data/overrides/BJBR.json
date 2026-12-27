@@ -1,0 +1,32 @@
+{
+  "ticker": "BJBR",
+  "statements": [
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.0287,
+        "car": 0.1987
+      },
+      "source": "Bisnis Indonesia, 29 Oct 2026 https://finansial.bisnis.com/read/20261029/90/2016691/bank-bjb-bjbr-bukukan-laba-bersih-rp134-triliun-hingga-september-2026",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": ""
+    },
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "ldr": 0.868
+      },
+      "source": "Bisnis Indonesia, 30 Oct 2026 https://finansial.bisnis.com/read/20261030/90/2017007/bank-bjb-catat-pertumbuhan-laba-bersih-373",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": ""
+    }
+  ]
+}

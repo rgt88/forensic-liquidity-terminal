@@ -3,59 +3,120 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import shutil
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from .forensics import run_forensics
+from .connectors import summary_statement
+from .forensics import basic_checks, cross_check, nama, run_forensics
 from .microstructure import run_microstructure
-from .schema import KillSwitch, Snapshot, SwitchState
+from .schema import RATIO_FIELDS, KillSwitch, Snapshot, SwitchState
 from .scoring import (
-    evaluate_ticket, forensic_score, freshness_notes, ks_cash, ks_governance, market_static, valuation,
+    SKENARIO, evaluate_ticket, forensic_score, freshness_notes, ks_cash, ks_governance, market_static, valuation,
 )
 
-SWITCH_LABEL = {"KS_CASH_DIVERGENCE": "Cash divergence", "KS_GOVERNANCE_OVERRIDE": "Governance", "KS_LIQUIDITY_TRAP": "Liquidity trap"}
-STATE_LABEL = {"tripped": "TRIPPED", "clear": "Clear", "not_assessed": "Not assessed"}
-RATING_LABEL = {"OVERWEIGHT": "Overweight", "NEUTRAL": "Neutral", "UNDERWEIGHT": "Underweight", "NOT RATED": "Not rated"}
+SEKTOR = {
+    "Banks": "Bank", "Financial Services": "Keuangan", "Basic Materials": "Bahan baku", "Consumer Cyclical": "Konsumer non-primer", "Consumer Defensive": "Konsumer primer",
+    "Energy": "Energi", "Healthcare": "Kesehatan", "Industrials": "Industri", "Real Estate": "Properti", "Technology": "Teknologi",
+    "Communication Services": "Komunikasi", "Utilities": "Utilitas", "Telecom Towers": "Menara telekomunikasi", "Infrastructure": "Infrastruktur",
+    "Not classified": "Belum diklasifikasi",
+}
+SWITCH_LABEL = {"KS_CASH_DIVERGENCE": "Arus kas", "KS_GOVERNANCE_OVERRIDE": "Tata kelola", "KS_LIQUIDITY_TRAP": "Likuiditas"}
+STATE_LABEL = {"tripped": "Menyala", "clear": "Aman", "not_assessed": "Belum dinilai"}
+RATING_LABEL = {"OVERWEIGHT": "Menarik", "NEUTRAL": "Netral", "UNDERWEIGHT": "Kurang menarik", "NOT RATED": "Belum dinilai"}
+CHECK_LABEL = {"pass": "Baik", "warn": "Waspada", "fail": "Buruk", "missing": "Data kosong", "not_applicable": "Tidak dipakai"}
+
+
+def _comma(x):
+    """1.5x reads as 1,5x in Indonesian. Applied to finished sentences only, never to numbers in the data."""
+    if isinstance(x, str):
+        return re.sub(r"(?<=\d)\.(?=\d)", ",", x)
+    if isinstance(x, list):
+        return [_comma(v) for v in x]
+    return x
+
+
+def grade(tier: str, completeness: float, checked: int, mismatch: list[str], period: dict | None, model: str) -> dict:
+    """How far to trust the figures, in words the page can show."""
+    if tier == "none":
+        return {"level": "rendah", "why": "Data keuangan terbaru tidak tersedia."}
+    if mismatch:
+        return {"level": "rendah", "why": f"Angka {', '.join(mismatch)} berbeda lebih dari 25% antara laporan kuartalan dan ringkasan Yahoo. Periksa laporan aslinya."}
+    if tier == "basic":
+        return {"level": "sedang", "why": "Hanya sebagian data tersedia, jadi yang diuji cuma hal dasar."}
+    if completeness < 0.75:
+        return {"level": "sedang", "why": f"{completeness:.0%} data yang dibutuhkan tersedia."}
+    if model == "corporate" and not period["cash_current"]:
+        return {"level": "sedang", "why": f"Laba sudah terbaru, tetapi arus kasnya masih {period['cash_label']}."}
+    if checked < 2:
+        return {"level": "sedang", "why": "Data lengkap, tetapi tidak ada angka pembanding untuk dicek silang."}
+    return {"level": "tinggi", "why": f"Data lengkap dan terbaru. {checked} angka utama cocok saat dicek silang."}
 
 
 def analyse(snap: Snapshot, market: dict, thresholds: dict, val_cfg: dict, today: date) -> dict:
     """One company in, one JSON-ready record out."""
+    if snap.summary:
+        snap.statements = [*snap.statements, summary_statement(snap.summary, snap.shares_outstanding)]
     f = run_forensics(snap, thresholds)
     m = run_microstructure(snap.prices, market, thresholds["market"])
     fs = forensic_score(f.checks, thresholds["forensic"])
+    gaps = {x for c in f.checks for x in c.missing}  # of the full test set, even when the short one is used
     period = _period(f, today, thresholds["freshness"]["current_days"])
-    if period and not period["current"] and not snap.is_synthetic:
-        fs["score"] = None  # a rating describes today, so old accounts do not get one
+    newest = f.periods[-1].s if f.periods else None
+    from_summary = newest is not None and any("ringkasan" in v for v in newest.lineage.values())
+    current = snap.is_synthetic or bool(period and period["current"])
+    tier = "none" if not current or newest is None else "full" if fs["score"] is not None and not from_summary else "basic"
+    if tier == "basic":
+        w = thresholds["forensic"]["weights_basic"]
+        kept = [c for c in f.checks if c.score is not None and c.id in ("bank_asset_quality", "bank_funding", "bank_capital") and not c.missing]
+        short = [c for c in basic_checks(newest, None, snap.model, w) if not (c.id == "basic_debt" and any(k.id == "bank_capital" for k in kept))]
+        f.checks = short + kept
+        fs = forensic_score(f.checks, thresholds["forensic"])
+    if tier == "none" or fs["score"] is None:
+        tier, fs["score"] = "none", None  # a rating describes today, so old accounts do not get one
+    checked, mismatch = cross_check(snap, f.periods)
+    trust = grade(tier, fs["completeness"], checked, mismatch, period, snap.model)
+    limited = tier == "basic" or bool(mismatch)
     cash = ks_cash(f, snap.model, thresholds["forensic"]["cash_conversion_floor"])
     gov, gov_warnings = ks_governance(snap, thresholds["governance"], market["free_float_min_pct"])
     fixed: list[KillSwitch] = [cash, gov]
     price = m.metrics.get("last_price")
     val = valuation(snap, f, price, val_cfg, cash.state == SwitchState.TRIPPED)
-    upside = val["scenarios"]["base"]["upside"] if val["scenarios"] else None
+    upside = val["scenarios"]["base"]["upside"] if val["scenarios"] and not val["fallback"] else None
     static = market_static(m, thresholds["market"]) if m.ok else None
-    tickets = [evaluate_ticket(t, m, static, fs["score"], upside, fixed, thresholds)
+    tickets = [evaluate_ticket(t, m, static, fs["score"], upside, fixed, thresholds, limited)
                for t in market["standard_tickets"]]
-    default = evaluate_ticket(market["default_ticket"], m, static, fs["score"], upside, fixed, thresholds)
+    default = evaluate_ticket(market["default_ticket"], m, static, fs["score"], upside, fixed, thresholds, limited)
+    for t in (*tickets, default):
+        t["liquidity"]["reasons"] = _comma(t["liquidity"]["reasons"])
+    checks = [c.model_dump(mode="json") for c in f.checks]
+    for c in checks:
+        c["detail"] = _comma(c["detail"])
+    switches = [k.model_dump(mode="json") for k in fixed]
+    for k in switches:
+        k["reasons"] = _comma(k["reasons"])
+    val = {**val, **{k: _comma(val[k]) for k in ("reason", "notes")}}
     return {
-        "ticker": snap.ticker, "name": snap.name, "market": snap.market, "sector": snap.sector, "model": snap.model,
+        "ticker": snap.ticker, "name": snap.name, "market": snap.market, "sector": snap.sector, "sector_label": SEKTOR.get(snap.sector, snap.sector), "model": snap.model,
         "is_synthetic": snap.is_synthetic, "stale": snap.stale,
         "currency": snap.price_currency, "statement_currency": snap.statement_currency,
         "fx_statement_to_price": snap.fx_statement_to_price, "fx_price_per_usd": snap.fx_price_per_usd,
-        "forensic": {**fs, "checks": [c.model_dump(mode="json") for c in f.checks], "series": f.series},
+        "tier": tier, "trust": _comma(trust["why"]) and {**trust, "why": _comma(trust["why"])},
+        "forensic": {**fs, "limited": limited, "checks": checks, "series": f.series},
         "market_data": {"ok": m.ok, "reason": m.reason, "metrics": m.metrics, "static": static,
-                        "pump_signals": m.pump_signals, "is_pump": m.is_pump},
-        "kill_switches_fixed": [k.model_dump(mode="json") for k in fixed],
-        "governance_warnings": gov_warnings, "concentration_pct": snap.concentration_pct,
+                        "pump_signals": _comma(m.pump_signals), "is_pump": m.is_pump},
+        "kill_switches_fixed": switches,
+        "governance_warnings": _comma(gov_warnings), "concentration_pct": snap.concentration_pct,
         "governance": snap.governance.model_dump(mode="json") if snap.governance else None,
         "valuation": val, "tickets": tickets, "default": default,
         "lineage": {
             "source": snap.source, "fetched_at": snap.fetched_at,
             "overrides": [o.model_dump(mode="json") for o in snap.override_log],
-            "fields": f.periods[-1].s.lineage if f.periods else {},
-            "latest_period": f.periods[-1].s.label if f.periods else None,
-            "gaps": sorted({x for c in f.checks for x in c.missing}),
-            "notes": freshness_notes(snap, f, m, today, thresholds["freshness"]),
+            "fields": newest.lineage if newest else {},
+            "latest_period": newest.label if newest else None,
+            "gaps": sorted({nama(x) for x in gaps}),
+            "notes": _comma(freshness_notes(snap, f, m, today, thresholds["freshness"])),
         },
         "chart": m.chart,
         "period": period,
@@ -88,34 +149,40 @@ def _row(rec: dict) -> dict:
     """Only what the screener and the slider need: with every listed company, each byte counts 900 times."""
     md, st, sc = rec["market_data"], rec["market_data"]["static"], rec["valuation"]["scenarios"]
     return _slim({
-        **{k: rec[k] for k in ("ticker", "name", "market", "sector", "stale", "is_synthetic")},
-        "forensic": {k: rec["forensic"][k] for k in ("score", "completeness")},
+        **{k: rec[k] for k in ("ticker", "name", "market", "stale", "is_synthetic")}, "sector": rec["sector_label"],
+        "forensic": {k: rec["forensic"][k] for k in ("score", "completeness", "limited")},
+        "trust": rec["trust"]["level"],
         "market_data": {"ok": md["ok"], "is_pump": md["is_pump"], "metrics": {k: md["metrics"].get(k) for k in ROW_METRICS} if md["ok"] else {},
                         "static": st and {k: st[k] for k in ("points", "weight", "cap")}},
         "kill_switches_fixed": [{"id": k["id"], "state": k["state"]} for k in rec["kill_switches_fixed"]],
-        "valuation": {"scenarios": sc and {"base": {"upside": sc["base"]["upside"]}}},
+        "valuation": {"fallback": rec["valuation"]["fallback"], "scenarios": sc and {"base": {"upside": sc["base"]["upside"]}}},
         "listed": rec["concentration_pct"] is not None, "period": rec["period"],
     })
 
 
 # --------------------------------------------------------------------------- memo
 
+def _num(x: float, spec: str) -> str:
+    """Format with Indonesian separators: 1.234,5"""
+    return format(x, spec).translate(str.maketrans(",.", ".,"))
+
+
 def _pct(x, n=0):
-    return "n/a" if x is None else f"{x:.{n}%}"
+    return "-" if x is None else _num(100 * x, f",.{n}f") + "%"
 
 
 def _score(x):
-    return "n/a" if x is None else f"{x:.0f}"
+    return "-" if x is None else f"{x:.0f}"
 
 
 def money(x, ccy):
     if x is None:
-        return "n/a"
-    sym = {"IDR": "Rp", "USD": "$"}.get(ccy, ccy + " ")
-    for lim, suf in ((1e12, "tn"), (1e9, "bn"), (1e6, "m")):
+        return "-"
+    sym = {"IDR": "Rp", "USD": "US$"}.get(ccy, ccy + " ")
+    for lim, suf in ((1e12, " triliun"), (1e9, " miliar"), (1e6, " juta")):
         if abs(x) >= lim:
-            return f"{sym}{x / lim:,.4g}{suf}"
-    return f"{sym}{x:,.0f}"
+            return f"{sym}{_num(x / lim, ',.4g')}{suf}"
+    return f"{sym}{_num(x, ',.0f' if abs(x) >= 10 else ',.2f')}"
 
 
 def memo(rec: dict, generated: str) -> str:
@@ -123,53 +190,52 @@ def memo(rec: dict, generated: str) -> str:
     m = rec["market_data"]["metrics"]
     out = [f"# {rec['ticker']}: {rec['name']}", ""]
     if rec["is_synthetic"]:
-        out += ["> **SYNTHETIC TEST DATA.** This company does not exist. Do not use for any decision.", ""]
-    line = f"**{RATING_LABEL[d['rating']]}** at a ticket of {money(d['ticket'], ccy)}. {d['tripped']} of 3 kill-switches tripped."
-    if d["overweight_blocked"]:
-        line += " Overweight is blocked by rule." + (" The scores alone would have allowed it." if d["capped"] else "")
-    out += [line, "", f"{rec['sector']}. Generated {generated}. Source: {L['source']}.", "", "## Scores", "",
-            "| Measure | Result |", "|---|---|",
-            f"| Forensic quality | {_score(rec['forensic']['score'])} / 100 |",
-            f"| Market and execution integrity | {_score(d['market_score'])} / 100 |",
-            f"| Composite | {_score(d['composite'])} / 100 |",
-            f"| Data completeness | {_pct(rec['forensic']['completeness'])} |",
-            "", "## Kill-switches", "", "| Switch | State | Reason |", "|---|---|---|"]
+        out += ["> **DATA UJI SINTETIS.** Perusahaan ini tidak ada. Jangan dipakai untuk keputusan apa pun.", ""]
+    line = f"**{RATING_LABEL[d['rating']]}** untuk nilai jual {money(d['ticket'], ccy)}. {d['tripped']} dari 3 sakelar menyala."
+    if d["capped"]:
+        line += " Skornya cukup untuk Menarik, tetapi ditahan karena " + ("dua sakelar atau lebih menyala." if d["overweight_blocked"] else "datanya terbatas.")
+    out += [line, "", f"{rec['sector_label']}. Dibuat {generated}. Sumber: {L['source']}. Angka: {L['latest_period'] or 'tidak ada'}.", "",
+            "## Skor", "", "| Ukuran | Hasil |", "|---|---|",
+            f"| Mutu laporan keuangan | {_score(rec['forensic']['score'])} / 100 |",
+            f"| Mudah diperdagangkan | {_score(d['market_score'])} / 100 |",
+            f"| Gabungan | {_score(d['composite'])} / 100 |",
+            f"| Keyakinan data | {rec['trust']['level'].capitalize()}. {rec['trust']['why']} |",
+            "", "## Sakelar bahaya", "", "| Sakelar | Status | Alasan |", "|---|---|---|"]
     for k in (*rec["kill_switches_fixed"], d["liquidity"]):
-        out.append(f"| {k['id']} | {STATE_LABEL[k['state']]} | {' '.join(k['reasons']) or 'No trigger met.'} |")
+        out.append(f"| {SWITCH_LABEL[k['id']]} | {STATE_LABEL[k['state']]} | {' '.join(k['reasons']) or 'Tidak ada pemicu.'} |")
     if rec["governance_warnings"]:
-        out += ["", "Governance warnings:", ""] + [f"- {w}" for w in rec["governance_warnings"]]
-    out += ["", "## Accounting tests", "", "| Test | Result | Finding |", "|---|---|---|"]
+        out += ["", "Catatan tata kelola:", ""] + [f"- {w}" for w in rec["governance_warnings"]]
+    out += ["", "## Uji laporan keuangan", "", "| Uji | Hasil | Temuan |", "|---|---|---|"]
     for c in rec["forensic"]["checks"]:
-        out.append(f"| {c['label']} | {c['status'].replace('_', ' ')} | {c['detail']} |")
-    out += ["", "## Liquidity", ""]
+        out.append(f"| {c['label']} | {CHECK_LABEL[c['status']]} | {c['detail']} |")
+    out += ["", "## Likuiditas", ""]
     if rec["market_data"]["ok"]:
-        out += [f"ADTV_20D is {money(m['adtv_20d'], ccy)}. Before the latest 20 days the median day traded {money(m['adtv_baseline'], ccy)}. "
-                f"Trend: {m['regime'] or 'history too short'}. Extension: {'n/a' if m['extension_atr'] is None else format(m['extension_atr'], '+.1f')} ATR.", "",
-                "| Ticket | Share of ADTV | Share of earlier ADTV | Days to exit | Est. cost | Liquidity switch |", "|---|---|---|---|---|---|"]
+        out += [f"Transaksi rata-rata 20 hari: {money(m['adtv_20d'], ccy)} sehari. Sebelumnya, median {money(m['adtv_baseline'], ccy)}.", "",
+                "| Nilai jual | Porsi transaksi sehari | Lama jual | Perkiraan biaya | Sakelar |", "|---|---|---|---|---|"]
         for t in rec["tickets"]:
-            days = "n/a" if t["days"] is None else f"{t['days']:.1f}"
-            state = "Slippage warning" if t["slippage_warning"] and t["liquidity"]["state"] == "clear" else STATE_LABEL[t["liquidity"]["state"]]
-            out.append(f"| {money(t['ticket'], ccy)} | {_pct(t['participation'], 1)} | {_pct(t['participation_stressed'], 1)} | {days} | {_pct(t['cost'], 2)} | {state} |")
+            days = "-" if t["days"] is None else "kurang dari sehari" if t["days"] < 1 else f"{_num(t['days'], ',.0f')} hari bursa"
+            state = "Harga bisa terdorong" if t["slippage_warning"] and t["liquidity"]["state"] == "clear" else STATE_LABEL[t["liquidity"]["state"]]
+            out.append(f"| {money(t['ticket'], ccy)} | {_pct(t['participation'], 1)} | {days} | {_pct(t['cost'], 2)} | {state} |")
         if rec["market_data"]["pump_signals"]:
-            out += ["", "Spike signals:", ""] + [f"- {s}" for s in rec["market_data"]["pump_signals"]]
+            out += ["", "Tanda lonjakan:", ""] + [f"- {s}" for s in rec["market_data"]["pump_signals"]]
     else:
         out.append(rec["market_data"]["reason"])
-    out += ["", "## Valuation range", ""]
+    out += ["", "## Kisaran nilai", ""]
     if v["scenarios"]:
-        out += [f"Method: {v['method']}. This is a rough range, not a forecast.", "",
-                "| Case | Value per share | Against price |", "|---|---|---|"]
-        out += [f"| {k.capitalize()} | {money(s['value'], ccy)} | {s['upside']:+.0%} |" for k, s in v["scenarios"].items()]
-        out += [""] + [f"- {k}: {(_pct(a, 1) if a < 1 else f'{a:g}x') if isinstance(a, float) else a}" for k, a in v["assumptions"].items()]
+        out += [f"Cara hitung: {v['method']}. Ini kisaran kasar, bukan target harga." + (" Cara cadangan tidak memengaruhi rating." if v["fallback"] else ""), "",
+                "| Skenario | Nilai per saham | Dibanding harga |", "|---|---|---|"]
+        out += [f"| {SKENARIO[k].capitalize()} | {money(s['value'], ccy)} | {'+' if s['upside'] > 0 else ''}{_pct(s['upside'])} |" for k, s in v["scenarios"].items()]
+        out += [""] + [f"- {k}: {(_pct(a, 1) if a < 1 and 'P/B' not in k else _num(a, 'g') + 'x') if isinstance(a, float) else a}" for k, a in v["assumptions"].items()]
         out += [f"- {n}" for n in v["notes"]]
     else:
-        out.append(f"No range: {v['reason']}")
-    out += ["", "## Data trail", ""]
-    out.append(f"- Latest period: {L['latest_period'] or 'none'}")
-    out.append(f"- Missing inputs: {', '.join(L['gaps']) or 'none'}")
+        out.append(f"Tidak dihitung: {v['reason']}")
+    out += ["", "## Asal data", ""]
+    out.append(f"- Data yang tidak ditemukan: {', '.join(L['gaps']) or 'tidak ada'}")
     out += [f"- {n}" for n in L["notes"]]
     for o in L["overrides"]:
-        out.append(f"- Override {o['period']} {o['field']}: {'none' if o['old'] is None else format(o['old'], ',.6g')} to {o['new']:,.6g}. {o['source']} ({o['reviewed_by']}, {o['reviewed_on']})")
-    out += ["", "Rule-based screen for research. Not investment advice.", ""]
+        show = (lambda x: _pct(x, 2)) if o["field"] in RATIO_FIELDS else (lambda x: _num(x, ",.6g"))
+        out.append(f"- {o['period']} {nama(o['field'])}: {'kosong' if o['old'] is None else show(o['old'])} menjadi {show(o['new'])}. {o['source']} ({o['reviewed_by']}, {o['reviewed_on']})")
+    out += ["", "Disusun otomatis dari aturan tetap. Bukan nasihat investasi.", ""]
     return "\n".join(out)
 
 
@@ -180,7 +246,7 @@ def _dump(path: Path, obj) -> None:
     path.write_text(json.dumps(obj, allow_nan=False, separators=(",", ":"), default=str), encoding="utf-8")
 
 
-CSV_COLUMNS = ["ticker", "name", "sector", "is_synthetic", "stale", "period", "cash_flow_period", "rating", "composite", "forensic_score", "market_score", "completeness",
+CSV_COLUMNS = ["ticker", "name", "sector", "is_synthetic", "stale", "period", "cash_flow_period", "tier", "trust", "rating", "composite", "forensic_score", "market_score", "completeness",
                "kill_switches", "ks_cash", "ks_governance", "ks_liquidity", "last_price", "currency", "adtv_20d", "ticket",
                "participation", "days", "cost", "bear", "base", "bull"]
 
@@ -196,7 +262,7 @@ def export(records: list[dict], failures: list[dict], markets: dict, thresholds:
     (tmp / "memos").mkdir()
     for r in records:
         _dump(tmp / "tickers" / f"{r['ticker']}.json", r)
-        (tmp / "memos" / f"{r['ticker']}.md").write_text(memo(r, now.strftime("%d %b %Y %H:%M UTC")), encoding="utf-8")
+        (tmp / "memos" / f"{r['ticker']}.md").write_text(memo(r, now.strftime("%Y-%m-%d %H:%M UTC")), encoding="utf-8")
     used = {r["market"] for r in records}
     _dump(tmp / "universe.json", {
         "generated_at": stamp, "is_synthetic": any(r["is_synthetic"] for r in records),
@@ -204,7 +270,7 @@ def export(records: list[dict], failures: list[dict], markets: dict, thresholds:
         "markets": {k: v for k, v in markets.items() if k in used},
         "fx_price_per_usd": {r["market"]: r["fx_price_per_usd"] for r in records if r["fx_price_per_usd"]},
         "session": max((r["market_data"]["metrics"].get("last_date") or "" for r in records), default=""),
-        "coverage": coverage or {"companies": len(records), "with_statements": sum(bool(r["forensic"]["series"]) for r in records)},
+        "coverage": coverage or {"companies": len(records), "with_statements": sum(bool(r["period"]) for r in records), "usable": sum(r["tier"] != "none" for r in records)},
         "rows": [_row(r) for r in records], "failures": failures,
     })
     with open(tmp / "universe.csv", "w", newline="", encoding="utf-8") as fh:
@@ -214,7 +280,7 @@ def export(records: list[dict], failures: list[dict], markets: dict, thresholds:
             d, s = r["default"], r["valuation"]["scenarios"] or {}
             w.writerow({
                 "ticker": r["ticker"], "name": r["name"], "sector": r["sector"], "is_synthetic": r["is_synthetic"], "stale": r["stale"],
-                "period": (r["period"] or {}).get("label"), "cash_flow_period": (r["period"] or {}).get("cash_label"),
+                "tier": r["tier"], "trust": r["trust"]["level"], "period": (r["period"] or {}).get("label"), "cash_flow_period": (r["period"] or {}).get("cash_label"),
                 "rating": d["rating"], "composite": d["composite"], "forensic_score": r["forensic"]["score"], "market_score": d["market_score"],
                 "completeness": r["forensic"]["completeness"], "kill_switches": d["tripped"],
                 "ks_cash": r["kill_switches_fixed"][0]["state"], "ks_governance": r["kill_switches_fixed"][1]["state"],

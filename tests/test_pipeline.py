@@ -8,7 +8,7 @@ import yaml
 
 from conftest import FIXTURES, ROOT
 from research.__main__ import demo, override_files, refresh, validate
-from research.connectors import DataUnavailable, NotOnYahoo, load_snapshot, save_company, save_prices
+from research.connectors import COMPANY_VERSION, DataUnavailable, NotOnYahoo, load_snapshot, save_company, save_prices
 from research.schema import CompanyFile
 from research.scoring import with_peer_multiples
 
@@ -25,7 +25,7 @@ def repo(tmp_path):
         rows.append({k: getattr(s, k) for k in ("ticker", "market", "name", "sector", "model")})
         save_prices(s.ticker, s.prices, tmp_path / "data/prices")
         save_company(CompanyFile(ticker=s.ticker, source="test", fetched_at=s.fetched_at, statement_currency=s.statement_currency,
-                                 shares_outstanding=s.shares_outstanding, statements=s.statements), tmp_path / "data/statements")
+                                 shares_outstanding=s.shares_outstanding, statements=s.statements, version=COMPANY_VERSION), tmp_path / "data/statements")
     (tmp_path / "data/prices/_fx.json").write_text('{"IDX": {"USD": 16000}}')
     (tmp_path / "config/universe.json").write_text(json.dumps({"tickers": rows}))
     return tmp_path
@@ -63,7 +63,7 @@ def test_company_without_any_data_is_still_listed(repo):
     assert refresh(repo, offline=True) == 0
     u = strict((repo / "docs/data/universe.json").read_text())
     row = next(r for r in u["rows"] if r["ticker"] == "SYN-GOOD")
-    assert len(u["rows"]) == 6 and not row["market_data"]["ok"] and u["coverage"] == {"companies": 6, "with_statements": 5}
+    assert len(u["rows"]) == 6 and not row["market_data"]["ok"] and u["coverage"] == {"companies": 6, "with_statements": 5, "usable": 1}
 
 
 class Live:
@@ -85,7 +85,7 @@ class Live:
             raise DataUnavailable("429")
         if e["ticker"] in self.unknown:
             raise NotOnYahoo(e["ticker"])
-        return CompanyFile(ticker=e["ticker"], source="new", fetched_at="2026-12-27T00:00:00+00:00", statement_currency="IDR")
+        return CompanyFile(ticker=e["ticker"], source="new", fetched_at="2026-12-27T00:00:00+00:00", statement_currency="IDR", version=COMPANY_VERSION)
 
 
 def test_statement_queue_missing_first_then_seeds(repo):

@@ -1,5 +1,7 @@
 # Forensic and Liquidity Terminal
 
+The site itself is in Indonesian, with a plain-language summary on every company page and a reading guide.
+
 Accounting-quality and liquidity screen for **every company on the Indonesia Stock Exchange** (945 at the last update). It lives entirely in this repository: GitHub Actions fetches free data and runs the tests, GitHub Pages shows the result. No server, no database, no paid API.
 
 Site: https://rgt88.github.io/forensic-liquidity-terminal/
@@ -27,7 +29,7 @@ Pull requests run the tests, override validation and a dry run. They cannot fetc
 ## How data arrives
 
 - **Prices**: all companies, every weekday at 17:43 WIB, in batches. Saved in the branch `prices`, which always holds one commit.
-- **Financial statements**: up to 40 minutes per run, about 900 companies. Missing ones first, then the oldest. Yahoo has none for roughly 290 small companies. Saved in `data/statements`, so a restated year shows up as a Git diff.
+- **Financial statements**: up to 40 minutes per run, about 900 companies. Missing ones first, then the oldest. Yahoo has no full statements for roughly 290 small companies, but it has a twelve-month summary for most of those (see *Tiers* below). Saved in `data/statements`, so a restated year shows up as a Git diff.
 - **An edit pushed to `main`** republishes in minutes from saved data, without calling Yahoo.
 
 The first version was filled from two sibling projects: prices from `rgt88/idx-lite`, annual figures for 126 large companies from `rgt88/nilai-wajar`. Both came from Yahoo. The full statements replace those imports first.
@@ -69,6 +71,16 @@ python -m http.server -d docs            # then open http://localhost:8000
 
 ## Rules
 
+**Tiers.** Every company gets the fullest treatment its data allows.
+
+| Tier | Data | Result |
+|---|---|---|
+| full | Statements for the latest twelve months | All tests. Every rating is possible |
+| basic | Only Yahoo's twelve-month summary, or too few inputs for the full test set | Three short tests (profit, cash, debt). Can be Neutral or Underweight, never Overweight |
+| none | No accounts, or accounts older than 230 days | Price and liquidity only, no rating |
+
+**Cross-check and trust.** Revenue, net income, operating cash flow and debt built from the statements are compared with Yahoo's own twelve-month summary. A gap above 25% lowers trust to low and blocks Overweight. The two sets come from the same provider, so agreement shows the arithmetic is right. It does not prove the filing is. Trust is high (complete, current, matching), medium (something is missing or could not be compared) or low.
+
 **Kill-switches.** Each is tripped, clear or *not assessed*. Not assessed never counts as clear.
 
 | Switch | Trips when |
@@ -83,7 +95,7 @@ The second liquidity rule goes beyond the original brief. A pump inflates the av
 
 A tripped switch is a reason to read the filing. It is not evidence of wrongdoing: land banking, project timing or a working-capital build can trip the cash switch honestly.
 
-**Forensic score, 0 to 100.** Missing inputs lower it. Below 50% found, there is no score and no rating.
+**Forensic score, 0 to 100.** Missing inputs lower it. Below 50% found, the company drops to the basic tier.
 
 | Corporate | | Bank | | Other financial | |
 |---|---|---|---|---|---|
@@ -107,6 +119,7 @@ Cash-flow tests are not used for banks, insurers, lenders and brokers, whose loa
 
 - Corporates: EV/EBITDA less net debt and minorities. Bear, base and bull are the 25th percentile, median and 75th percentile of the sector's companies that trade at least $50,000 a day. A sector with fewer than eight usable companies borrows the whole market's.
 - Banks and other financials: justified P/B with a 13.2% cost of equity and 6.5% long-term growth.
+- When neither works, the range uses the P/B quartiles of liquid companies in the sector. It is marked as rough and never affects the rating.
 - No range is shown when the formula has no meaning, for example when debt exceeds the value of the business.
 
 ## Add a filing or a governance flag
@@ -122,7 +135,7 @@ Details that matter:
 - For a 9M report use `"basis": "ytd", "months": 9`. The twelve-month figure needs this year's 9M, last year's 9M and last year's full year.
 - `npl_gross`, `car` and `ldr` are fractions: 2.7% is `0.027`.
 
-**Banks need `npl_gross` plus `car` or `ldr` to be rated**, because Yahoo has none of them. BBCA, BBRI, BBNI, BMRI and BRIS are filled in for September 2026. Their CAR and LDR come from press coverage and still need checking against the filings.
+**Banks need `npl_gross` plus `car` or `ldr` for the full test set**, because Yahoo has none of them. Without those a bank gets the basic tier. Fifteen banks have an override file. Most of the figures come from press coverage of the September 2026 results and still need checking against the filings. SUPA's NPL is from June, and BTPS has CAR only.
 
 Governance is "not assessed" for every company until someone writes a review.
 

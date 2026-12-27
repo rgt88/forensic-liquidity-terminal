@@ -1,0 +1,32 @@
+{
+  "ticker": "BBTN",
+  "statements": [
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "npl_gross": 0.029,
+        "car": 0.19
+      },
+      "source": "Katadata, 19 Nov 2026 https://katadata.co.id/finansial/bursa/6afee3f973cc7/laba-btn-melonjak-22-6-jadi-rp-2-82-triliun-kredit-nonperumahan-melesat-68",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": ""
+    },
+    {
+      "period_end": "2026-09-30",
+      "months": 9,
+      "basis": "ytd",
+      "currency": "IDR",
+      "values": {
+        "ldr": 0.979
+      },
+      "source": "Indonesia Business Post https://indonesiabusinesspost.com/7879/markets-and-finance/btn-s-profit-rises-22-6-as-lower-provisions-offset-weaker-net-interest-income",
+      "reviewed_by": "Claude, from press coverage. Not yet checked against the filing",
+      "reviewed_on": "2026-12-27",
+      "note": ""
+    }
+  ]
+}

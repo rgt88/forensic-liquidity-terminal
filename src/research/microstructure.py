@@ -116,7 +116,7 @@ def _r(x, n=4):
 def run_microstructure(bars: list[PriceBar], market: dict, cfg: dict, chart_days: int = 260) -> MarketResult:
     if len(bars) < 20:
         last = {"last_price": bars[-1].c, "last_date": bars[-1].d.isoformat(), "bars": len(bars)} if bars else {}
-        return MarketResult(False, f"Only {len(bars)} trading days. ADTV_20D needs 20.", metrics=last)
+        return MarketResult(False, f"Baru {len(bars)} hari perdagangan. Perlu minimal 20.", metrics=last)
     o, h, l, c, v = (np.array([getattr(b, k) for b in bars], dtype=float) for k in "ohlcv")  # noqa: E741
     value = c * v
     adtv20 = float(value[-20:].mean())
@@ -150,22 +150,22 @@ def run_microstructure(bars: list[PriceBar], market: dict, cfg: dict, chart_days
     ext_peak = max((abs((c[i] - e20[i]) / a[i]) for i in range(len(c) - 20, len(c)) if a[i] > 0 and np.isfinite(e20[i])), default=0)
     signals = []
     if ret60 is not None and ret60 >= p["return_60d"]:
-        signals.append(f"Price up {ret60:.0%} in 60 days")
+        signals.append(f"Harga naik {ret60:.0%} dalam 60 hari")
     if ratio is not None and ratio >= p["adtv_ratio"]:
-        signals.append(f"20-day traded value is {ratio:.1f}x its earlier level")
+        signals.append(f"Nilai transaksi 20 hari terakhir {ratio:.1f}x dari sebelumnya")
     elif baseline == 0 and adtv20 > 0:
-        signals.append("Hardly any trading before the latest 20 days")
+        signals.append("Hampir tidak ada transaksi sebelum 20 hari terakhir")
     if ext_peak >= p["extension_atr"] and ret60 is not None and ret60 > 0:
-        signals.append(f"Price stretched {ext_peak:.1f} ATR from its 20-day average")
+        signals.append(f"Harga sempat {ext_peak:.1f} ATR di atas rata-rata 20 harinya")
     if rvol_peak is not None and rvol_peak >= p["rvol"]:
-        signals.append(f"Volume spiked to {rvol_peak:.1f}x normal within 20 days")
+        signals.append(f"Volume sempat {rvol_peak:.1f}x dari normal dalam 20 hari")
 
     lo_i = max(0, len(bars) - 250)
     window = range(lo_i, len(bars))
     anchors = {
-        "52-week low": min(window, key=lambda i: l[i]),
-        "52-week high": max(window, key=lambda i: h[i]),
-        "Heaviest volume day": max(window, key=lambda i: v[i]),
+        "Terendah 52 minggu": min(window, key=lambda i: l[i]),
+        "Tertinggi 52 minggu": max(window, key=lambda i: h[i]),
+        "Hari volume terbesar": max(window, key=lambda i: v[i]),
     }
     start = max(0, len(bars) - chart_days)
     avwap = {}
@@ -211,5 +211,6 @@ def ticket_impact(ticket: float, m: dict, cfg: dict) -> dict:
         "participation": part,
         "participation_stressed": ticket / stressed if stressed else None,
         "days": part / cfg["max_daily_participation"],
-        "cost": None if sigma is None else m["tick_pct"] / 2 + cfg["impact_coefficient"] * sigma * part ** 0.5,
+        "cost": None if sigma is None or part > 2 else  # beyond two days of trading the rule says nothing
+         m["tick_pct"] / 2 + cfg["impact_coefficient"] * sigma * part ** 0.5,
     }
