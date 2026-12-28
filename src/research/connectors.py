@@ -288,6 +288,20 @@ def save_prices(ticker: str, bars: list[PriceBar], folder: Path) -> None:
     (folder / f"{ticker}.json").write_text(json.dumps(rows, separators=(",", ":"), allow_nan=False))
 
 
+def keep_recent(fetched: list[PriceBar], saved: list[PriceBar], days: int = 10) -> list[PriceBar]:
+    """Yahoo sometimes drops its newest daily bar for some hours overnight. Put back the recent days it lost.
+    A saved bar is only trusted if both sets agree on a shared recent close, so a split still starts clean."""
+    if not fetched or not saved:
+        return fetched
+    have = {b.d: b for b in fetched}
+    recent = [b for b in saved if (saved[-1].d - b.d).days <= days]
+    lost = [b for b in recent if b.d not in have]
+    shared = [b for b in saved[-30:] if b.d in have]
+    if not lost or not shared or abs(have[shared[-1].d].c / shared[-1].c - 1) > 0.01:
+        return fetched
+    return sorted([*fetched, *lost], key=lambda b: b.d)
+
+
 def load_prices(ticker: str, folder: Path) -> list[PriceBar]:
     p = folder / f"{ticker}.json"
     return [PriceBar(**dict(zip("dohlcv", r))) for r in read_json(p)] if p.exists() else []

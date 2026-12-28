@@ -176,3 +176,14 @@ def test_ratio_only_override_needs_no_statements(tmp_path):
         {**review, "period_end": "2026-09-30", "months": 9, "basis": "ytd", "currency": "IDR", "values": {"npl_gross": 0.02}}]}))
     base.statement_currency = "UNKNOWN"
     assert c.apply_override(base, tmp_path).statements[-1].get("npl_gross") == 0.02
+
+
+def test_a_day_yahoo_drops_overnight_is_kept_but_not_across_a_split():
+    from research.connectors import keep_recent
+    from research.schema import PriceBar
+    bar = lambda d, c: PriceBar(d=d, o=c, h=c, l=c, c=c, v=10)  # noqa: E731
+    saved = [bar("2026-12-22", 236), bar("2026-12-23", 234), bar("2026-12-28", 228)]
+    assert [b.c for b in keep_recent(saved[:2], saved)] == [236, 234, 228]
+    assert keep_recent([*saved, bar("2026-12-29", 230)], saved)[-1].c == 230
+    split = [bar("2026-12-22", 47.2), bar("2026-12-23", 46.8)]
+    assert keep_recent(split, saved) == split

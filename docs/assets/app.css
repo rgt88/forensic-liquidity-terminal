@@ -70,7 +70,7 @@ thead button{all:unset;cursor:pointer}thead button:hover{color:var(--ink)}thead 
 .tag{font-size:13px;color:var(--ink2);font-weight:400;display:block}
 .meter{width:150px}
 .meter .bar{position:relative;height:9px;background:var(--mute2);margin-bottom:3px}
-.meter .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--ink)}
+.meter .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--accent)}
 .meter .bar i.warn{background:var(--warn-fill)}.meter .bar i.over{background:var(--trip-fill)}
 .meter .bar b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink2);box-shadow:0 0 0 1px var(--surface)}
 .empty{padding:36px 20px;color:var(--ink2)}
@@ -100,7 +100,7 @@ thead button{all:unset;cursor:pointer}thead button:hover{color:var(--ink)}thead 
 .verdict>div{padding:18px 20px}.verdict>div+div{border-left:1px solid var(--line)}
 .verdict .rating{font-size:25px;font-stretch:90%}
 .scores{display:grid;grid-template-columns:auto 1fr auto;gap:7px 12px;align-items:center;margin-top:14px}
-.scores .track{height:8px;background:var(--mute2)}.scores .track i{display:block;height:100%;background:var(--ink)}
+.scores .track{height:8px;background:var(--mute2)}.scores .track i{display:block;height:100%;background:var(--accent)}
 section{margin-bottom:28px}section h2{margin-bottom:10px}
 .body{padding:16px 20px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}

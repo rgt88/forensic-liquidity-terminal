@@ -28,7 +28,7 @@ Pull requests run the tests, override validation and a dry run. They cannot fetc
 
 ## How data arrives
 
-- **Prices**: all companies, every weekday at 17:43 WIB, in batches. Saved in the branch `prices`, which always holds one commit.
+- **Prices**: all companies, every weekday at 17:43 WIB, in batches. GitHub can start a scheduled run late or drop it, so there are backups at 19:17, 21:38 and 05:52. Saved in the branch `prices`, which always holds one commit.
 - **Financial statements**: up to 40 minutes per run, about 900 companies. Missing ones first, then the oldest. Yahoo has no full statements for roughly 290 small companies, but it has a twelve-month summary for most of those (see *Tiers* below). Saved in `data/statements`, so a restated year shows up as a Git diff.
 - **An edit pushed to `main`** republishes in minutes from saved data, without calling Yahoo.
 

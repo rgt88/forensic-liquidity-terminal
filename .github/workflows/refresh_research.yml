@@ -2,7 +2,12 @@ name: Refresh research
 
 on:
   schedule:
+    # GitHub starts these late when it is busy, and sometimes drops one. The later times cover for the first.
+    # A repeat run is short: prices again, and only the statements that the earlier run did not reach.
     - cron: "43 10 * * 1-5" # 17:43 WIB, after the IDX close
+    - cron: "17 12 * * 1-5" # 19:17 WIB
+    - cron: "38 14 * * 1-5" # 21:38 WIB
+    - cron: "52 22 * * 1-5" # 05:52 WIB the next morning
   workflow_dispatch:
     inputs:
       budget:

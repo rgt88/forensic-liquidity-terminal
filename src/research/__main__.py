@@ -11,7 +11,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from .connectors import (
-    COMPANY_VERSION, DataUnavailable, NotOnYahoo, YahooConnector, apply_override, build_snapshot, load_company, load_override, load_price_csv, load_prices,
+    COMPANY_VERSION, DataUnavailable, NotOnYahoo, YahooConnector, apply_override, build_snapshot, keep_recent, load_company, load_override, load_price_csv, load_prices,
     load_snapshot, read_json, save_company, save_prices,
 )
 from .exporter import analyse, export
@@ -126,7 +126,7 @@ def refresh(root: Path = ROOT, offline: bool = False, budget_min: float = 40, on
         fresh = live.prices(universe)
         status["prices_ok"] = len(fresh)
         for t, bars in fresh.items():
-            save_prices(t, bars, prices_dir)
+            save_prices(t, keep_recent(bars, load_prices(t, prices_dir)), prices_dir)
 
     bars = {}
     for e in universe:
