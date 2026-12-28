@@ -1,7 +1,7 @@
 {
  "ticker": "KKGI",
  "source": "yfinance:KKGI.JK",
- "fetched_at": "2026-12-27T15:57:34+00:00",
+ "fetched_at": "2026-12-28T21:26:15+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

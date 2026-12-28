@@ -1,7 +1,7 @@
 {
  "ticker": "DEWA",
  "source": "yfinance:DEWA.JK",
- "fetched_at": "2026-12-27T15:49:04+00:00",
+ "fetched_at": "2026-12-28T21:18:49+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

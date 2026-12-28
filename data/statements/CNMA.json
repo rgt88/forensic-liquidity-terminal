@@ -1,7 +1,7 @@
 {
  "ticker": "CNMA",
  "source": "yfinance:CNMA.JK",
- "fetched_at": "2026-12-27T15:57:10+00:00",
+ "fetched_at": "2026-12-28T21:25:54+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

@@ -1,7 +1,7 @@
 {
  "ticker": "BATA",
  "source": "yfinance:BATA.JK",
- "fetched_at": "2026-12-27T16:15:39+00:00",
+ "fetched_at": "2026-12-28T21:42:02+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

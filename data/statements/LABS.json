@@ -1,7 +1,7 @@
 {
  "ticker": "LABS",
  "source": "yfinance:LABS.JK",
- "fetched_at": "2026-12-27T15:43:17+00:00",
+ "fetched_at": "2026-12-28T21:14:50+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

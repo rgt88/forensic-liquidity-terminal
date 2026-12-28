@@ -1,7 +1,7 @@
 {
  "ticker": "DEAL",
  "source": "yfinance:DEAL.JK",
- "fetched_at": "2026-12-27T16:16:04+00:00",
+ "fetched_at": "2026-12-28T21:42:18+00:00",
  "version": 2,
  "statement_currency": "IDR",
  "shares_outstanding": 1146170959.0,

@@ -1,7 +1,7 @@
 {
  "ticker": "ARTI",
  "source": "yfinance:ARTI.JK",
- "fetched_at": "2026-12-27T16:15:36+00:00",
+ "fetched_at": "2026-12-28T21:42:00+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-06-30",

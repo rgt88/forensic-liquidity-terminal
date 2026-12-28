@@ -1,7 +1,7 @@
 {
  "ticker": "TINS",
  "source": "yfinance:TINS.JK",
- "fetched_at": "2026-12-27T15:49:27+00:00",
+ "fetched_at": "2026-12-28T21:19:10+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

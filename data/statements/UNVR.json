@@ -1,7 +1,7 @@
 {
  "ticker": "UNVR",
  "source": "yfinance:UNVR.JK",
- "fetched_at": "2026-12-27T15:50:43+00:00",
+ "fetched_at": "2026-12-28T21:20:16+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

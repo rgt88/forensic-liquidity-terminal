@@ -1,7 +1,7 @@
 {
  "ticker": "EMDE",
  "source": "yfinance:EMDE.JK",
- "fetched_at": "2026-12-27T16:09:17+00:00",
+ "fetched_at": "2026-12-28T21:36:27+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

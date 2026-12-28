@@ -1,7 +1,7 @@
 {
  "ticker": "SRSN",
  "source": "yfinance:SRSN.JK",
- "fetched_at": "2026-12-27T15:55:12+00:00",
+ "fetched_at": "2026-12-28T21:24:11+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

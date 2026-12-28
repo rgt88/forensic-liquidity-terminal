@@ -1,7 +1,7 @@
 {
  "ticker": "INDS",
  "source": "yfinance:INDS.JK",
- "fetched_at": "2026-12-27T16:07:57+00:00",
+ "fetched_at": "2026-12-28T21:35:16+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-06-30",

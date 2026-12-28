@@ -1,7 +1,7 @@
 {
  "ticker": "DOID",
  "source": "yfinance:DOID.JK",
- "fetched_at": "2026-12-27T15:51:40+00:00",
+ "fetched_at": "2026-12-28T21:21:04+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

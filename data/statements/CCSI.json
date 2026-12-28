@@ -1,7 +1,7 @@
 {
  "ticker": "CCSI",
  "source": "yfinance:CCSI.JK",
- "fetched_at": "2026-12-27T15:41:00+00:00",
+ "fetched_at": "2026-12-28T21:12:57+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

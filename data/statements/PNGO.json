@@ -1,7 +1,7 @@
 {
  "ticker": "PNGO",
  "source": "yfinance:PNGO.JK",
- "fetched_at": "2026-12-27T16:13:46+00:00",
+ "fetched_at": "2026-12-28T21:40:23+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

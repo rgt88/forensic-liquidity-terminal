@@ -1,7 +1,7 @@
 {
  "ticker": "IPTV",
  "source": "yfinance:IPTV.JK",
- "fetched_at": "2026-12-27T16:05:45+00:00",
+ "fetched_at": "2026-12-28T21:33:29+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",
