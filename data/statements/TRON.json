@@ -1,7 +1,7 @@
 {
  "ticker": "TRON",
  "source": "yfinance:TRON.JK",
- "fetched_at": "2026-12-27T15:37:18+00:00",
+ "fetched_at": "2026-12-28T13:19:16+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",
@@ -15,7 +15,7 @@
   "current_ratio": 3.685
  },
  "statement_currency": "IDR",
- "shares_outstanding": 2951328448.0,
+ "shares_outstanding": 2950000000.0,
  "notes": [
   "Laporan lengkap tidak ada di Yahoo. Yang dipakai adalah ringkasan 12 bulannya."
  ],

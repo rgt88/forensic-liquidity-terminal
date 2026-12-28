@@ -1,7 +1,7 @@
 {
  "ticker": "DGNS",
  "source": "yfinance:DGNS.JK",
- "fetched_at": "2026-12-27T15:37:13+00:00",
+ "fetched_at": "2026-12-28T13:19:12+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

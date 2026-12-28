@@ -1,7 +1,7 @@
 {
  "ticker": "LABA",
  "source": "yfinance:LABA.JK",
- "fetched_at": "2026-12-27T15:37:31+00:00",
+ "fetched_at": "2026-12-28T13:19:25+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-06-30",
