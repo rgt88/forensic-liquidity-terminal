@@ -1,7 +1,7 @@
 {
  "ticker": "FOOD",
  "source": "yfinance:FOOD.JK",
- "fetched_at": "2026-12-28T21:17:37+00:00",
+ "fetched_at": "2026-12-29T20:05:32+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

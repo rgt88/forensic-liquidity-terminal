@@ -1,7 +1,7 @@
 {
  "ticker": "WINE",
  "source": "yfinance:WINE.JK",
- "fetched_at": "2026-12-28T21:36:17+00:00",
+ "fetched_at": "2026-12-29T20:24:29+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

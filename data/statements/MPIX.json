@@ -1,7 +1,7 @@
 {
  "ticker": "MPIX",
  "source": "yfinance:MPIX.JK",
- "fetched_at": "2026-12-28T21:11:20+00:00",
+ "fetched_at": "2026-12-29T19:59:11+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

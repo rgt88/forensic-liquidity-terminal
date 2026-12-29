@@ -1,7 +1,7 @@
 {
  "ticker": "PTRO",
  "source": "yfinance:PTRO.JK",
- "fetched_at": "2026-12-28T21:19:16+00:00",
+ "fetched_at": "2026-12-29T20:07:14+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",
@@ -11,7 +11,7 @@
   "cfo": 163976000.0,
   "cash": 336470016.0,
   "total_debt": 827702976.0,
-  "book_value_per_share": 0.027,
+  "book_value_per_share": 0.045,
   "current_ratio": 1.919
  },
  "statement_currency": "USD",

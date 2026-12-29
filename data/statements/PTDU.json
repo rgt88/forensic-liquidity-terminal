@@ -1,7 +1,7 @@
 {
  "ticker": "PTDU",
  "source": "yfinance:PTDU.JK",
- "fetched_at": "2026-12-28T21:18:16+00:00",
+ "fetched_at": "2026-12-29T20:06:10+00:00",
  "version": 2,
  "summary": {
   "period_end": "2025-09-30",

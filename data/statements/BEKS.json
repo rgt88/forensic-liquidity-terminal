@@ -1,15 +1,15 @@
 {
  "ticker": "BEKS",
  "source": "yfinance:BEKS.JK",
- "fetched_at": "2026-12-28T21:26:13+00:00",
+ "fetched_at": "2026-12-29T20:14:19+00:00",
  "version": 2,
  "summary": {
-  "period_end": "2026-06-30",
-  "revenue": 412127985664.0,
-  "net_income_parent": 67584000000.0,
-  "cfo": -2141402038272.0,
-  "cash": 765716987904.0,
-  "total_debt": 94844002304.0,
+  "period_end": "2026-09-30",
+  "revenue": 456877998080.0,
+  "net_income_parent": 77887995904.0,
+  "cfo": -1072734994432.0,
+  "cash": 534044999680.0,
+  "total_debt": 1159682981888.0,
   "book_value_per_share": 36.806
  },
  "statement_currency": "IDR",

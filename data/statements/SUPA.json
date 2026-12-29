@@ -1,7 +1,7 @@
 {
  "ticker": "SUPA",
  "source": "yfinance:SUPA.JK",
- "fetched_at": "2026-12-28T21:23:42+00:00",
+ "fetched_at": "2026-12-29T20:11:45+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

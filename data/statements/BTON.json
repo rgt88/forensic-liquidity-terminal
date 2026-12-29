@@ -1,7 +1,7 @@
 {
  "ticker": "BTON",
  "source": "yfinance:BTON.JK",
- "fetched_at": "2026-12-28T21:17:12+00:00",
+ "fetched_at": "2026-12-29T20:05:06+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

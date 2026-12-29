@@ -1,7 +1,7 @@
 {
  "ticker": "BANK",
  "source": "yfinance:BANK.JK",
- "fetched_at": "2026-12-28T21:31:11+00:00",
+ "fetched_at": "2026-12-29T20:19:17+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

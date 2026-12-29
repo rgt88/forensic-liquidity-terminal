@@ -1,7 +1,7 @@
 {
  "ticker": "MDIA",
  "source": "yfinance:MDIA.JK",
- "fetched_at": "2026-12-28T21:23:49+00:00",
+ "fetched_at": "2026-12-29T20:11:51+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-06-30",

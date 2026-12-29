@@ -1,7 +1,7 @@
 {
  "ticker": "BLTA",
  "source": "yfinance:BLTA.JK",
- "fetched_at": "2026-12-28T21:30:33+00:00",
+ "fetched_at": "2026-12-29T20:18:41+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

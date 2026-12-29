@@ -1,7 +1,7 @@
 {
  "ticker": "PKPK",
  "source": "yfinance:PKPK.JK",
- "fetched_at": "2026-12-28T21:22:00+00:00",
+ "fetched_at": "2026-12-29T20:10:01+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",
@@ -15,7 +15,7 @@
   "current_ratio": 0.504
  },
  "statement_currency": "IDR",
- "shares_outstanding": 1200000000.0,
+ "shares_outstanding": 12000000000.0,
  "statements": [
   {"audited": false, "basis": "annual", "lineage": {"interest_expense": "yahoo:InterestExpense", "short_term_debt": "yahoo:CurrentDebt", "total_debt": "yahoo:TotalDebt"}, "months": 12, "period_end": "2021-12-31", "values": {"interest_expense": 10301000.0, "short_term_debt": 0.0, "total_debt": 0.0}},
   {"audited": false, "basis": "annual", "lineage": {"capex": "yahoo:CapitalExpenditure", "cash": "yahoo:CashAndCashEquivalents", "cfi": "yahoo:InvestingCashFlow", "cfi_core": "yahoo:InvestingCashFlow (securities trades not separable)", "cfo": "yahoo:CashFlowsfromusedinOperatingActivitiesDirect", "cost_of_revenue": "yahoo:CostOfRevenue", "ebit": "yahoo:EBIT", "ebitda": "yahoo:NormalizedEBITDA", "equity_parent": "yahoo:CommonStockEquity", "interest_expense": "yahoo:InterestExpense", "inventory": "yahoo:Inventory", "minority_interest": "yahoo:MinorityInterest", "net_income": "yahoo:NetIncomeIncludingNoncontrollingInterests", "net_income_parent": "yahoo:NetIncomeCommonStockholders", "payables": "yahoo:AccountsPayable", "receivables": "yahoo:AccountsReceivable", "revenue": "yahoo:TotalRevenue", "shares_outstanding": "yahoo:OrdinarySharesNumber", "total_assets": "yahoo:TotalAssets"}, "months": 12, "period_end": "2022-12-31", "values": {"capex": -271116000.0, "cash": 3332589000.0, "cfi": -271116000.0, "cfi_core": -271116000.0, "cfo": -4185270000.0, "cost_of_revenue": 25290006000.0, "ebit": -12057125000.0, "ebitda": -10873904000.0, "equity_parent": 122943435000.0, "interest_expense": 0.0, "inventory": 0.0, "minority_interest": 0.0, "net_income": -29411413000.0, "net_income_parent": -29411413000.0, "payables": 4801463000.0, "receivables": 21356596000.0, "revenue": 26565778000.0, "shares_outstanding": 600000000.0, "total_assets": 217145220000.0}},

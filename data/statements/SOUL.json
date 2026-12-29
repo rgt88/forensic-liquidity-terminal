@@ -1,7 +1,7 @@
 {
  "ticker": "SOUL",
  "source": "yfinance:SOUL.JK",
- "fetched_at": "2026-12-28T21:18:22+00:00",
+ "fetched_at": "2026-12-29T20:06:17+00:00",
  "version": 2,
  "summary": {
   "period_end": "2025-06-30",

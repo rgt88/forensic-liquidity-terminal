@@ -1,7 +1,7 @@
 {
  "ticker": "DGIK",
  "source": "yfinance:DGIK.JK",
- "fetched_at": "2026-12-28T21:26:58+00:00",
+ "fetched_at": "2026-12-29T20:15:06+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-06-30",

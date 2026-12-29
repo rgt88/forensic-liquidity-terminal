@@ -1,7 +1,7 @@
 {
  "ticker": "MAPA",
  "source": "yfinance:MAPA.JK",
- "fetched_at": "2026-12-28T21:22:19+00:00",
+ "fetched_at": "2026-12-29T20:10:20+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",
