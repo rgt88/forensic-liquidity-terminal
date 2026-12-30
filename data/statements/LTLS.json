@@ -1,7 +1,7 @@
 {
  "ticker": "LTLS",
  "source": "yfinance:LTLS.JK",
- "fetched_at": "2026-12-29T20:24:15+00:00",
+ "fetched_at": "2026-12-30T18:30:53+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

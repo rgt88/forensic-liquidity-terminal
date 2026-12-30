@@ -1,7 +1,7 @@
 {
  "ticker": "NCKL",
  "source": "yfinance:NCKL.JK",
- "fetched_at": "2026-12-29T20:08:57+00:00",
+ "fetched_at": "2026-12-30T18:15:26+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

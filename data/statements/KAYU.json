@@ -1,7 +1,7 @@
 {
  "ticker": "KAYU",
  "source": "yfinance:KAYU.JK",
- "fetched_at": "2026-12-29T20:05:50+00:00",
+ "fetched_at": "2026-12-30T18:12:19+00:00",
  "version": 2,
  "statement_currency": "IDR",
  "shares_outstanding": 665000000.0,

@@ -1,18 +1,18 @@
 {
  "ticker": "JMAS",
  "source": "yfinance:JMAS.JK",
- "fetched_at": "2026-12-29T20:05:48+00:00",
+ "fetched_at": "2026-12-30T18:12:17+00:00",
  "version": 2,
  "summary": {
-  "period_end": "2026-06-30",
-  "revenue": 65883070464.0,
-  "net_income_parent": -3585640960.0,
-  "ebitda": -3735382016.0,
-  "cfo": 3910318080.0,
-  "cash": 21388683264.0,
+  "period_end": "2026-09-30",
+  "revenue": 70507454464.0,
+  "net_income_parent": -4225306624.0,
+  "ebitda": -4594596864.0,
+  "cfo": 664082368.0,
+  "cash": 7107022848.0,
   "total_debt": 0.0,
-  "book_value_per_share": 121.377,
-  "current_ratio": 1.591
+  "book_value_per_share": 121.686,
+  "current_ratio": 1.622
  },
  "statement_currency": "IDR",
  "shares_outstanding": 1000000000.0,

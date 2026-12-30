@@ -1,7 +1,7 @@
 {
  "ticker": "FISH",
  "source": "yfinance:FISH.JK",
- "fetched_at": "2026-12-29T20:25:27+00:00",
+ "fetched_at": "2026-12-30T18:32:05+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

@@ -1,7 +1,7 @@
 {
  "ticker": "MYOR",
  "source": "yfinance:MYOR.JK",
- "fetched_at": "2026-12-29T20:10:58+00:00",
+ "fetched_at": "2026-12-30T18:17:27+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

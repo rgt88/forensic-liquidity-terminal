@@ -1,7 +1,7 @@
 {
  "ticker": "AMFG",
  "source": "yfinance:AMFG.JK",
- "fetched_at": "2026-12-29T20:29:46+00:00",
+ "fetched_at": "2026-12-30T18:36:25+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

@@ -1,7 +1,7 @@
 {
  "ticker": "BAIK",
  "source": "yfinance:BAIK.JK",
- "fetched_at": "2026-12-29T19:58:14+00:00",
+ "fetched_at": "2026-12-30T18:04:33+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",
