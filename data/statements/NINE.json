@@ -1,7 +1,7 @@
 {
  "ticker": "NINE",
  "source": "yfinance:NINE.JK",
- "fetched_at": "2026-12-30T18:07:29+00:00",
+ "fetched_at": "2026-12-31T18:15:59+00:00",
  "version": 2,
  "summary": {
   "period_end": "2025-12-31",

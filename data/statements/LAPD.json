@@ -1,7 +1,7 @@
 {
  "ticker": "LAPD",
  "source": "yfinance:LAPD.JK",
- "fetched_at": "2026-12-30T18:30:25+00:00",
+ "fetched_at": "2026-12-31T18:38:24+00:00",
  "version": 2,
  "statement_currency": "IDR",
  "shares_outstanding": 3966350139.0,

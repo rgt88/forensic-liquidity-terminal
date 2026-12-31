@@ -1,7 +1,7 @@
 {
  "ticker": "VAST",
  "source": "yfinance:VAST.JK",
- "fetched_at": "2026-12-30T18:05:58+00:00",
+ "fetched_at": "2026-12-31T18:14:28+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",
@@ -11,7 +11,7 @@
   "cfo": 35366002688.0,
   "cash": 24189925376.0,
   "total_debt": 52545843200.0,
-  "book_value_per_share": 134.143,
+  "book_value_per_share": 132.429,
   "current_ratio": 0.801
  },
  "statement_currency": "IDR",

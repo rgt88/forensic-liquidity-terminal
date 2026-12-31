@@ -1,7 +1,7 @@
 {
  "ticker": "MGLV",
  "source": "yfinance:MGLV.JK",
- "fetched_at": "2026-12-30T18:18:51+00:00",
+ "fetched_at": "2026-12-31T18:27:07+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-06-30",

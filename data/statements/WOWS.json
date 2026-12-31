@@ -1,7 +1,7 @@
 {
  "ticker": "WOWS",
  "source": "yfinance:WOWS.JK",
- "fetched_at": "2026-12-30T18:08:25+00:00",
+ "fetched_at": "2026-12-31T18:16:53+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

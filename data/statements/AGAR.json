@@ -1,7 +1,7 @@
 {
  "ticker": "AGAR",
  "source": "yfinance:AGAR.JK",
- "fetched_at": "2026-12-30T18:08:23+00:00",
+ "fetched_at": "2026-12-31T18:16:51+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

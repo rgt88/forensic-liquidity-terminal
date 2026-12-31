@@ -1,7 +1,7 @@
 {
  "ticker": "VRNA",
  "source": "yfinance:VRNA.JK",
- "fetched_at": "2026-12-30T18:09:12+00:00",
+ "fetched_at": "2026-12-31T18:17:38+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

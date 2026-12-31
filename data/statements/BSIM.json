@@ -1,7 +1,7 @@
 {
  "ticker": "BSIM",
  "source": "yfinance:BSIM.JK",
- "fetched_at": "2026-12-30T18:34:34+00:00",
+ "fetched_at": "2026-12-31T18:42:23+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-06-30",

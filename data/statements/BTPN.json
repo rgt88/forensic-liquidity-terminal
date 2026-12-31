@@ -1,7 +1,7 @@
 {
  "ticker": "BTPN",
  "source": "yfinance:BTPN.JK",
- "fetched_at": "2026-12-30T18:37:11+00:00",
+ "fetched_at": "2026-12-31T18:45:01+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

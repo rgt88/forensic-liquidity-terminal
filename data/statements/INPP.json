@@ -1,7 +1,7 @@
 {
  "ticker": "INPP",
  "source": "yfinance:INPP.JK",
- "fetched_at": "2026-12-30T18:31:26+00:00",
+ "fetched_at": "2026-12-31T18:39:22+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

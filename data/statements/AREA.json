@@ -1,7 +1,7 @@
 {
  "ticker": "AREA",
  "source": "yfinance:AREA.JK",
- "fetched_at": "2026-12-30T18:04:26+00:00",
+ "fetched_at": "2026-12-31T18:12:58+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

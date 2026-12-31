@@ -1,7 +1,7 @@
 {
  "ticker": "MSIE",
  "source": "yfinance:MSIE.JK",
- "fetched_at": "2026-12-30T18:06:40+00:00",
+ "fetched_at": "2026-12-31T18:15:10+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

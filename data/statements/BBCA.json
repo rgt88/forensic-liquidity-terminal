@@ -1,7 +1,7 @@
 {
  "ticker": "BBCA",
  "source": "yfinance:BBCA.JK",
- "fetched_at": "2026-12-30T18:12:56+00:00",
+ "fetched_at": "2026-12-31T18:21:18+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",
@@ -13,7 +13,7 @@
   "book_value_per_share": 2307.191
  },
  "statement_currency": "IDR",
- "shares_outstanding": 122876240600.0,
+ "shares_outstanding": 122841751300.0,
  "statements": [
   {"audited": false, "basis": "annual", "lineage": {"capex": "yahoo:CapitalExpenditure", "cash": "yahoo:CashAndCashEquivalents", "cfi": "yahoo:InvestingCashFlow", "cfi_core": "derived: InvestingCashFlow - NetInvestmentPurchaseAndSale", "cfo": "yahoo:OperatingCashFlow", "equity_parent": "yahoo:CommonStockEquity", "interest_expense": "yahoo:InterestExpense", "minority_interest": "yahoo:MinorityInterest", "net_income": "yahoo:NetIncomeIncludingNoncontrollingInterests", "net_income_parent": "yahoo:NetIncomeCommonStockholders", "net_loans": "yahoo:NetLoan", "payables": "yahoo:AccountsPayable", "receivables": "yahoo:Receivables", "revenue": "yahoo:OperatingRevenue", "shares_outstanding": "yahoo:OrdinarySharesNumber", "total_assets": "yahoo:TotalAssets", "total_debt": "yahoo:TotalDebt"}, "months": 12, "period_end": "2022-12-31", "values": {"capex": -3355006000000.0, "cash": 161598872000000.0, "cfi": -32382986000000.0, "cfi_core": -3303156000000.0, "cfo": 33779263000000.0, "equity_parent": 221018606000000.0, "interest_expense": 6012580000000.0, "minority_interest": 163049000000.0, "net_income": 40755572000000.0, "net_income_parent": 40735722000000.0, "net_loans": 676299161000000.0, "payables": 3004360000000.0, "receivables": 16270148000000.0, "revenue": 89523508000000.0, "shares_outstanding": 123275050000.0, "total_assets": 1314731674000000.0, "total_debt": 2105543000000.0}},
   {"audited": false, "basis": "annual", "lineage": {"capex": "yahoo:CapitalExpenditure", "cash": "yahoo:CashAndCashEquivalents", "cfi": "yahoo:InvestingCashFlow", "cfi_core": "derived: InvestingCashFlow - NetInvestmentPurchaseAndSale", "cfo": "yahoo:OperatingCashFlow", "equity_parent": "yahoo:CommonStockEquity", "interest_expense": "yahoo:InterestExpense", "minority_interest": "yahoo:MinorityInterest", "net_income": "yahoo:NetIncomeIncludingNoncontrollingInterests", "net_income_parent": "yahoo:NetIncomeCommonStockholders", "net_loans": "yahoo:NetLoan", "payables": "yahoo:AccountsPayable", "receivables": "yahoo:Receivables", "revenue": "yahoo:OperatingRevenue", "shares_outstanding": "yahoo:OrdinarySharesNumber", "total_assets": "yahoo:TotalAssets", "total_debt": "yahoo:TotalDebt"}, "months": 12, "period_end": "2023-12-31", "values": {"capex": -5099348000000.0, "cash": 127933638000000.0, "cfi": -69745058000000.0, "cfi_core": -5042734000000.0, "cfo": 58063775000000.0, "equity_parent": 242356256000000.0, "interest_expense": 9731953000000.0, "minority_interest": 181337000000.0, "net_income": 48658095000000.0, "net_income_parent": 48639122000000.0, "net_loans": 776191907000000.0, "payables": 6377929000000.0, "receivables": 24603739000000.0, "revenue": 100485975000000.0, "shares_outstanding": 123275050000.0, "total_assets": 1408107010000000.0, "total_debt": 2366393000000.0}},
