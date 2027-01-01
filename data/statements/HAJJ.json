@@ -1,7 +1,7 @@
 {
  "ticker": "HAJJ",
  "source": "yfinance:HAJJ.JK",
- "fetched_at": "2026-12-31T18:16:06+00:00",
+ "fetched_at": "2027-01-01T18:38:09+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

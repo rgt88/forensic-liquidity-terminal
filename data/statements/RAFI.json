@@ -1,7 +1,7 @@
 {
  "ticker": "RAFI",
  "source": "yfinance:RAFI.JK",
- "fetched_at": "2026-12-31T18:21:07+00:00",
+ "fetched_at": "2027-01-01T18:43:55+00:00",
  "version": 2,
  "summary": {
   "period_end": "2025-09-30",

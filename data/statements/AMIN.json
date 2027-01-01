@@ -1,7 +1,7 @@
 {
  "ticker": "AMIN",
  "source": "yfinance:AMIN.JK",
- "fetched_at": "2026-12-31T18:19:40+00:00",
+ "fetched_at": "2027-01-01T18:42:15+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-10-31",

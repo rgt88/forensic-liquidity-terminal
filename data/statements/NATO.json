@@ -1,7 +1,7 @@
 {
  "ticker": "NATO",
  "source": "yfinance:NATO.JK",
- "fetched_at": "2026-12-31T18:41:32+00:00",
+ "fetched_at": "2027-01-01T19:07:05+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-03-31",

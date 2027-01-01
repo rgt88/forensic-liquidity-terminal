@@ -1,7 +1,7 @@
 {
  "ticker": "HEAL",
  "source": "yfinance:HEAL.JK",
- "fetched_at": "2026-12-31T18:26:27+00:00",
+ "fetched_at": "2027-01-01T18:49:49+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

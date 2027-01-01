@@ -1,7 +1,7 @@
 {
  "ticker": "KDTN",
  "source": "yfinance:KDTN.JK",
- "fetched_at": "2026-12-31T18:12:08+00:00",
+ "fetched_at": "2027-01-01T18:33:37+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

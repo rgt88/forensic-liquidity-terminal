@@ -1,7 +1,7 @@
 {
  "ticker": "MDLN",
  "source": "yfinance:MDLN.JK",
- "fetched_at": "2026-12-31T18:36:53+00:00",
+ "fetched_at": "2027-01-01T19:01:44+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

@@ -1,18 +1,18 @@
 {
  "ticker": "MDIA",
  "source": "yfinance:MDIA.JK",
- "fetched_at": "2026-12-31T18:26:40+00:00",
+ "fetched_at": "2027-01-01T18:50:04+00:00",
  "version": 2,
  "summary": {
-  "period_end": "2026-06-30",
-  "revenue": 578910289920.0,
-  "net_income_parent": -68249329664.0,
-  "ebitda": 125456433152.0,
-  "cfo": 77934166016.0,
-  "cash": 6639736832.0,
-  "total_debt": 1496658739200.0,
+  "period_end": "2026-09-30",
+  "revenue": 561374167040.0,
+  "net_income_parent": -45593632768.0,
+  "ebitda": 119485947904.0,
+  "cfo": 44114599936.0,
+  "cash": 8516380160.0,
+  "total_debt": 1430175481856.0,
   "book_value_per_share": 22.921,
-  "current_ratio": 0.819
+  "current_ratio": 0.81
  },
  "statement_currency": "IDR",
  "shares_outstanding": 39215538400.0,

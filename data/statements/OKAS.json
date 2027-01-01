@@ -1,7 +1,7 @@
 {
  "ticker": "OKAS",
  "source": "yfinance:OKAS.JK",
- "fetched_at": "2026-12-31T18:13:00+00:00",
+ "fetched_at": "2027-01-01T18:34:40+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

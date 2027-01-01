@@ -1,16 +1,16 @@
 {
  "ticker": "EPAC",
  "source": "yfinance:EPAC.JK",
- "fetched_at": "2026-12-31T18:14:10+00:00",
+ "fetched_at": "2027-01-01T18:35:59+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",
   "revenue": 188693282816.0,
-  "net_income_parent": -1863701120.0,
-  "ebitda": 52193882112.0,
-  "cfo": 33954430976.0,
+  "net_income_parent": -809321920.0,
+  "ebitda": 33590718464.0,
+  "cfo": 22529933312.0,
   "cash": 1935103232.0,
-  "total_debt": 49560973312.0,
+  "total_debt": 84297302016.0,
   "book_value_per_share": 21.263,
   "current_ratio": 0.557
  },

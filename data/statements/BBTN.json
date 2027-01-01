@@ -1,7 +1,7 @@
 {
  "ticker": "BBTN",
  "source": "yfinance:BBTN.JK",
- "fetched_at": "2026-12-31T18:24:47+00:00",
+ "fetched_at": "2027-01-01T18:47:55+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

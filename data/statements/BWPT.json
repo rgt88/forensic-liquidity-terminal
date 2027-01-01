@@ -1,7 +1,7 @@
 {
  "ticker": "BWPT",
  "source": "yfinance:BWPT.JK",
- "fetched_at": "2026-12-31T18:26:58+00:00",
+ "fetched_at": "2027-01-01T18:50:25+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

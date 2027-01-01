@@ -1,7 +1,7 @@
 {
  "ticker": "ASBI",
  "source": "yfinance:ASBI.JK",
- "fetched_at": "2026-12-31T18:19:06+00:00",
+ "fetched_at": "2027-01-01T18:41:37+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

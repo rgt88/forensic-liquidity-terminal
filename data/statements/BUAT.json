@@ -1,7 +1,7 @@
 {
  "ticker": "BUAT",
  "source": "yfinance:BUAT.JK",
- "fetched_at": "2026-12-31T18:13:46+00:00",
+ "fetched_at": "2027-01-01T18:35:32+00:00",
  "version": 2,
  "shares_outstanding": 2134000000.0,
  "notes": [

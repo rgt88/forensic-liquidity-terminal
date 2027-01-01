@@ -1,7 +1,7 @@
 {
  "ticker": "TGRA",
  "source": "yfinance:TGRA.JK",
- "fetched_at": "2026-12-31T18:46:00+00:00",
+ "fetched_at": "2027-01-01T19:12:01+00:00",
  "version": 2,
  "statement_currency": "IDR",
  "shares_outstanding": 2750000000.0,

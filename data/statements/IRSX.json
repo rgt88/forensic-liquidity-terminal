@@ -1,7 +1,7 @@
 {
  "ticker": "IRSX",
  "source": "yfinance:IRSX.JK",
- "fetched_at": "2026-12-31T18:24:09+00:00",
+ "fetched_at": "2027-01-01T18:47:12+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-03-31",

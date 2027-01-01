@@ -1,7 +1,7 @@
 {
  "ticker": "NETV",
  "source": "yfinance:NETV.JK",
- "fetched_at": "2026-12-31T18:29:57+00:00",
+ "fetched_at": "2027-01-01T18:53:55+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

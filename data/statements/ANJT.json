@@ -1,7 +1,7 @@
 {
  "ticker": "ANJT",
  "source": "yfinance:ANJT.JK",
- "fetched_at": "2026-12-31T18:40:14+00:00",
+ "fetched_at": "2027-01-01T19:05:35+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-06-30",

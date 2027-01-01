@@ -1,7 +1,7 @@
 {
  "ticker": "BHAT",
  "source": "yfinance:BHAT.JK",
- "fetched_at": "2026-12-31T18:44:57+00:00",
+ "fetched_at": "2027-01-01T19:10:49+00:00",
  "version": 2,
  "summary": {
   "period_end": "2025-03-31",

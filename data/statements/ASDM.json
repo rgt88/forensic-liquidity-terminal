@@ -1,7 +1,7 @@
 {
  "ticker": "ASDM",
  "source": "yfinance:ASDM.JK",
- "fetched_at": "2026-12-31T18:43:55+00:00",
+ "fetched_at": "2027-01-01T19:09:46+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

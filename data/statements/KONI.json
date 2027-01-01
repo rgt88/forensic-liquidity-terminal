@@ -1,7 +1,7 @@
 {
  "ticker": "KONI",
  "source": "yfinance:KONI.JK",
- "fetched_at": "2026-12-31T18:35:40+00:00",
+ "fetched_at": "2027-01-01T19:00:20+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

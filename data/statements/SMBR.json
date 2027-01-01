@@ -1,17 +1,17 @@
 {
  "ticker": "SMBR",
  "source": "yfinance:SMBR.JK",
- "fetched_at": "2026-12-31T18:30:36+00:00",
+ "fetched_at": "2027-01-01T18:54:40+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",
-  "revenue": 2024081326080.0,
-  "net_income_parent": 39907807232.0,
-  "ebitda": 384557285376.0,
-  "cfo": 249981206528.0,
+  "revenue": 2023499628544.0,
+  "net_income_parent": 37218443264.0,
+  "ebitda": 259029860352.0,
+  "cfo": 236336676864.0,
   "cash": 69335793664.0,
   "total_debt": 419400548352.0,
-  "book_value_per_share": 226.942,
+  "book_value_per_share": 341.405,
   "current_ratio": 1.303
  },
  "statement_currency": "IDR",

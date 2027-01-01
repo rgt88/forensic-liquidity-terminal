@@ -1,7 +1,7 @@
 {
  "ticker": "LPGI",
  "source": "yfinance:LPGI.JK",
- "fetched_at": "2026-12-31T18:44:27+00:00",
+ "fetched_at": "2027-01-01T19:10:22+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

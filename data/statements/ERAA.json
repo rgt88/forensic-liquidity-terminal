@@ -1,7 +1,7 @@
 {
  "ticker": "ERAA",
  "source": "yfinance:ERAA.JK",
- "fetched_at": "2026-12-31T18:24:18+00:00",
+ "fetched_at": "2027-01-01T18:47:22+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

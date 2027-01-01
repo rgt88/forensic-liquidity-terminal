@@ -1,7 +1,7 @@
 {
  "ticker": "NAYZ",
  "source": "yfinance:NAYZ.JK",
- "fetched_at": "2026-12-31T18:12:01+00:00",
+ "fetched_at": "2027-01-01T18:33:30+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-06-30",

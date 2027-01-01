@@ -1,7 +1,7 @@
 {
  "ticker": "COAL",
  "source": "yfinance:COAL.JK",
- "fetched_at": "2026-12-31T18:20:16+00:00",
+ "fetched_at": "2027-01-01T18:42:56+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-03-31",

@@ -1,7 +1,7 @@
 {
  "ticker": "FIRE",
  "source": "yfinance:FIRE.JK",
- "fetched_at": "2026-12-31T18:34:22+00:00",
+ "fetched_at": "2027-01-01T18:58:53+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

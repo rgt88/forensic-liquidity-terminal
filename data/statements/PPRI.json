@@ -1,7 +1,7 @@
 {
  "ticker": "PPRI",
  "source": "yfinance:PPRI.JK",
- "fetched_at": "2026-12-31T18:11:44+00:00",
+ "fetched_at": "2027-01-01T18:33:10+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-06-30",

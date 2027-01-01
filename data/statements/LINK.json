@@ -1,7 +1,7 @@
 {
  "ticker": "LINK",
  "source": "yfinance:LINK.JK",
- "fetched_at": "2026-12-31T18:41:27+00:00",
+ "fetched_at": "2027-01-01T19:07:00+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-06-30",

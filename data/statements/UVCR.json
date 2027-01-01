@@ -1,7 +1,7 @@
 {
  "ticker": "UVCR",
  "source": "yfinance:UVCR.JK",
- "fetched_at": "2026-12-31T18:11:38+00:00",
+ "fetched_at": "2027-01-01T18:33:02+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

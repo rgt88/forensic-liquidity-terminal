@@ -1,7 +1,7 @@
 {
  "ticker": "BRPT",
  "source": "yfinance:BRPT.JK",
- "fetched_at": "2026-12-31T18:21:27+00:00",
+ "fetched_at": "2027-01-01T18:44:18+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

@@ -1,7 +1,7 @@
 {
  "ticker": "KIOS",
  "source": "yfinance:KIOS.JK",
- "fetched_at": "2026-12-31T18:34:33+00:00",
+ "fetched_at": "2027-01-01T18:59:05+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

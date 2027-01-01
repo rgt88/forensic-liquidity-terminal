@@ -1,7 +1,7 @@
 {
  "ticker": "RONY",
  "source": "yfinance:RONY.JK",
- "fetched_at": "2026-12-31T18:41:05+00:00",
+ "fetched_at": "2027-01-01T19:06:34+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

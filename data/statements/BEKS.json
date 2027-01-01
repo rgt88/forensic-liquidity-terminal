@@ -1,7 +1,7 @@
 {
  "ticker": "BEKS",
  "source": "yfinance:BEKS.JK",
- "fetched_at": "2026-12-31T18:29:05+00:00",
+ "fetched_at": "2027-01-01T18:52:48+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",
@@ -10,7 +10,7 @@
   "cfo": -1072734994432.0,
   "cash": 534044999680.0,
   "total_debt": 1159682981888.0,
-  "book_value_per_share": 36.806
+  "book_value_per_share": 37.893
  },
  "statement_currency": "IDR",
  "shares_outstanding": 1075511715.0,

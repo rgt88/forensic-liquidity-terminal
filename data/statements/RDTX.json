@@ -1,7 +1,7 @@
 {
  "ticker": "RDTX",
  "source": "yfinance:RDTX.JK",
- "fetched_at": "2026-12-31T18:38:44+00:00",
+ "fetched_at": "2027-01-01T19:03:51+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",

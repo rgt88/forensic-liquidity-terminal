@@ -1,7 +1,7 @@
 {
  "ticker": "PTSP",
  "source": "yfinance:PTSP.JK",
- "fetched_at": "2026-12-31T18:33:40+00:00",
+ "fetched_at": "2027-01-01T18:58:07+00:00",
  "version": 2,
  "summary": {
   "period_end": "2026-09-30",
